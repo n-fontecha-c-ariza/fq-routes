@@ -1,0 +1,9 @@
+variante,escenarios_que_cambian,pct,cambios
+coincidencia ≥ 85 %,0,0.0,
+coincidencia ≥ 95 %,0,0.0,
+error > 50 m,25,9.765625,"DTCD a DTW+DBSCAN, SPRV a DTW+DBSCAN"
+error > 150 m,0,0.0,
+error > 250 m,0,0.0,
+IC al 90 %,0,0.0,
+IC al 99 %,0,0.0,
+DTCD con su peor semilla,0,0.0,

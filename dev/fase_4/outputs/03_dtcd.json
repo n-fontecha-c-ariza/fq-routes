@@ -1,0 +1,402 @@
+{
+  "viajes": 45357,
+  "viajes_procesados": 34633,
+  "ambitos_procesados": 2323,
+  "n_puntos": {
+    "barrido": [
+      {
+        "n_puntos": 16,
+        "desv_p50_m": 14.854770908508256,
+        "desv_p75_m": 32.671915074159315,
+        "desv_p90_m": 75.44321827419432
+      },
+      {
+        "n_puntos": 32,
+        "desv_p50_m": 7.450105862100164,
+        "desv_p75_m": 15.677817760786754,
+        "desv_p90_m": 34.59108911277935
+      },
+      {
+        "n_puntos": 48,
+        "desv_p50_m": 5.204027384271712,
+        "desv_p75_m": 10.462684837062358,
+        "desv_p90_m": 22.663895169764935
+      },
+      {
+        "n_puntos": 64,
+        "desv_p50_m": 4.0298192763810965,
+        "desv_p75_m": 7.964790479919403,
+        "desv_p90_m": 16.945907367018272
+      },
+      {
+        "n_puntos": 96,
+        "desv_p50_m": 2.849149673758542,
+        "desv_p75_m": 5.449950919873821,
+        "desv_p90_m": 11.383061707453841
+      },
+      {
+        "n_puntos": 128,
+        "desv_p50_m": 2.200838594534284,
+        "desv_p75_m": 4.184660164556613,
+        "desv_p90_m": 8.551360573017721
+      }
+    ],
+    "elegido": 64
+  },
+  "autoencoder": {
+    "arquitecturas": [
+      {
+        "oculto": 64,
+        "embedding": 16,
+        "epocas": 34,
+        "minutos": 5.694322140000683,
+        "perdida_val_min": 0.01690479243795077,
+        "error_p50_m": 94.15383174570702,
+        "error_p75_m": 223.50590378343693,
+        "error_p90_m": 579.0936974731771
+      },
+      {
+        "oculto": 128,
+        "embedding": 32,
+        "epocas": 33,
+        "minutos": 17.991300468333066,
+        "perdida_val_min": 0.013043634903927645,
+        "error_p50_m": 80.54966302042469,
+        "error_p75_m": 196.12279370344876,
+        "error_p90_m": 501.58114120063453
+      }
+    ],
+    "curva": [
+      {
+        "epoca": 1,
+        "perdida_validacion": 0.3622053265571594
+      },
+      {
+        "epoca": 2,
+        "perdida_validacion": 0.191980650027593
+      },
+      {
+        "epoca": 3,
+        "perdida_validacion": 0.13005273789167404
+      },
+      {
+        "epoca": 4,
+        "perdida_validacion": 0.09883357584476471
+      },
+      {
+        "epoca": 5,
+        "perdida_validacion": 0.055838665614525475
+      },
+      {
+        "epoca": 6,
+        "perdida_validacion": 0.04926863064368566
+      },
+      {
+        "epoca": 7,
+        "perdida_validacion": 0.04753135268886884
+      },
+      {
+        "epoca": 8,
+        "perdida_validacion": 0.038322469840447106
+      },
+      {
+        "epoca": 9,
+        "perdida_validacion": 0.035596296191215515
+      },
+      {
+        "epoca": 10,
+        "perdida_validacion": 0.0322760616739591
+      },
+      {
+        "epoca": 11,
+        "perdida_validacion": 0.03050049642721812
+      },
+      {
+        "epoca": 12,
+        "perdida_validacion": 0.02768818537394206
+      },
+      {
+        "epoca": 13,
+        "perdida_validacion": 0.03508057817816734
+      },
+      {
+        "epoca": 14,
+        "perdida_validacion": 0.026309895639618237
+      },
+      {
+        "epoca": 15,
+        "perdida_validacion": 0.024059380094210308
+      },
+      {
+        "epoca": 16,
+        "perdida_validacion": 0.021811317652463913
+      },
+      {
+        "epoca": 17,
+        "perdida_validacion": 0.020688119033972423
+      },
+      {
+        "epoca": 18,
+        "perdida_validacion": 0.018074772631128628
+      },
+      {
+        "epoca": 19,
+        "perdida_validacion": 0.018162714938322704
+      },
+      {
+        "epoca": 20,
+        "perdida_validacion": 0.01750023787220319
+      },
+      {
+        "epoca": 21,
+        "perdida_validacion": 0.025199964021643
+      },
+      {
+        "epoca": 22,
+        "perdida_validacion": 0.016751932601133983
+      },
+      {
+        "epoca": 23,
+        "perdida_validacion": 0.016135860855380695
+      },
+      {
+        "epoca": 24,
+        "perdida_validacion": 0.015572491101920605
+      },
+      {
+        "epoca": 25,
+        "perdida_validacion": 0.03602136795719465
+      },
+      {
+        "epoca": 26,
+        "perdida_validacion": 0.01910623038808505
+      },
+      {
+        "epoca": 27,
+        "perdida_validacion": 0.014521568082273006
+      },
+      {
+        "epoca": 28,
+        "perdida_validacion": 0.014787311665713787
+      },
+      {
+        "epoca": 29,
+        "perdida_validacion": 0.014027893543243408
+      },
+      {
+        "epoca": 30,
+        "perdida_validacion": 0.013043634903927645
+      },
+      {
+        "epoca": 31,
+        "perdida_validacion": 0.014549674466252327
+      },
+      {
+        "epoca": 32,
+        "perdida_validacion": 0.014324319238464037
+      },
+      {
+        "epoca": 33,
+        "perdida_validacion": 0.0137552743156751
+      }
+    ],
+    "error_reconstruccion_m": {
+      "p01": 7.492823417278235,
+      "p05": 12.038110474459057,
+      "p10": 16.549564644207074,
+      "p25": 35.07582771441606,
+      "p50": 80.54966302042469,
+      "p75": 196.12279370344876,
+      "p90": 501.58114120063453,
+      "p95": 950.8307382594483,
+      "p99": 2080.6977569854816,
+      "media": 213.65899308429437,
+      "desv": 402.7924754811001,
+      "n": 45357
+    }
+  },
+  "eps": {
+    "kdist": {
+      "p01": 0.010085598267614841,
+      "p05": 0.01754926107823849,
+      "p10": 0.02376666404306889,
+      "p25": 0.03971276059746742,
+      "p50": 0.10548204183578491,
+      "p75": 0.48587286472320557,
+      "p90": 1.100462794303894,
+      "p95": 1.5272716045379644,
+      "p99": 2.210847978591919,
+      "media": 0.3599428494554099,
+      "desv": 0.5113016429237967,
+      "n": 34633
+    },
+    "modo": 0.04103848403032164,
+    "valle": 0.15581858857779748,
+    "densidad_valle_sobre_modo": 0.4905689730319781,
+    "valle_segun_banda": {
+      "0.5": 0.1476,
+      "0.75": 0.1537,
+      "1.0": 0.1558,
+      "1.5": 0.1736,
+      "2.0": 0.2124
+    },
+    "eps": 0.16,
+    "nucleo_pct": 56.78976698524528,
+    "reales_repetidos": {
+      "viajes": 241,
+      "pares_de_lugares": 43,
+      "kdist": {
+        "p01": 0.011033750139176846,
+        "p05": 0.020328229293227196,
+        "p10": 0.0302432868629694,
+        "p25": 0.09025366604328156,
+        "p50": 0.26771384477615356,
+        "p75": 0.6233263611793518,
+        "p90": 1.2757662534713745,
+        "p95": 1.82457435131073,
+        "p99": 2.712574005126953,
+        "media": 0.4681694262633989,
+        "desv": 0.580103641735489,
+        "n": 241
+      },
+      "nucleo_con_eps_pct": 39.41908713692946
+    }
+  },
+  "sensibilidad_eps": [
+    {
+      "eps": 0.08,
+      "factor": 0.5,
+      "rutas": 1207,
+      "viajes_en_rutas_pct": 47.336355499090466,
+      "viajes_por_ruta_mediana": 7.0,
+      "ambitos_con_ruta": 437,
+      "ambitos_con_2+_rutas": 199
+    },
+    {
+      "eps": 0.12,
+      "factor": 0.75,
+      "rutas": 1329,
+      "viajes_en_rutas_pct": 54.19397684289551,
+      "viajes_por_ruta_mediana": 7.0,
+      "ambitos_con_ruta": 537,
+      "ambitos_con_2+_rutas": 212
+    },
+    {
+      "eps": 0.16,
+      "factor": 1.0,
+      "rutas": 1335,
+      "viajes_en_rutas_pct": 58.496231917535304,
+      "viajes_por_ruta_mediana": 7.0,
+      "ambitos_con_ruta": 618,
+      "ambitos_con_2+_rutas": 222
+    },
+    {
+      "eps": 0.2,
+      "factor": 1.25,
+      "rutas": 1388,
+      "viajes_en_rutas_pct": 62.39136084081657,
+      "viajes_por_ruta_mediana": 6.0,
+      "ambitos_con_ruta": 685,
+      "ambitos_con_2+_rutas": 238
+    },
+    {
+      "eps": 0.24,
+      "factor": 1.5,
+      "rutas": 1391,
+      "viajes_en_rutas_pct": 65.3913897150117,
+      "viajes_por_ruta_mediana": 6.0,
+      "ambitos_con_ruta": 758,
+      "ambitos_con_2+_rutas": 241
+    },
+    {
+      "eps": 0.32,
+      "factor": 2.0,
+      "rutas": 1438,
+      "viajes_en_rutas_pct": 70.08633384344411,
+      "viajes_por_ruta_mediana": 6.0,
+      "ambitos_con_ruta": 887,
+      "ambitos_con_2+_rutas": 243
+    }
+  ],
+  "corrida": {
+    "rutas": 1335,
+    "viajes_en_rutas": 20259,
+    "medicion_mediana": {
+      "reloj_s": 1063.4668795999605,
+      "cpu_s": 4102.09375,
+      "cpu_pct": 385.7283972532427,
+      "ram_pico_mb": 1050.79296875,
+      "ram_base_mb": 474.2421875,
+      "ram_incremento_mb": 577.3359375
+    },
+    "etapas_mediana": {
+      "secuencias": {
+        "reloj_s": 1.8040093999588862,
+        "cpu_s": 1.8125,
+        "ram_pico_mb": 631.265625
+      },
+      "entrenamiento": {
+        "reloj_s": 1055.7673016999615,
+        "cpu_s": 4085.84375,
+        "ram_pico_mb": 895.6875
+      },
+      "embeddings_agrupamiento_y_medoides": {
+        "reloj_s": 5.831816299993079,
+        "cpu_s": 14.34375,
+        "ram_pico_mb": 1050.79296875
+      }
+    },
+    "condiciones_repeticiones": [
+      {
+        "fecha": "2026-11-20T17:52:50",
+        "carga_cpu_sistema_pct": 8.1,
+        "ram_disponible_gb_inicio": 3.4,
+        "conectado_a_corriente": true
+      },
+      {
+        "fecha": "2026-11-20T18:09:11",
+        "carga_cpu_sistema_pct": 7.3,
+        "ram_disponible_gb_inicio": 3.2,
+        "conectado_a_corriente": true
+      },
+      {
+        "fecha": "2026-11-20T18:27:02",
+        "carga_cpu_sistema_pct": 13.3,
+        "ram_disponible_gb_inicio": 4.0,
+        "conectado_a_corriente": true
+      }
+    ],
+    "resultado_identico_en_repeticiones": true,
+    "info": {
+      "epocas": 33,
+      "perdida_validacion_final": 0.0137552743156751,
+      "viajes_entrenamiento": 45357
+    }
+  },
+  "verificaciones": {
+    "columnas": true,
+    "todos_los_viajes_una_vez": true,
+    "ambito_coincide": true,
+    "no_procesados_sin_ruta": true,
+    "ruta_en_un_solo_ambito": true,
+    "rutas_con_min_pts": true,
+    "una_geometria_por_ruta": true,
+    "geometrias_con_2_puntos": true,
+    "metadatos_completos": true,
+    "medoide_dentro_de_su_ruta": true,
+    "n_viajes_coincide": true
+  },
+  "diagnostico": {
+    "rutas": 1335,
+    "rutas_de_par_frecuente": 674,
+    "rutas_de_atipicos": 661,
+    "pureza_mediana": 1.0,
+    "pureza_media_ponderada": 0.823930105138457,
+    "pares_frecuentes_en_dataset": 621,
+    "pares_recuperados": 485,
+    "pares_recuperados_pct": 78.09983896940419,
+    "rutas_por_par_recuperado_media": 1.3896907216494845,
+    "cobertura_viajes_frecuentes_pct": 77.55764186110727,
+    "atipicos_en_rutas_pct": 19.45515208448058
+  }
+}

@@ -1,0 +1,58 @@
+criterio,clave,metrica,unidad,direccion,metodo,valor,ic_inf,ic_sup,semillas_min,semillas_max,orden,relativo,decimales,empata_con,empate_por_semillas
+Precisión,precision,"1. Precisión geométrica (puntaje, 621 pares)",0–1,mayor es mejor,DTW+DBSCAN,0.5727409582101152,0.5337708424183623,0.6110825902117895,,,3,0.7097896546010107,3,,False
+Precisión,precision,"1. Precisión geométrica (puntaje, 621 pares)",0–1,mayor es mejor,SPRV,0.8069164639093904,0.776003608583701,0.8366990165814789,,,1,1.0,3,,False
+Precisión,precision,"1. Precisión geométrica (puntaje, 621 pares)",0–1,mayor es mejor,DTCD,0.7279373127166215,0.6942125698463104,0.7630491359092416,0.6938471617002244,0.7279373127166214,2,0.9021222707365188,3,,False
+Precisión,precision_cond,… condicional (pares recuperados),0–1,mayor es mejor,DTW+DBSCAN,0.8958995845049913,0.8681597597029691,0.9211213161881131,,,2,0.9651675569172259,3,SPRV,False
+Precisión,precision_cond,… condicional (pares recuperados),0–1,mayor es mejor,SPRV,0.9211307428083304,0.901299239552563,0.9409127375988977,,,1,0.9923495043575531,3,"DTW+DBSCAN, DTCD",False
+Precisión,precision_cond,… condicional (pares recuperados),0–1,mayor es mejor,DTCD,0.9282321790493263,0.9089308827304815,0.9452375049175845,,,1,1.0,3,SPRV,False
+Precisión,recuperados,Pares recuperados,%,mayor es mejor,DTW+DBSCAN,63.929146537842186,60.06441223832528,67.6328502415459,,,3,0.7297794117647058,1,,False
+Precisión,recuperados,Pares recuperados,%,mayor es mejor,SPRV,87.60064412238326,84.86312399355877,90.01610305958133,,,1,1.0,1,,False
+Precisión,recuperados,Pares recuperados,%,mayor es mejor,DTCD,78.4219001610306,75.2012882447665,81.48148148148148,74.7181964573269,78.42190016103059,2,0.8952205882352942,1,,False
+Precisión,cobertura,Cobertura de los viajes frecuentes,%,mayor es mejor,DTW+DBSCAN,63.39224078420544,59.16178663701599,67.78668542048624,,,3,0.8073676806752242,1,,False
+Precisión,cobertura,Cobertura de los viajes frecuentes,%,mayor es mejor,SPRV,78.5171890100787,75.67914027531165,81.13858698553885,,,1,1.0,1,DTCD,False
+Precisión,cobertura,Cobertura de los viajes frecuentes,%,mayor es mejor,DTCD,77.70260941598785,74.08612133147196,81.25595858529033,75.3417092365042,77.70260941598785,1,0.98962546157904,1,SPRV,False
+Precisión,frechet_base,Fréchet mediana a la ruta base (recuperados),m,menor es mejor,DTW+DBSCAN,68.87607888831745,62.923511587496876,79.04655586866565,,,3,0.8267557370651781,1,,False
+Precisión,frechet_base,Fréchet mediana a la ruta base (recuperados),m,menor es mejor,SPRV,56.943693367470246,50.670515074128424,61.98175249046374,,,1,1.0,1,,False
+Precisión,frechet_base,Fréchet mediana a la ruta base (recuperados),m,menor es mejor,DTCD,62.922947319965786,58.54724316079271,69.45007336876778,,,2,0.9049749859603559,1,,False
+Precisión,exceso_p90,Exceso p90 sobre el piso (recuperados),m,menor es mejor,DTW+DBSCAN,300.56605961218366,138.17067068908702,377.4296325572507,,,2,0.20732534269272593,0,SPRV,False
+Precisión,exceso_p90,Exceso p90 sobre el piso (recuperados),m,menor es mejor,SPRV,62.31496131089827,22.166271105359957,300.7312594848612,,,1,1.0,0,"DTW+DBSCAN, DTCD",False
+Precisión,exceso_p90,Exceso p90 sobre el piso (recuperados),m,menor es mejor,DTCD,69.2917989448862,40.259491541189355,166.2120531844364,,,1,0.8993122167381278,0,SPRV,False
+Precisión,error_cuadra,Pares recuperados con exceso > 100 m,%,menor es mejor,DTW+DBSCAN,13.602015113350127,10.27552070886262,17.129206312761255,,,2,0.6491368164879457,1,SPRV,False
+Precisión,error_cuadra,Pares recuperados con exceso > 100 m,%,menor es mejor,SPRV,9.926470588235293,7.481411125736244,12.61265378724245,,,1,0.8894973001749182,1,"DTW+DBSCAN, DTCD",False
+Precisión,error_cuadra,Pares recuperados con exceso > 100 m,%,menor es mejor,DTCD,8.829568788501026,6.288641128263771,11.264891721872738,,,1,1.0,1,SPRV,False
+Precisión,validas,Rutas válidas (par frecuente o visita repetida),%,mayor es mejor,DTW+DBSCAN,73.08892355694228,70.4368174726989,75.66302652106084,,,2,0.9161850981081496,1,SPRV,False
+Precisión,validas,Rutas válidas (par frecuente o visita repetida),%,mayor es mejor,SPRV,71.06363214119833,69.15931258708778,73.06200650255457,,,2,0.8907976423333311,1,DTW+DBSCAN,False
+Precisión,validas,Rutas válidas (par frecuente o visita repetida),%,mayor es mejor,DTCD,79.7752808988764,77.60112359550561,81.94756554307116,,,1,1.0,1,,False
+Precisión,falsos,Rutas con recorridos distintos (falsos positivos),%,menor es mejor,DTW+DBSCAN,0.0,0.0,0.0,,,1,1.0,1,,False
+Precisión,falsos,Rutas con recorridos distintos (falsos positivos),%,menor es mejor,SPRV,0.23223409196470043,0.046446818392940084,0.46446818392940087,,,2,0.0,1,,False
+Precisión,falsos,Rutas con recorridos distintos (falsos positivos),%,menor es mejor,DTCD,2.9213483146067416,2.0973782771535583,3.895131086142322,,,3,0.0,1,,False
+Precisión,silueta,2. Coeficiente de silueta (Fréchet),−1–1,mayor es mejor,DTW+DBSCAN,0.4527644095943226,0.3876113069582591,0.5278275546631119,,,2,0.8174187613410202,3,,False
+Precisión,silueta,2. Coeficiente de silueta (Fréchet),−1–1,mayor es mejor,SPRV,0.3203791211719453,0.2493800088416069,0.40044601085562864,,,3,0.5784109767429476,3,,False
+Precisión,silueta,2. Coeficiente de silueta (Fréchet),−1–1,mayor es mejor,DTCD,0.5538952994564718,0.47526231792987683,0.6298307447886742,0.5317588874320166,0.5538952994564719,1,1.0,3,,False
+Precisión,silueta_comun,… en los ámbitos comunes,−1–1,mayor es mejor,DTW+DBSCAN,0.4299428677777566,0.35732586237531017,0.5113822657524829,,,2,0.7484469047710992,3,,False
+Precisión,silueta_comun,… en los ámbitos comunes,−1–1,mayor es mejor,SPRV,0.32063854858729246,0.2429168886067129,0.4185515586844924,,,3,0.5581693458036527,3,,False
+Precisión,silueta_comun,… en los ámbitos comunes,−1–1,mayor es mejor,DTCD,0.5744467176455862,0.5066957759787125,0.6457012886666791,0.5498040143310238,0.5744467176455866,1,1.0,3,,False
+Precisión,silueta_neg,Viajes con silueta negativa,%,menor es mejor,DTW+DBSCAN,14.696920230710631,8.621450334119661,20.23870674334457,,,1,0.6939204964014394,1,DTCD,False
+Precisión,silueta_neg,Viajes con silueta negativa,%,menor es mejor,SPRV,26.064130066613977,19.540007378267724,32.24017693189791,,,3,0.39128465657599354,1,,False
+Precisión,silueta_neg,Viajes con silueta negativa,%,menor es mejor,DTCD,10.198494182067078,3.2498112669058346,18.230360290627164,,,1,1.0,1,DTW+DBSCAN,False
+Desempeño,reloj,"3. Tiempo de ejecución (reloj, año completo)",min,menor es mejor,DTW+DBSCAN,1.884010150000298,1.8473079550002394,1.9129256599990188,,,1,1.0,1,,False
+Desempeño,reloj,"3. Tiempo de ejecución (reloj, año completo)",min,menor es mejor,SPRV,3.96633791999969,3.8578515966675084,4.014728159998776,,,2,0.474999908732044,1,,False
+Desempeño,reloj,"3. Tiempo de ejecución (reloj, año completo)",min,menor es mejor,DTCD,14.515432516667836,14.265466698332846,15.13981859666528,,,3,0.12979359366914625,1,,False
+Desempeño,ram,4. RAM pico del proceso,MB,menor es mejor,DTW+DBSCAN,930.0234375,914.62109375,937.15234375,,,2,0.8466268491217459,0,,False
+Desempeño,ram,4. RAM pico del proceso,MB,menor es mejor,SPRV,787.3828125,769.3515625,816.125,,,1,1.0,0,,False
+Desempeño,ram,4. RAM pico del proceso,MB,menor es mejor,DTCD,1243.1875,1239.1015625,1245.00390625,,,3,0.6333580513800211,0,,False
+Desempeño,cpu,5. CPU (tiempo de CPU),min,menor es mejor,DTW+DBSCAN,7.253385416666666,7.115364583333333,7.3671875,,,1,1.0,1,,False
+Desempeño,cpu,5. CPU (tiempo de CPU),min,menor es mejor,SPRV,15.199739583333333,14.759895833333333,15.37421875,,,2,0.47720458478249694,1,,False
+Desempeño,cpu,5. CPU (tiempo de CPU),min,menor es mejor,DTCD,57.30625,56.35338541666667,59.799479166666664,,,3,0.12657232704402516,1,,False
+Desempeño,asignacion,Asignar un viaje nuevo (mediana),ms,menor es mejor,DTW+DBSCAN,2.390799985732883,1.8813000642694537,3.007099963724613,,,2,0.4065166773300369,1,,False
+Desempeño,asignacion,Asignar un viaje nuevo (mediana),ms,menor es mejor,SPRV,23.940749990288168,18.092400045134127,33.997886277211364,,,3,0.04059605763207474,1,,False
+Desempeño,asignacion,Asignar un viaje nuevo (mediana),ms,menor es mejor,DTCD,0.9719000663608313,0.9280912170652299,1.0002075476222672,,,1,1.0,1,,False
+Desempeño,coincidencia,Coincidencia de la asignación con la corrida completa,%,mayor es mejor,DTW+DBSCAN,97.33333333333334,95.66666666666667,99.0,,,1,1.0,1,DTCD,False
+Desempeño,coincidencia,Coincidencia de la asignación con la corrida completa,%,mayor es mejor,SPRV,80.0,75.33333333333333,84.66666666666667,,,3,0.821917808219178,1,,False
+Desempeño,coincidencia,Coincidencia de la asignación con la corrida completa,%,mayor es mejor,DTCD,97.33333333333334,95.33333333333334,99.0,,,1,1.0,1,DTW+DBSCAN,False
+Aplicabilidad,indice,6. Índice de eficiencia relativa (mejor = 1),0–1,mayor es mejor,DTW+DBSCAN,1.0,1.0,1.0,,,1,1.0,3,,False
+Aplicabilidad,indice,6. Índice de eficiencia relativa (mejor = 1),0–1,mayor es mejor,SPRV,0.7904453044685396,0.7300050035755787,0.8654330461847144,,,2,0.7904453044685396,3,,False
+Aplicabilidad,indice,6. Índice de eficiencia relativa (mejor = 1),0–1,mayor es mejor,DTCD,0.12340883572653258,0.11279751647403331,0.13117948706366608,,,3,0.12340883572653258,3,,False
+Aplicabilidad,indice_raiz,"… con la raíz del producto (α = 0,5)",0–1,mayor es mejor,DTW+DBSCAN,0.9476084408857345,0.8835242941096704,1.0,,,1,0.9476084408857345,3,SPRV,False
+Aplicabilidad,indice_raiz,"… con la raíz del producto (α = 0,5)",0–1,mayor es mejor,SPRV,1.0,0.9908854549695731,1.0,,,1,1.0,3,DTW+DBSCAN,False
+Aplicabilidad,indice_raiz,"… con la raíz del producto (α = 0,5)",0–1,mayor es mejor,DTCD,0.3752925279918723,0.3534581829635726,0.39143972816398864,,,3,0.3752925279918723,3,,False

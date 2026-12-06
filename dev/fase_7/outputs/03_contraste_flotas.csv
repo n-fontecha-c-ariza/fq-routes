@@ -1,0 +1,16 @@
+medida,sintetica,real,real_sobre_sintetica
+"CV de la distancia dentro del par, mediana",0.010618997635581268,0.16023449492533076,15.089418081084238
+"CV de la distancia dentro del par, p75",0.050975249650737825,0.3047236801566555,5.977875189322293
+"Distancia de un extremo al extremo mediano del par en m, mediana",4.946313355976905,19.803192807722567,4.003626819112314
+"Distancia de un extremo al extremo mediano del par en m, p90",6.0621027914166925,69.09508178302761,11.397873668664785
+Pares con una sola variante en %,54.0,13.953488372093023,0.25839793281653745
+"Fréchet entre viajes del par en m, mediana",89.49917330800284,297.49443296222887,3.323990847808507
+"Fréchet entre viajes del par en m, p25",49.37829743257343,131.00981337425702,2.653186119937656
+"Fréchet mediana entre viajes del par en m, (0, 1] km",47.46,136.17,2.8691529709228822
+"Fréchet mediana entre viajes del par en m, (1, 2] km",86.92,320.24,3.684307409111827
+"Fréchet mediana entre viajes del par en m, (2, 5] km",400.54,533.46,1.3318519998002696
+"Fréchet mediana entre viajes del par en m, (5, 300] km",557.49,424.76,0.761915011928465
+"Variantes por par, (0, 1] km",1.03,1.93,1.8737864077669901
+"Variantes por par, (1, 2] km",1.44,2.45,1.701388888888889
+"Variantes por par, (2, 5] km",2.1,3.29,1.5666666666666667
+"Variantes por par, (5, 300] km",2.58,3.4,1.317829457364341

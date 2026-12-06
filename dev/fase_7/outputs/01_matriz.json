@@ -1,0 +1,363 @@
+{
+  "indice_generalizado": {
+    "alfas_config": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "tabla": {
+      "0.0": {
+        "DTW+DBSCAN": 0.7098,
+        "SPRV": 1.0,
+        "DTCD": 0.9021
+      },
+      "0.25": {
+        "DTW+DBSCAN": 0.8201,
+        "SPRV": 1.0,
+        "DTCD": 0.5819
+      },
+      "0.5": {
+        "DTW+DBSCAN": 0.9476,
+        "SPRV": 1.0,
+        "DTCD": 0.3753
+      },
+      "0.75": {
+        "DTW+DBSCAN": 1.0,
+        "SPRV": 0.9133,
+        "DTCD": 0.2211
+      },
+      "1.0": {
+        "DTW+DBSCAN": 1.0,
+        "SPRV": 0.7904,
+        "DTCD": 0.1234
+      }
+    },
+    "alfa_cruce": {
+      "DTW+DBSCAN = SPRV": 0.593,
+      "DTW+DBSCAN = DTCD": 0.103,
+      "SPRV = DTCD": -0.059
+    },
+    "primero_por_alfa": [
+      {
+        "desde": 0.0,
+        "hasta": 0.59,
+        "metodo": "SPRV"
+      },
+      {
+        "desde": 0.6,
+        "hasta": 1.0,
+        "metodo": "DTW+DBSCAN"
+      }
+    ]
+  },
+  "sensibilidad_nivel": [
+    {
+      "nivel": 0.9,
+      "metricas_que_cambian": [
+        {
+          "metrica": "precision_cond",
+          "orden_base": [
+            2,
+            1,
+            1
+          ],
+          "orden": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "metrica": "error_cuadra",
+          "orden_base": [
+            2,
+            1,
+            1
+          ],
+          "orden": [
+            3,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "nivel": 0.99,
+      "metricas_que_cambian": [
+        {
+          "metrica": "exceso_p90",
+          "orden_base": [
+            2,
+            1,
+            1
+          ],
+          "orden": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "metrica": "falsos",
+          "orden_base": [
+            1,
+            2,
+            3
+          ],
+          "orden": [
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "metrica": "silueta",
+          "orden_base": [
+            2,
+            3,
+            1
+          ],
+          "orden": [
+            1,
+            3,
+            1
+          ]
+        },
+        {
+          "metrica": "silueta_comun",
+          "orden_base": [
+            2,
+            3,
+            1
+          ],
+          "orden": [
+            2,
+            2,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "regla_empate": {
+    "remuestras": 2000,
+    "nivel": 0.95,
+    "semilla": 71
+  },
+  "resumen_orden": {
+    "1. Precisión geométrica (puntaje, 621 pares)": {
+      "DTW+DBSCAN": 3,
+      "SPRV": 1,
+      "DTCD": 2
+    },
+    "… condicional (pares recuperados)": {
+      "DTW+DBSCAN": 2,
+      "SPRV": 1,
+      "DTCD": 1
+    },
+    "Pares recuperados": {
+      "DTW+DBSCAN": 3,
+      "SPRV": 1,
+      "DTCD": 2
+    },
+    "Cobertura de los viajes frecuentes": {
+      "DTW+DBSCAN": 3,
+      "SPRV": 1,
+      "DTCD": 1
+    },
+    "Fréchet mediana a la ruta base (recuperados)": {
+      "DTW+DBSCAN": 3,
+      "SPRV": 1,
+      "DTCD": 2
+    },
+    "Exceso p90 sobre el piso (recuperados)": {
+      "DTW+DBSCAN": 2,
+      "SPRV": 1,
+      "DTCD": 1
+    },
+    "Pares recuperados con exceso > 100 m": {
+      "DTW+DBSCAN": 2,
+      "SPRV": 1,
+      "DTCD": 1
+    },
+    "Rutas válidas (par frecuente o visita repetida)": {
+      "DTW+DBSCAN": 2,
+      "SPRV": 2,
+      "DTCD": 1
+    },
+    "Rutas con recorridos distintos (falsos positivos)": {
+      "DTW+DBSCAN": 1,
+      "SPRV": 2,
+      "DTCD": 3
+    },
+    "2. Coeficiente de silueta (Fréchet)": {
+      "DTW+DBSCAN": 2,
+      "SPRV": 3,
+      "DTCD": 1
+    },
+    "… en los ámbitos comunes": {
+      "DTW+DBSCAN": 2,
+      "SPRV": 3,
+      "DTCD": 1
+    },
+    "Viajes con silueta negativa": {
+      "DTW+DBSCAN": 1,
+      "SPRV": 3,
+      "DTCD": 1
+    },
+    "3. Tiempo de ejecución (reloj, año completo)": {
+      "DTW+DBSCAN": 1,
+      "SPRV": 2,
+      "DTCD": 3
+    },
+    "4. RAM pico del proceso": {
+      "DTW+DBSCAN": 2,
+      "SPRV": 1,
+      "DTCD": 3
+    },
+    "5. CPU (tiempo de CPU)": {
+      "DTW+DBSCAN": 1,
+      "SPRV": 2,
+      "DTCD": 3
+    },
+    "Asignar un viaje nuevo (mediana)": {
+      "DTW+DBSCAN": 2,
+      "SPRV": 3,
+      "DTCD": 1
+    },
+    "Coincidencia de la asignación con la corrida completa": {
+      "DTW+DBSCAN": 1,
+      "SPRV": 3,
+      "DTCD": 1
+    },
+    "6. Índice de eficiencia relativa (mejor = 1)": {
+      "DTW+DBSCAN": 1,
+      "SPRV": 2,
+      "DTCD": 3
+    },
+    "… con la raíz del producto (α = 0,5)": {
+      "DTW+DBSCAN": 1,
+      "SPRV": 1,
+      "DTCD": 3
+    }
+  },
+  "empates": [
+    {
+      "metrica": "… condicional (pares recuperados)",
+      "metodo": "DTW+DBSCAN",
+      "empata_con": "SPRV",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "… condicional (pares recuperados)",
+      "metodo": "SPRV",
+      "empata_con": "DTW+DBSCAN, DTCD",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "… condicional (pares recuperados)",
+      "metodo": "DTCD",
+      "empata_con": "SPRV",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Cobertura de los viajes frecuentes",
+      "metodo": "SPRV",
+      "empata_con": "DTCD",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Cobertura de los viajes frecuentes",
+      "metodo": "DTCD",
+      "empata_con": "SPRV",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Exceso p90 sobre el piso (recuperados)",
+      "metodo": "DTW+DBSCAN",
+      "empata_con": "SPRV",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Exceso p90 sobre el piso (recuperados)",
+      "metodo": "SPRV",
+      "empata_con": "DTW+DBSCAN, DTCD",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Exceso p90 sobre el piso (recuperados)",
+      "metodo": "DTCD",
+      "empata_con": "SPRV",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Pares recuperados con exceso > 100 m",
+      "metodo": "DTW+DBSCAN",
+      "empata_con": "SPRV",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Pares recuperados con exceso > 100 m",
+      "metodo": "SPRV",
+      "empata_con": "DTW+DBSCAN, DTCD",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Pares recuperados con exceso > 100 m",
+      "metodo": "DTCD",
+      "empata_con": "SPRV",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Rutas válidas (par frecuente o visita repetida)",
+      "metodo": "DTW+DBSCAN",
+      "empata_con": "SPRV",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Rutas válidas (par frecuente o visita repetida)",
+      "metodo": "SPRV",
+      "empata_con": "DTW+DBSCAN",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Viajes con silueta negativa",
+      "metodo": "DTW+DBSCAN",
+      "empata_con": "DTCD",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Viajes con silueta negativa",
+      "metodo": "DTCD",
+      "empata_con": "DTW+DBSCAN",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Coincidencia de la asignación con la corrida completa",
+      "metodo": "DTW+DBSCAN",
+      "empata_con": "DTCD",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "Coincidencia de la asignación con la corrida completa",
+      "metodo": "DTCD",
+      "empata_con": "DTW+DBSCAN",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "… con la raíz del producto (α = 0,5)",
+      "metodo": "DTW+DBSCAN",
+      "empata_con": "SPRV",
+      "empate_por_semillas": false
+    },
+    {
+      "metrica": "… con la raíz del producto (α = 0,5)",
+      "metodo": "SPRV",
+      "empata_con": "DTW+DBSCAN",
+      "empate_por_semillas": false
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "metodo": "dtcd",
+  "params": {
+    "n_puntos_candidatos": [
+      16,
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "tolerancia_n_m": 4.36,
+    "n_puntos": 64,
+    "arquitecturas_comparadas": [
+      [
+        64,
+        16
+      ],
+      [
+        128,
+        32
+      ]
+    ],
+    "oculto": 128,
+    "embedding": 32,
+    "tasa_aprendizaje": 0.001,
+    "lote": 256,
+    "epocas_max": 60,
+    "paciencia": 3,
+    "mejora_min": 0.01,
+    "fraccion_validacion": 0.1,
+    "factor_banda_kde": 1.0,
+    "cifras_eps": 2,
+    "eps": 0.16,
+    "eps_barrido_factor": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      2.0
+    ]
+  },
+  "comun": {
+    "min_viajes_ambito": 3,
+    "min_pts": 3,
+    "proyeccion_lat0": 4.64,
+    "proyeccion_lon0": -74.13,
+    "semilla": 42,
+    "hilos": 4
+  },
+  "hilos": 4,
+  "medicion": {
+    "reloj_s": 1121.0801731999964,
+    "cpu_s": 4280.40625,
+    "cpu_pct": 381.8108956277467,
+    "ram_pico_mb": 1193.4296875,
+    "ram_base_mb": 474.2421875,
+    "ram_incremento_mb": 719.1875,
+    "ram_pico_proceso_mb": 1244.28515625,
+    "procesos_hijos_max": 0,
+    "intervalo_muestreo_s": 0.1,
+    "muestras": 10292,
+    "etapas": {
+      "secuencias": {
+        "reloj_s": 1.953686100023333,
+        "cpu_s": 1.9375,
+        "cpu_pct": 99.17150969016262,
+        "ram_pico_mb": 622.67578125
+      },
+      "entrenamiento": {
+        "reloj_s": 1112.9728404000052,
+        "cpu_s": 4263.53125,
+        "cpu_pct": 383.0759471603706,
+        "ram_pico_mb": 895.66015625
+      },
+      "embeddings_agrupamiento_y_medoides": {
+        "reloj_s": 6.087971200002357,
+        "cpu_s": 14.84375,
+        "cpu_pct": 243.82096288488114,
+        "ram_pico_mb": 1193.4296875
+      }
+    }
+  },
+  "entorno": {
+    "fecha": "2026-11-20T18:27:02",
+    "procesador": "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+    "nucleos_fisicos": 4,
+    "nucleos_logicos": 8,
+    "frecuencia_max_mhz": 2611.0,
+    "ram_total_gb": 15.7,
+    "ram_disponible_gb_inicio": 4.0,
+    "carga_cpu_sistema_pct": 13.3,
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.14",
+    "conectado_a_corriente": true,
+    "hilos_entorno": {
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "NUMBA_NUM_THREADS": "4"
+    },
+    "versiones": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "shapely": "2.2.0",
+      "numba": "0.68.0",
+      "torch": "2.14.1+cpu"
+    }
+  },
+  "info": {
+    "epocas": 33,
+    "perdida_validacion_final": 0.0137552743156751,
+    "viajes_entrenamiento": 45357
+  },
+  "rutas": 1335,
+  "viajes_procesados": 34633,
+  "viajes_en_rutas": 20259,
+  "repeticiones": [
+    {
+      "reloj_s": 973.3810363999801,
+      "cpu_s": 3827.28125,
+      "cpu_pct": 393.1945565895841,
+      "ram_pico_mb": 1050.79296875,
+      "ram_base_mb": 473.45703125,
+      "ram_incremento_mb": 577.3359375,
+      "ram_pico_proceso_mb": 1220.41015625,
+      "procesos_hijos_max": 0,
+      "intervalo_muestreo_s": 0.1,
+      "muestras": 8830,
+      "etapas": {
+        "secuencias": {
+          "reloj_s": 1.523526499979198,
+          "cpu_s": 1.46875,
+          "cpu_pct": 96.40462440397684,
+          "ram_pico_mb": 693.79296875
+        },
+        "entrenamiento": {
+          "reloj_s": 966.2221334999776,
+          "cpu_s": 3811.734375,
+          "cpu_pct": 394.4987640877809,
+          "ram_pico_mb": 895.6875
+        },
+        "embeddings_agrupamiento_y_medoides": {
+          "reloj_s": 5.582497199997306,
+          "cpu_s": 13.984375,
+          "cpu_pct": 250.50393218301568,
+          "ram_pico_mb": 1050.79296875
+        }
+      }
+    },
+    {
+      "reloj_s": 1063.4668795999605,
+      "cpu_s": 4102.09375,
+      "cpu_pct": 385.7283972532427,
+      "ram_pico_mb": 1049.625,
+      "ram_base_mb": 476.796875,
+      "ram_incremento_mb": 572.828125,
+      "ram_pico_proceso_mb": 1236.73828125,
+      "procesos_hijos_max": 0,
+      "intervalo_muestreo_s": 0.1,
+      "muestras": 9633,
+      "etapas": {
+        "secuencias": {
+          "reloj_s": 1.8040093999588862,
+          "cpu_s": 1.8125,
+          "cpu_pct": 100.47065165188758,
+          "ram_pico_mb": 631.265625
+        },
+        "entrenamiento": {
+          "reloj_s": 1055.7673016999615,
+          "cpu_s": 4085.84375,
+          "cpu_pct": 387.00230092569734,
+          "ram_pico_mb": 900.4375
+        },
+        "embeddings_agrupamiento_y_medoides": {
+          "reloj_s": 5.831816299993079,
+          "cpu_s": 14.34375,
+          "cpu_pct": 245.95682137685,
+          "ram_pico_mb": 1049.625
+        }
+      }
+    },
+    {
+      "reloj_s": 1121.0801731999964,
+      "cpu_s": 4280.40625,
+      "cpu_pct": 381.8108956277467,
+      "ram_pico_mb": 1193.4296875,
+      "ram_base_mb": 474.2421875,
+      "ram_incremento_mb": 719.1875,
+      "ram_pico_proceso_mb": 1244.28515625,
+      "procesos_hijos_max": 0,
+      "intervalo_muestreo_s": 0.1,
+      "muestras": 10292,
+      "etapas": {
+        "secuencias": {
+          "reloj_s": 1.953686100023333,
+          "cpu_s": 1.9375,
+          "cpu_pct": 99.17150969016262,
+          "ram_pico_mb": 622.67578125
+        },
+        "entrenamiento": {
+          "reloj_s": 1112.9728404000052,
+          "cpu_s": 4263.53125,
+          "cpu_pct": 383.0759471603706,
+          "ram_pico_mb": 895.66015625
+        },
+        "embeddings_agrupamiento_y_medoides": {
+          "reloj_s": 6.087971200002357,
+          "cpu_s": 14.84375,
+          "cpu_pct": 243.82096288488114,
+          "ram_pico_mb": 1193.4296875
+        }
+      }
+    }
+  ],
+  "condiciones_repeticiones": [
+    {
+      "fecha": "2026-11-20T17:52:50",
+      "carga_cpu_sistema_pct": 8.1,
+      "ram_disponible_gb_inicio": 3.4,
+      "conectado_a_corriente": true
+    },
+    {
+      "fecha": "2026-11-20T18:09:11",
+      "carga_cpu_sistema_pct": 7.3,
+      "ram_disponible_gb_inicio": 3.2,
+      "conectado_a_corriente": true
+    },
+    {
+      "fecha": "2026-11-20T18:27:02",
+      "carga_cpu_sistema_pct": 13.3,
+      "ram_disponible_gb_inicio": 4.0,
+      "conectado_a_corriente": true
+    }
+  ],
+  "huellas": [
+    "1946a3220907de19",
+    "1946a3220907de19",
+    "1946a3220907de19"
+  ],
+  "resultado_identico_en_repeticiones": true,
+  "medicion_mediana": {
+    "reloj_s": 1063.4668795999605,
+    "cpu_s": 4102.09375,
+    "cpu_pct": 385.7283972532427,
+    "ram_pico_mb": 1050.79296875,
+    "ram_base_mb": 474.2421875,
+    "ram_incremento_mb": 577.3359375
+  },
+  "etapas_mediana": {
+    "secuencias": {
+      "reloj_s": 1.8040093999588862,
+      "cpu_s": 1.8125,
+      "ram_pico_mb": 631.265625
+    },
+    "entrenamiento": {
+      "reloj_s": 1055.7673016999615,
+      "cpu_s": 4085.84375,
+      "ram_pico_mb": 895.6875
+    },
+    "embeddings_agrupamiento_y_medoides": {
+      "reloj_s": 5.831816299993079,
+      "cpu_s": 14.34375,
+      "ram_pico_mb": 1050.79296875
+    }
+  }
+}

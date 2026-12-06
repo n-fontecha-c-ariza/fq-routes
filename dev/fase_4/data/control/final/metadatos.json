@@ -1,0 +1,228 @@
+{
+  "metodo": "control",
+  "params": {},
+  "comun": {
+    "min_viajes_ambito": 3,
+    "min_pts": 3,
+    "proyeccion_lat0": 4.64,
+    "proyeccion_lon0": -74.13,
+    "semilla": 42,
+    "hilos": 4
+  },
+  "hilos": 4,
+  "medicion": {
+    "reloj_s": 5.793677400040906,
+    "cpu_s": 20.0,
+    "cpu_pct": 345.2038941598438,
+    "ram_pico_mb": 769.52734375,
+    "ram_base_mb": 269.45703125,
+    "ram_incremento_mb": 500.0703125,
+    "ram_pico_proceso_mb": 769.52734375,
+    "procesos_hijos_max": 0,
+    "intervalo_muestreo_s": 0.1,
+    "muestras": 54,
+    "etapas": {
+      "memoria": {
+        "reloj_s": 0.16018160001840442,
+        "cpu_s": 0.15625,
+        "cpu_pct": 97.54553580564017,
+        "ram_pico_mb": 769.52734375
+      },
+      "cpu": {
+        "reloj_s": 5.551261899992824,
+        "cpu_s": 19.765625,
+        "cpu_pct": 356.0564310616574,
+        "ram_pico_mb": 374.71875
+      },
+      "agrupar": {
+        "reloj_s": 0.008212000015191734,
+        "cpu_s": 0.015625,
+        "cpu_pct": 190.27033574153236,
+        "ram_pico_mb": 329.26953125
+      }
+    }
+  },
+  "entorno": {
+    "fecha": "2026-11-20T18:46:21",
+    "procesador": "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+    "nucleos_fisicos": 4,
+    "nucleos_logicos": 8,
+    "frecuencia_max_mhz": 2611.0,
+    "ram_total_gb": 15.7,
+    "ram_disponible_gb_inicio": 4.5,
+    "carga_cpu_sistema_pct": 23.8,
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.14",
+    "conectado_a_corriente": true,
+    "hilos_entorno": {
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "NUMBA_NUM_THREADS": "4"
+    },
+    "versiones": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "shapely": "2.2.0",
+      "numba": "0.68.0",
+      "torch": "2.14.1+cpu"
+    }
+  },
+  "info": {
+    "nota": "método de control"
+  },
+  "rutas": 2323,
+  "viajes_procesados": 34633,
+  "viajes_en_rutas": 34633,
+  "repeticiones": [
+    {
+      "reloj_s": 6.045276799995918,
+      "cpu_s": 21.109375,
+      "cpu_pct": 349.18789822848566,
+      "ram_pico_mb": 776.32421875,
+      "ram_base_mb": 276.23828125,
+      "ram_incremento_mb": 500.0859375,
+      "ram_pico_proceso_mb": 776.32421875,
+      "procesos_hijos_max": 0,
+      "intervalo_muestreo_s": 0.1,
+      "muestras": 57,
+      "etapas": {
+        "memoria": {
+          "reloj_s": 0.15882150002289563,
+          "cpu_s": 0.15625,
+          "cpu_pct": 98.38088670455515,
+          "ram_pico_mb": 776.32421875
+        },
+        "cpu": {
+          "reloj_s": 5.814983099990059,
+          "cpu_s": 20.890625,
+          "cpu_pct": 359.2551283603166,
+          "ram_pico_mb": 381.515625
+        },
+        "agrupar": {
+          "reloj_s": 0.004454999987501651,
+          "cpu_s": 0.015625,
+          "cpu_pct": 350.72951838014365,
+          "ram_pico_mb": 336.10546875
+        }
+      }
+    },
+    {
+      "reloj_s": 5.926907900022343,
+      "cpu_s": 20.53125,
+      "cpu_pct": 346.4074412211231,
+      "ram_pico_mb": 772.01171875,
+      "ram_base_mb": 271.94140625,
+      "ram_incremento_mb": 500.0703125,
+      "ram_pico_proceso_mb": 772.015625,
+      "procesos_hijos_max": 0,
+      "intervalo_muestreo_s": 0.1,
+      "muestras": 56,
+      "etapas": {
+        "memoria": {
+          "reloj_s": 0.14987780002411455,
+          "cpu_s": 0.171875,
+          "cpu_pct": 114.6767566459784,
+          "ram_pico_mb": 772.01171875
+        },
+        "cpu": {
+          "reloj_s": 5.720775299996603,
+          "cpu_s": 20.3125,
+          "cpu_pct": 355.0655100893765,
+          "ram_pico_mb": 377.1484375
+        },
+        "agrupar": {
+          "reloj_s": 0.004273499944247305,
+          "cpu_s": 0.015625,
+          "cpu_pct": 365.6253703953667,
+          "ram_pico_mb": 331.8125
+        }
+      }
+    },
+    {
+      "reloj_s": 5.793677400040906,
+      "cpu_s": 20.0,
+      "cpu_pct": 345.2038941598438,
+      "ram_pico_mb": 769.52734375,
+      "ram_base_mb": 269.45703125,
+      "ram_incremento_mb": 500.0703125,
+      "ram_pico_proceso_mb": 769.52734375,
+      "procesos_hijos_max": 0,
+      "intervalo_muestreo_s": 0.1,
+      "muestras": 54,
+      "etapas": {
+        "memoria": {
+          "reloj_s": 0.16018160001840442,
+          "cpu_s": 0.15625,
+          "cpu_pct": 97.54553580564017,
+          "ram_pico_mb": 769.52734375
+        },
+        "cpu": {
+          "reloj_s": 5.551261899992824,
+          "cpu_s": 19.765625,
+          "cpu_pct": 356.0564310616574,
+          "ram_pico_mb": 374.71875
+        },
+        "agrupar": {
+          "reloj_s": 0.008212000015191734,
+          "cpu_s": 0.015625,
+          "cpu_pct": 190.27033574153236,
+          "ram_pico_mb": 329.26953125
+        }
+      }
+    }
+  ],
+  "condiciones_repeticiones": [
+    {
+      "fecha": "2026-11-20T18:46:00",
+      "carga_cpu_sistema_pct": 33.0,
+      "ram_disponible_gb_inicio": 4.4,
+      "conectado_a_corriente": true
+    },
+    {
+      "fecha": "2026-11-20T18:46:10",
+      "carga_cpu_sistema_pct": 28.8,
+      "ram_disponible_gb_inicio": 4.5,
+      "conectado_a_corriente": true
+    },
+    {
+      "fecha": "2026-11-20T18:46:21",
+      "carga_cpu_sistema_pct": 23.8,
+      "ram_disponible_gb_inicio": 4.5,
+      "conectado_a_corriente": true
+    }
+  ],
+  "huellas": [
+    "bf1a35d186432718",
+    "bf1a35d186432718",
+    "bf1a35d186432718"
+  ],
+  "resultado_identico_en_repeticiones": true,
+  "medicion_mediana": {
+    "reloj_s": 5.926907900022343,
+    "cpu_s": 20.53125,
+    "cpu_pct": 346.4074412211231,
+    "ram_pico_mb": 772.01171875,
+    "ram_base_mb": 271.94140625,
+    "ram_incremento_mb": 500.0703125
+  },
+  "etapas_mediana": {
+    "memoria": {
+      "reloj_s": 0.15882150002289563,
+      "cpu_s": 0.15625,
+      "ram_pico_mb": 772.01171875
+    },
+    "cpu": {
+      "reloj_s": 5.720775299996603,
+      "cpu_s": 20.3125,
+      "ram_pico_mb": 377.1484375
+    },
+    "agrupar": {
+      "reloj_s": 0.004454999987501651,
+      "cpu_s": 0.015625,
+      "ram_pico_mb": 331.8125
+    }
+  }
+}

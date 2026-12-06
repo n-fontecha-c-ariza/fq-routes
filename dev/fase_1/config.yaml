@@ -1,0 +1,77 @@
+# Configuración de la Fase 1 - Exploración de la muestra real o EDA
+# Las rutas son relativas a la carpeta de este archivo, dev/fase_1.
+
+paths:
+  raw_history: ../../org_samples/history_kc.csv
+  raw_trips: ../../org_samples/trips_kc.csv
+  data_dir: data          # PRIVADO, contiene coordenadas reales
+  outputs_dir: outputs    # PUBLICABLE, sin coordenadas reales
+  figures_dir: outputs/figuras
+  # Extracto de OSM de Geofabrik, común a todas las fases y sin datos personales
+  osm_pbf: ../recursos/osm/colombia-latest.osm.pbf
+
+# Área de estudio, rectángulo que contiene a Colombia continental.
+# Un punto fuera de este rango es una falla de captura, no un viaje real.
+area:
+  lat_min: -4.3
+  lat_max: 13.5
+  lng_min: -79.1
+  lng_max: -66.8
+
+cleaning:
+  # Velocidad máxima plausible en km/h calculada entre puntos consecutivos.
+  max_speed_kmh: 160
+  # Para la velocidad calculada solo se consideran pares de puntos separados
+  # al menos este tiempo. Con intervalos muy cortos, el error de posición
+  # del GPS domina y produce velocidades espurias.
+  min_dt_for_speed_s: 10
+
+stops:
+  # Un intervalo entre dos puntos consecutivos se considera "detenido" si la
+  # velocidad reportada de ambos extremos es <= stop_speed_kmh y el
+  # desplazamiento entre ellos es < stop_disp_m, el ruido de posición del GPS.
+  stop_speed_kmh: 2.0
+  stop_disp_m: 30
+
+artifacts:
+  # Señales de artefacto de nivel A. Valores calibrados en el notebook 03.
+  max_radius_of_gyration_m: 50
+  max_peak_speed_kmh: 10
+  max_moving_fraction: 0.10
+  # Maniobra es un viaje corto que nunca supera velocidad de maniobra o que vuelve a su origen
+  maneuver_max_distance_km: 0.5
+  # Inconsistencia entre distancia reportada, odómetro y longitud reconstruida
+  max_distance_ratio: 3.0
+  min_distance_for_ratio_km: 0.5
+  # Extremos más separados en línea recta que la distancia del odómetro. El odómetro
+  # subestima el recorrido hasta ~13 %, el p99 de la razón, por eso el margen.
+  max_straight_over_distance: 1.5
+  straight_margin_km: 0.2
+  # Relación distancia-duración, residuo robusto en múltiplos de MAD
+  residual_mad_k: 3.5
+
+min_trip:
+  # Nivel C, se calibra aquí y se aplica en la Fase 3
+  scenarios_distance_m: [0, 200, 300, 500, 1000]
+  scenarios_duration_min: [0, 2, 3, 5, 10]
+  scenarios_points: [0, 5, 8, 10, 15]
+  reconstruction_k: [3, 4, 5, 6, 8, 10, 12, 15, 20]
+
+places:
+  # Agrupación jerárquica de enlace completo con diámetro máximo de un lugar, que equivale a
+  # un radio de 250 m alrededor de su centro.
+  max_diameter_m: 500
+  diameter_sensitivity_m: [200, 300, 400, 500, 600, 800, 1000, 1200]
+  # Radio para considerar un viaje circular, con origen y destino en el mismo sitio
+  loop_radius_m: 250
+  min_trips_per_od: 3
+
+network:
+  # Red vial leída del extracto local de Geofabrik por rectángulos. Bogotá con todas las
+  # vías vehiculares y la región solo con vías principales, porque la muestra sale de Bogotá
+  # hacia Cundinamarca, Boyacá y Santander casi siempre por vías principales.
+  bogota_bbox: [-74.25, 4.45, -73.98, 4.85]   # [oeste, sur, este, norte]
+  region_bbox: [-74.45, 4.40, -72.85, 7.20]
+  region_highways: [motorway, motorway_link, trunk, trunk_link, primary, primary_link, secondary, secondary_link]
+  noise_min_speed_kmh: 10
+  noise_max_dist_m: 60

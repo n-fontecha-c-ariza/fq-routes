@@ -1,0 +1,9 @@
+# Fin de línea LF para todo el texto del repo, sin importar el equipo de quien hace el commit
+* text=auto eol=lf
+
+# Archivos binarios, git no les cambia el fin de línea ni muestra diferencias de texto
+*.parquet binary
+*.png binary
+*.pt binary
+*.gz binary
+*.pbf binary

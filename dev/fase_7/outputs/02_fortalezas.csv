@@ -1,0 +1,70 @@
+dimension,metodo,metrica,valor,unidad,orden,etiqueta,evidencia
+Recuperación de pares,DTW+DBSCAN,Pares recuperados,63.929146537842186,%,3,limitación,Fase 6
+Recuperación de pares,SPRV,Pares recuperados,87.60064412238326,%,1,fortaleza,Fase 6
+Recuperación de pares,DTCD,Pares recuperados,78.4219001610306,%,2,intermedio,Fase 6
+Recuperación de pares,DTW+DBSCAN,Cobertura de los viajes frecuentes,63.39224078420544,%,3,limitación,Fase 6
+Recuperación de pares,SPRV,Cobertura de los viajes frecuentes,78.5171890100787,%,1,fortaleza compartida,Fase 6
+Recuperación de pares,DTCD,Cobertura de los viajes frecuentes,77.70260941598785,%,1,fortaleza compartida,Fase 6
+Calidad de la ruta encontrada,DTW+DBSCAN,… condicional (pares recuperados),0.8958995845049913,0–1,2,limitación,Fase 6
+Calidad de la ruta encontrada,SPRV,… condicional (pares recuperados),0.9211307428083304,0–1,1,fortaleza compartida,Fase 6
+Calidad de la ruta encontrada,DTCD,… condicional (pares recuperados),0.9282321790493264,0–1,1,fortaleza compartida,Fase 6
+Calidad de la ruta encontrada,DTW+DBSCAN,Pares recuperados con exceso > 100 m,13.602015113350127,%,2,limitación,Fase 7
+Calidad de la ruta encontrada,SPRV,Pares recuperados con exceso > 100 m,9.926470588235292,%,1,fortaleza compartida,Fase 7
+Calidad de la ruta encontrada,DTCD,Pares recuperados con exceso > 100 m,8.829568788501026,%,1,fortaleza compartida,Fase 7
+Calidad de la ruta encontrada,DTW+DBSCAN,Fréchet mediana a la ruta base (recuperados),68.87607888831745,m,3,limitación,Fase 6
+Calidad de la ruta encontrada,SPRV,Fréchet mediana a la ruta base (recuperados),56.943693367470246,m,1,fortaleza,Fase 6
+Calidad de la ruta encontrada,DTCD,Fréchet mediana a la ruta base (recuperados),62.922947319965786,m,2,intermedio,Fase 6
+Compacidad por silueta,DTW+DBSCAN,2. Coeficiente de silueta (Fréchet),0.4527644095943226,−1–1,2,intermedio,Fase 6
+Compacidad por silueta,SPRV,2. Coeficiente de silueta (Fréchet),0.3203791211719453,−1–1,3,limitación,Fase 6
+Compacidad por silueta,DTCD,2. Coeficiente de silueta (Fréchet),0.5538952994564718,−1–1,1,fortaleza,Fase 6
+Compacidad por silueta,DTW+DBSCAN,… en los ámbitos comunes,0.4299428677777566,−1–1,2,intermedio,Fase 6
+Compacidad por silueta,SPRV,… en los ámbitos comunes,0.3206385485872924,−1–1,3,limitación,Fase 6
+Compacidad por silueta,DTCD,… en los ámbitos comunes,0.5744467176455862,−1–1,1,fortaleza,Fase 6
+Compacidad por silueta,DTW+DBSCAN,Viajes con silueta negativa,14.696920230710631,%,1,fortaleza compartida,Fase 6
+Compacidad por silueta,SPRV,Viajes con silueta negativa,26.064130066613977,%,3,limitación,Fase 6
+Compacidad por silueta,DTCD,Viajes con silueta negativa,10.198494182067078,%,1,fortaleza compartida,Fase 6
+Rutas válidas y falsos positivos,DTW+DBSCAN,Rutas válidas (par frecuente o visita repetida),73.08892355694228,%,2,intermedio,Fase 6
+Rutas válidas y falsos positivos,SPRV,Rutas válidas (par frecuente o visita repetida),71.06363214119833,%,2,limitación,Fase 6
+Rutas válidas y falsos positivos,DTCD,Rutas válidas (par frecuente o visita repetida),79.7752808988764,%,1,fortaleza,Fase 6
+Rutas válidas y falsos positivos,DTW+DBSCAN,Rutas con recorridos distintos (falsos positivos),0.0,%,1,fortaleza,Fase 6 y Fase 5
+Rutas válidas y falsos positivos,SPRV,Rutas con recorridos distintos (falsos positivos),0.2322340919647004,%,2,intermedio,Fase 6 y Fase 5
+Rutas válidas y falsos positivos,DTCD,Rutas con recorridos distintos (falsos positivos),2.9213483146067416,%,3,limitación,Fase 6 y Fase 5
+Costo del año completo,DTW+DBSCAN,"3. Tiempo de ejecución (reloj, año completo)",1.884010150000298,min,1,fortaleza,Fase 6
+Costo del año completo,SPRV,"3. Tiempo de ejecución (reloj, año completo)",3.96633791999969,min,2,intermedio,Fase 6
+Costo del año completo,DTCD,"3. Tiempo de ejecución (reloj, año completo)",14.515432516667836,min,3,limitación,Fase 6
+Costo del año completo,DTW+DBSCAN,4. RAM pico del proceso,930.0234375,MB,2,intermedio,Fase 6
+Costo del año completo,SPRV,4. RAM pico del proceso,787.3828125,MB,1,fortaleza,Fase 6
+Costo del año completo,DTCD,4. RAM pico del proceso,1243.1875,MB,3,limitación,Fase 6
+Costo del año completo,DTW+DBSCAN,5. CPU (tiempo de CPU),7.253385416666666,min,1,fortaleza,Fase 6
+Costo del año completo,SPRV,5. CPU (tiempo de CPU),15.199739583333333,min,2,intermedio,Fase 6
+Costo del año completo,DTCD,5. CPU (tiempo de CPU),57.30625,min,3,limitación,Fase 6
+Costo incremental,DTW+DBSCAN,Asignar un viaje nuevo (mediana),2.390799985732883,ms,2,intermedio,Fase 6
+Costo incremental,SPRV,Asignar un viaje nuevo (mediana),23.940749990288168,ms,3,limitación,Fase 6
+Costo incremental,DTCD,Asignar un viaje nuevo (mediana),0.9719000663608311,ms,1,fortaleza,Fase 6
+Costo incremental,DTW+DBSCAN,Coincidencia de la asignación con la corrida completa,97.33333333333334,%,1,fortaleza compartida,Fase 6
+Costo incremental,SPRV,Coincidencia de la asignación con la corrida completa,80.0,%,3,limitación,Fase 6
+Costo incremental,DTCD,Coincidencia de la asignación con la corrida completa,97.33333333333334,%,1,fortaleza compartida,Fase 6
+Eficiencia por índice,DTW+DBSCAN,6. Índice de eficiencia relativa (mejor = 1),1.0,0–1,1,fortaleza,Fase 6
+Eficiencia por índice,SPRV,6. Índice de eficiencia relativa (mejor = 1),0.7904453044685396,0–1,2,intermedio,Fase 6
+Eficiencia por índice,DTCD,6. Índice de eficiencia relativa (mejor = 1),0.1234088357265325,0–1,3,limitación,Fase 6
+Eficiencia por índice,DTW+DBSCAN,"… con la raíz del producto (α = 0,5)",0.9476084408857344,0–1,1,fortaleza compartida,Fase 6 y Fase 7
+Eficiencia por índice,SPRV,"… con la raíz del producto (α = 0,5)",1.0,0–1,1,fortaleza compartida,Fase 6 y Fase 7
+Eficiencia por índice,DTCD,"… con la raíz del producto (α = 0,5)",0.3752925279918723,0–1,3,limitación,Fase 6 y Fase 7
+Recorridos cortos,DTW+DBSCAN,"Pares recuperados, < 0.85 km",45.806451612903224,%,3,limitación,Fase 6 y Fase 7
+Recorridos cortos,SPRV,"Pares recuperados, < 0.85 km",79.35483870967742,%,1,fortaleza,Fase 6 y Fase 7
+Recorridos cortos,DTCD,"Pares recuperados, < 0.85 km",68.38709677419355,%,2,intermedio,Fase 6 y Fase 7
+Recorridos cortos,DTW+DBSCAN,"Pares recuperados, 0.85–2.7 km",56.05095541401274,%,3,limitación,Fase 6 y Fase 7
+Recorridos cortos,SPRV,"Pares recuperados, 0.85–2.7 km",86.62420382165605,%,1,fortaleza,Fase 6 y Fase 7
+Recorridos cortos,DTCD,"Pares recuperados, 0.85–2.7 km",77.70700636942675,%,2,intermedio,Fase 6 y Fase 7
+Recorridos largos,DTW+DBSCAN,"Pares recuperados, > 6.0 km",89.47368421052632,%,2,limitación,Fase 6 y Fase 7
+Recorridos largos,SPRV,"Pares recuperados, > 6.0 km",96.05263157894737,%,1,fortaleza,Fase 6 y Fase 7
+Recorridos largos,DTCD,"Pares recuperados, > 6.0 km",90.78947368421053,%,2,intermedio,Fase 6 y Fase 7
+Recorridos largos,DTW+DBSCAN,Falsos positivos en rutas de > 6.0 km,0.0,%,1,fortaleza,"Fase 6, Fase 5 y Fase 7"
+Recorridos largos,SPRV,Falsos positivos en rutas de > 6.0 km,0.5891016200294551,%,2,intermedio,"Fase 6, Fase 5 y Fase 7"
+Recorridos largos,DTCD,Falsos positivos en rutas de > 6.0 km,7.037037037037037,%,3,limitación,"Fase 6, Fase 5 y Fase 7"
+Escala con el volumen,DTW+DBSCAN,Pendiente del tiempo frente a los viajes en el centro del rango,1.9578671411131157,-,2,limitación,Fase 6
+Escala con el volumen,SPRV,Pendiente del tiempo frente a los viajes en el centro del rango,1.866850426975481,-,2,intermedio,Fase 6
+Escala con el volumen,DTCD,Pendiente del tiempo frente a los viajes en el centro del rango,1.4890585359433064,-,1,fortaleza,Fase 6
+Estabilidad entre ejecuciones,DTW+DBSCAN,"ARI mínimo entre ejecuciones, 1 = idénticas",1.0,-,1,fortaleza compartida,Fase 6
+Estabilidad entre ejecuciones,SPRV,"ARI mínimo entre ejecuciones, 1 = idénticas",1.0,-,1,fortaleza compartida,Fase 6
+Estabilidad entre ejecuciones,DTCD,"ARI mínimo entre ejecuciones, 1 = idénticas",0.9442967029708256,-,3,limitación,Fase 6

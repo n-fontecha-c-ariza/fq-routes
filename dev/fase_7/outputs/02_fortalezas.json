@@ -1,0 +1,127 @@
+{
+  "tramos_km": [
+    0.85,
+    2.7,
+    6.0
+  ],
+  "falsos_mas_40km": {
+    "DTCD": {
+      "size": 119,
+      "sum": 38
+    },
+    "DTW+DBSCAN": {
+      "size": 19,
+      "sum": 0
+    },
+    "SPRV": {
+      "size": 37,
+      "sum": 4
+    }
+  },
+  "cruces_volumen": {
+    "ram": {
+      "DTW+DBSCAN = SPRV": {
+        "viajes": 20724,
+        "fraccion_del_anio": 0.457
+      },
+      "DTW+DBSCAN = DTCD": null,
+      "SPRV = DTCD": null
+    },
+    "tiempo": {
+      "DTW+DBSCAN alcanza a SPRV": {
+        "factor_mas_temprano": 9.2,
+        "factor_mas_tardio": null,
+        "dentro_de_x": 50
+      },
+      "DTW+DBSCAN alcanza a DTCD": {
+        "factor_mas_temprano": 19.3,
+        "factor_mas_tardio": 3764.7,
+        "dentro_de_x": 50
+      },
+      "SPRV alcanza a DTCD": {
+        "factor_mas_temprano": 8.9,
+        "factor_mas_tardio": 2893.2,
+        "dentro_de_x": 50
+      }
+    }
+  },
+  "resumen": {
+    "DTW+DBSCAN": {
+      "fortaleza": [
+        "Rutas con recorridos distintos (falsos positivos)",
+        "3. Tiempo de ejecución (reloj, año completo)",
+        "5. CPU (tiempo de CPU)",
+        "6. Índice de eficiencia relativa (mejor = 1)",
+        "Falsos positivos en rutas de > 6.0 km"
+      ],
+      "fortaleza compartida": [
+        "Viajes con silueta negativa",
+        "Coincidencia de la asignación con la corrida completa",
+        "… con la raíz del producto (α = 0,5)",
+        "ARI mínimo entre ejecuciones, 1 = idénticas"
+      ],
+      "limitación": [
+        "Pares recuperados",
+        "Cobertura de los viajes frecuentes",
+        "… condicional (pares recuperados)",
+        "Pares recuperados con exceso > 100 m",
+        "Fréchet mediana a la ruta base (recuperados)",
+        "Pares recuperados, < 0.85 km",
+        "Pares recuperados, 0.85–2.7 km",
+        "Pares recuperados, > 6.0 km",
+        "Pendiente del tiempo frente a los viajes en el centro del rango"
+      ]
+    },
+    "SPRV": {
+      "fortaleza": [
+        "Pares recuperados",
+        "Fréchet mediana a la ruta base (recuperados)",
+        "4. RAM pico del proceso",
+        "Pares recuperados, < 0.85 km",
+        "Pares recuperados, 0.85–2.7 km",
+        "Pares recuperados, > 6.0 km"
+      ],
+      "fortaleza compartida": [
+        "Cobertura de los viajes frecuentes",
+        "… condicional (pares recuperados)",
+        "Pares recuperados con exceso > 100 m",
+        "… con la raíz del producto (α = 0,5)",
+        "ARI mínimo entre ejecuciones, 1 = idénticas"
+      ],
+      "limitación": [
+        "2. Coeficiente de silueta (Fréchet)",
+        "… en los ámbitos comunes",
+        "Viajes con silueta negativa",
+        "Rutas válidas (par frecuente o visita repetida)",
+        "Asignar un viaje nuevo (mediana)",
+        "Coincidencia de la asignación con la corrida completa"
+      ]
+    },
+    "DTCD": {
+      "fortaleza": [
+        "2. Coeficiente de silueta (Fréchet)",
+        "… en los ámbitos comunes",
+        "Rutas válidas (par frecuente o visita repetida)",
+        "Asignar un viaje nuevo (mediana)",
+        "Pendiente del tiempo frente a los viajes en el centro del rango"
+      ],
+      "fortaleza compartida": [
+        "Cobertura de los viajes frecuentes",
+        "… condicional (pares recuperados)",
+        "Pares recuperados con exceso > 100 m",
+        "Viajes con silueta negativa",
+        "Coincidencia de la asignación con la corrida completa"
+      ],
+      "limitación": [
+        "Rutas con recorridos distintos (falsos positivos)",
+        "3. Tiempo de ejecución (reloj, año completo)",
+        "4. RAM pico del proceso",
+        "5. CPU (tiempo de CPU)",
+        "6. Índice de eficiencia relativa (mejor = 1)",
+        "… con la raíz del producto (α = 0,5)",
+        "Falsos positivos en rutas de > 6.0 km",
+        "ARI mínimo entre ejecuciones, 1 = idénticas"
+      ]
+    }
+  }
+}

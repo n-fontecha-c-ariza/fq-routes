@@ -1,0 +1,369 @@
+{
+  "ruta_base": {
+    "regla": "mas_usada",
+    "pares_base_distinta_de_variante_0": 89,
+    "pares_variante_0_bajo_50pct": 123,
+    "cuota_variante_0_mediana": 0.8235294117647058,
+    "pares_sin_viajes_variante_0": 1
+  },
+  "paso": {
+    "prueba": [
+      {
+        "paso_m": 100,
+        "error_mediana_m": 5.918010291055946,
+        "error_p95_m": 26.385123439034437
+      },
+      {
+        "paso_m": 50,
+        "error_mediana_m": 2.6437097885258467,
+        "error_p95_m": 10.115229671965077
+      },
+      {
+        "paso_m": 25,
+        "error_mediana_m": 1.186819361639614,
+        "error_p95_m": 5.361149265228824
+      },
+      {
+        "paso_m": "60 puntos",
+        "error_mediana_m": 2.5209114719646095,
+        "error_p95_m": 70.49028084199648
+      }
+    ],
+    "paso_elegido_m": 50.0,
+    "frechet_referencia_mediana_m": 118.55416831566514
+  },
+  "piso_y_dref": {
+    "mas_usada": {
+      "viajes_ruta_base": 11200,
+      "piso_mediana_m": 70.54923153396962,
+      "piso_p90_m": 150.0822164927452,
+      "pares_con_variantes": 356,
+      "d_ref_m": 499.9668342345374,
+      "d_ref_p75_m": 603.8814740477911,
+      "separacion_cuartiles_m": [
+        395.9,
+        500.0,
+        603.9
+      ]
+    },
+    "variante_0": {
+      "viajes_ruta_base": 10691,
+      "piso_mediana_m": 70.54923153396962,
+      "piso_p90_m": 150.0822164927452,
+      "pares_con_variantes": 356,
+      "d_ref_m": 499.8042846771119,
+      "d_ref_p75_m": 597.5952720014976,
+      "separacion_cuartiles_m": [
+        394.4,
+        499.8,
+        597.6
+      ]
+    }
+  },
+  "precision": {
+    "DTW+DBSCAN": {
+      "pares_frecuentes": 621.0,
+      "pares_recuperados": 397.0,
+      "pares_recuperados_pct": 63.92914653784219,
+      "cobertura_viajes_frecuentes_pct": 63.39224078420544,
+      "rutas": 1282.0,
+      "rutas_por_par_recuperado": 1.544080604534005,
+      "pureza_media_ponderada": 0.7291507612161494,
+      "precision_todos": 0.5727409582101152,
+      "precision_todos_p75": 0.5801417980481572,
+      "precision_recuperados": 0.8958995845049912,
+      "precision_todos_variante_0": 0.5229925445160241,
+      "precision_todos_mayoria": 0.544212984214322,
+      "pares_recuperados_mayoria": 376.0,
+      "cobertura_mayoria_pct": 59.12605274057711,
+      "d_mediana_m": 68.87607888831745,
+      "exceso_mediana_m": 0.0,
+      "exceso_p90_m": 300.56605961218366,
+      "puntaje_1_pct": 74.55919395465995,
+      "puntaje_0_recuperados_pct": 4.282115869017632,
+      "variante_cercana_mediana_m": 79.72526282505193,
+      "rutas_de_par_frecuente": 613.0,
+      "rutas_par_con_menos_de_50pct": 24.0
+    },
+    "SPRV": {
+      "pares_frecuentes": 621.0,
+      "pares_recuperados": 544.0,
+      "pares_recuperados_pct": 87.60064412238326,
+      "cobertura_viajes_frecuentes_pct": 78.5171890100787,
+      "rutas": 2153.0,
+      "rutas_por_par_recuperado": 2.020220588235294,
+      "pureza_media_ponderada": 0.8607441154138192,
+      "precision_todos": 0.806916463909391,
+      "precision_todos_p75": 0.8152090784725441,
+      "precision_recuperados": 0.9211307428083304,
+      "precision_todos_variante_0": 0.7400325488280611,
+      "precision_todos_mayoria": 0.7802245712780326,
+      "pares_recuperados_mayoria": 523.0,
+      "cobertura_mayoria_pct": 75.18293524782548,
+      "d_mediana_m": 56.943693367470246,
+      "exceso_mediana_m": 0.0,
+      "exceso_p90_m": 62.31496131089826,
+      "puntaje_1_pct": 78.125,
+      "puntaje_0_recuperados_pct": 2.7573529411764706,
+      "variante_cercana_mediana_m": 72.48953624277964,
+      "rutas_de_par_frecuente": 1099.0,
+      "rutas_par_con_menos_de_50pct": 58.0
+    },
+    "DTCD": {
+      "pares_frecuentes": 621.0,
+      "pares_recuperados": 487.0,
+      "pares_recuperados_pct": 78.42190016103059,
+      "cobertura_viajes_frecuentes_pct": 77.70260941598785,
+      "rutas": 1335.0,
+      "rutas_por_par_recuperado": 1.3901437371663243,
+      "pureza_media_ponderada": 0.823930105138457,
+      "precision_todos": 0.7279373127166214,
+      "precision_todos_p75": 0.7341125729393131,
+      "precision_recuperados": 0.9282321790493263,
+      "precision_todos_variante_0": 0.6638074071355919,
+      "precision_todos_mayoria": 0.7106210341981558,
+      "pares_recuperados_mayoria": 474.0,
+      "cobertura_mayoria_pct": 74.98964517465139,
+      "d_mediana_m": 62.922947319965786,
+      "exceso_mediana_m": 0.0,
+      "exceso_p90_m": 69.2917989448862,
+      "puntaje_1_pct": 68.78850102669405,
+      "puntaje_0_recuperados_pct": 2.8747433264887063,
+      "variante_cercana_mediana_m": 68.79630165260465,
+      "rutas_de_par_frecuente": 677.0,
+      "rutas_par_con_menos_de_50pct": 16.0
+    }
+  },
+  "rutas_tipo": {
+    "DTW+DBSCAN": {
+      "par frecuente": 613,
+      "visita repetida": 324,
+      "mismo corredor": 345,
+      "recorridos distintos": 0,
+      "rutas": 1282,
+      "rutas_validas_pct": 73.08892355694228,
+      "falsos_positivos_pct": 0.0
+    },
+    "SPRV": {
+      "par frecuente": 1099,
+      "visita repetida": 431,
+      "mismo corredor": 618,
+      "recorridos distintos": 5,
+      "rutas": 2153,
+      "rutas_validas_pct": 71.06363214119833,
+      "falsos_positivos_pct": 0.23223409196470043
+    },
+    "DTCD": {
+      "par frecuente": 677,
+      "visita repetida": 388,
+      "mismo corredor": 231,
+      "recorridos distintos": 39,
+      "rutas": 1335,
+      "rutas_validas_pct": 79.7752808988764,
+      "falsos_positivos_pct": 2.9213483146067416
+    }
+  },
+  "tope_silueta": {
+    "prueba": [
+      {
+        "tope": 60,
+        "dif_mediana_max": 0.0019116771134533583,
+        "DTW+DBSCAN": 0.000994393939240945,
+        "SPRV": 0.0019116771134533583,
+        "DTCD": 0.0010467753662544432
+      },
+      {
+        "tope": 100,
+        "dif_mediana_max": 0.0004217151981142919,
+        "DTW+DBSCAN": 0.00041593259122507664,
+        "SPRV": 0.0004217151981142919,
+        "DTCD": 0.0003977987412193129
+      },
+      {
+        "tope": 200,
+        "dif_mediana_max": 0.0,
+        "DTW+DBSCAN": 0.0,
+        "SPRV": 0.0,
+        "DTCD": 0.0
+      },
+      {
+        "tope": 400,
+        "dif_mediana_max": 0.0,
+        "DTW+DBSCAN": 0.0,
+        "SPRV": 0.0,
+        "DTCD": 0.0
+      }
+    ],
+    "tope_elegido": 60
+  },
+  "silueta_costo_s": 11.08266305923462,
+  "silueta": {
+    "ambitos_comunes": 175,
+    "por_metodo": {
+      "DTW+DBSCAN": {
+        "silueta": 0.4527644095943226,
+        "silueta_mediana": 0.5459326954649144,
+        "viajes_cubiertos": 18378,
+        "cobertura_procesados_pct": 53.06499581324171,
+        "cobertura_en_ruta_pct": 82.53469259442224,
+        "ambitos": 285,
+        "silueta_ambitos_comunes": 0.42994286777775664,
+        "silueta_negativa_pct": 14.696920230710633
+      },
+      "SPRV": {
+        "silueta": 0.32037912117194556,
+        "silueta_mediana": 0.36767657950411464,
+        "viajes_cubiertos": 17714,
+        "cobertura_procesados_pct": 51.147749256489476,
+        "cobertura_en_ruta_pct": 89.6684383700329,
+        "ambitos": 314,
+        "silueta_ambitos_comunes": 0.32063854858729285,
+        "silueta_negativa_pct": 26.064130066613977
+      },
+      "DTCD": {
+        "silueta": 0.5538952994564719,
+        "silueta_mediana": 0.6481349146005949,
+        "viajes_cubiertos": 16071,
+        "cobertura_procesados_pct": 46.40371899633298,
+        "cobertura_en_ruta_pct": 79.32770620464979,
+        "ambitos": 222,
+        "silueta_ambitos_comunes": 0.5744467176455866,
+        "silueta_negativa_pct": 10.198494182067078
+      },
+      "dtcd_s7": {
+        "silueta": 0.54436587923209,
+        "silueta_mediana": 0.6314969706609568,
+        "viajes_cubiertos": 16358,
+        "cobertura_procesados_pct": 47.232408396615945,
+        "cobertura_en_ruta_pct": 80.00195627720448,
+        "ambitos": 231,
+        "silueta_ambitos_comunes": 0.562563700493513,
+        "silueta_negativa_pct": 10.172392713045603
+      },
+      "dtcd_s2027": {
+        "silueta": 0.5317588874320166,
+        "silueta_mediana": 0.6099099545733082,
+        "viajes_cubiertos": 16579,
+        "cobertura_procesados_pct": 47.87052810902896,
+        "cobertura_en_ruta_pct": 78.46561597803966,
+        "ambitos": 233,
+        "silueta_ambitos_comunes": 0.5498040143310238,
+        "silueta_negativa_pct": 9.861873454369986
+      }
+    },
+    "por_tipo_de_ruta": {
+      "DTW+DBSCAN": {
+        "mismo corredor": {
+          "mean": 0.485,
+          "size": 674
+        },
+        "par frecuente": {
+          "mean": 0.661,
+          "size": 9028
+        },
+        "visita repetida": {
+          "mean": 0.233,
+          "size": 8676
+        }
+      },
+      "SPRV": {
+        "mismo corredor": {
+          "mean": 0.144,
+          "size": 1399
+        },
+        "par frecuente": {
+          "mean": 0.42,
+          "size": 12353
+        },
+        "recorridos distintos": {
+          "mean": 0.372,
+          "size": 10
+        },
+        "visita repetida": {
+          "mean": 0.071,
+          "size": 3952
+        }
+      },
+      "DTCD": {
+        "mismo corredor": {
+          "mean": 0.577,
+          "size": 355
+        },
+        "par frecuente": {
+          "mean": 0.711,
+          "size": 9759
+        },
+        "recorridos distintos": {
+          "mean": 0.77,
+          "size": 4
+        },
+        "visita repetida": {
+          "mean": 0.295,
+          "size": 5953
+        }
+      }
+    }
+  },
+  "semillas_dtcd": {
+    "tabla": [
+      {
+        "semilla": 42,
+        "rutas": 1335,
+        "pares_recuperados": 487,
+        "cobertura_pct": 77.70260941598785,
+        "precision_todos": 0.7279373127166214,
+        "silueta": 0.5538952994564719,
+        "epocas": 33
+      },
+      {
+        "semilla": 7,
+        "rutas": 1376,
+        "pares_recuperados": 482,
+        "cobertura_pct": 77.37815822173133,
+        "precision_todos": 0.723265527898312,
+        "silueta": 0.54436587923209,
+        "epocas": 20
+      },
+      {
+        "semilla": 2027,
+        "rutas": 1374,
+        "pares_recuperados": 464,
+        "cobertura_pct": 75.3417092365042,
+        "precision_todos": 0.6938471617002244,
+        "silueta": 0.5317588874320166,
+        "epocas": 26
+      }
+    ],
+    "ari": {
+      "dtcd - dtcd_s7": 0.984571470289619,
+      "dtcd - dtcd_s2027": 0.9476931990906224,
+      "dtcd_s7 - dtcd_s2027": 0.9442967029708256
+    },
+    "rango": {
+      "rutas": [
+        1335.0,
+        1376.0
+      ],
+      "pares_recuperados": [
+        464.0,
+        487.0
+      ],
+      "cobertura_pct": [
+        75.3417092365042,
+        77.70260941598785
+      ],
+      "precision_todos": [
+        0.6938471617002244,
+        0.7279373127166214
+      ],
+      "silueta": [
+        0.5317588874320166,
+        0.5538952994564719
+      ],
+      "epocas": [
+        20.0,
+        33.0
+      ]
+    }
+  }
+}

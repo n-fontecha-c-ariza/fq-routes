@@ -1,0 +1,44 @@
+# Configuración de la Fase 3 - Preparación y limpieza de los datos
+# Las rutas son relativas a la carpeta de este archivo, dev/fase_3.
+
+paths:
+  # Muestra sintética de la Fase 2, con el mismo esquema que la muestra real
+  muestra: ../fase_2/outputs/muestra_sintetica
+  # Umbrales de limpieza y de artefactos de nivel A. Se leen del config de la Fase 1, que es
+  # su única fuente, calibrados en fase_1/notebooks/03
+  fase1_config: ../fase_1/config.yaml
+  # PRIVADO, solo lectura. Extremos de los viajes reales, para medir en el notebook 02 cuánto
+  # varía la posición de un mismo lugar. Solo se publican distribuciones, nunca coordenadas.
+  fase1_data: ../fase_1/data
+  data_dir: data          # intermedios pesados
+  outputs_dir: outputs    # PUBLICABLE, la muestra es sintética
+  figures_dir: outputs/figuras
+
+nivel_c:
+  # Viaje mínimo útil para los métodos según la Fase 1, por distancia reportada y puntos.
+  # Sin criterio de duración.
+  distancia_min_m: 300
+  puntos_min: 8
+
+zonas:
+  # Zona es un grupo de extremos de viaje con enlace completo, como los lugares de la Fase 1,
+  # con un diámetro máximo mayor. El grupo de comparación de los métodos es el par dirigido
+  # de zona de origen a zona de destino, para toda la flota. Los circulares van aparte.
+  # Microgrupos, extremos unidos en cadena a menos de esta distancia, ~2σ del ruido GPS con
+  # σ = 4,36 m, antes del enlace completo, para que la jerarquía quepa en memoria
+  microgrupo_m: 10
+  diametros_km: [0.5, 0.75, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0]
+  # Estabilidad ante la variación real de los extremos dentro de un lugar en la Fase 1
+  repeticiones_desplazamiento: 5
+  # Medición de la velocidad de la implementación de referencia de DTW
+  pares_medicion_dtw: 2000
+  semilla: 42
+  # Regla de elección fijada antes del barrido. Menor diámetro con 0 pares frecuentes
+  # partidos, estabilidad en meseta, es decir que el tamaño siguiente la mejora menos de
+  # meseta_pp puntos porcentuales, y costo DTW estimado <= presupuesto. El presupuesto es 2 h
+  # en un núcleo con la implementación de referencia, menos de 20 min en los 7 procesos que
+  # usa el proyecto, para que la Fase 4 pueda repetir DTW en sus análisis de sensibilidad.
+  meseta_pp: 1.0
+  presupuesto_horas_dtw: 2.0
+  # Diámetro elegido. El notebook 02 se detiene si su barrido da otro valor
+  diametro_km: 2.0

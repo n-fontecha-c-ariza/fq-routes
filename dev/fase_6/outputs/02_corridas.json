@@ -1,0 +1,41 @@
+{
+  "reposo": {
+    "temperatura_reposo_k": 322.0,
+    "otros_cpu_reposo_pct": 51.486644724136546,
+    "otros_cpu_reposo_p90_pct": 77.32089604730047,
+    "chequeo_previo": {
+      "conectado": true,
+      "ram_disponible_gb": 6.6,
+      "aplicaciones_prohibidas_abiertas": [],
+      "ok": true
+    }
+  },
+  "descarte": {
+    "x_pct": 5,
+    "limite_otros_pct": 76.48664472413654,
+    "marcadas": [],
+    "descartadas": [
+      {
+        "metodo": "dtw_dbscan",
+        "ventana": "m03",
+        "rep": 3.0,
+        "rendimiento_mediana_pct": 139.6714810345792,
+        "otros_cpu_mediana_pct": 80.70989810654561,
+        "carpeta": "m03\\dtw_dbscan\\rep_3_descartada"
+      }
+    ]
+  },
+  "validacion": {
+    "corridas": 56,
+    "faltan": [],
+    "todas_conectadas": true,
+    "identico_en_repeticiones": true,
+    "igual_a_fase_4": {
+      "dtw_dbscan": true,
+      "sprv": true,
+      "dtcd": true
+    }
+  },
+  "temperatura_reposo_k": 322.0,
+  "duracion_total_h": 4.183055555555556
+}

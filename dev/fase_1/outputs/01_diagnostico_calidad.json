@@ -1,0 +1,78 @@
+{
+  "vehiculos_historial": [
+    "KC1184"
+  ],
+  "vehiculos_viajes": [
+    "KC1184"
+  ],
+  "rango_historial": [
+    "2025-06-01T00:04:04",
+    "2026-10-13T19:54:57"
+  ],
+  "rango_viajes": [
+    "2025-06-01T13:20:56",
+    "2026-10-10T18:57:12"
+  ],
+  "puntos_fuera_de_colombia": 0,
+  "puntos_lat_lng_cero": 0,
+  "velocidad_reportada_max_kmh": 127.0,
+  "zona_horaria_desfase_optimo_h": 0,
+  "duplicados_exactos": 1801,
+  "filas_con_marca_de_tiempo_repetida": 8383,
+  "grupos_misma_marca_valores_distintos": 2402,
+  "dispersion_misma_marca_m": {
+    "count": 2402.0,
+    "mean": 101.0,
+    "std": 356.9,
+    "min": 0.0,
+    "50%": 35.8,
+    "90%": 240.7,
+    "99%": 757.8,
+    "max": 12688.8
+  },
+  "odometro_retrocesos": 256,
+  "odometro_retroceso_max_km": 12.199999999999818,
+  "odometro_resolucion_km": 0.1,
+  "duracion_max_discrepancia_s": 1.8189894035458565e-12,
+  "viajes_traslapados_con_siguiente": 10,
+  "traslape_max_s": 311.0,
+  "viajes_contiguos_<=5s": 32,
+  "trip_id_duplicados": 0,
+  "distance_vs_odometro_nota": "se valida en el notebook 02 con los puntos asignados",
+  "idle_cero_fraccion": 0.804177545691906,
+  "idle_mayor_que_duracion": 0,
+  "puntos_dentro_de_viajes_fraccion": 0.4588352874168485,
+  "puntos_en_movimiento": 53589,
+  "puntos_en_movimiento_fuera_de_viajes": 17992,
+  "intervalo_global_s": {
+    "count": 88777.0,
+    "mean": 486.4,
+    "std": 625.6,
+    "min": 1.0,
+    "5%": 5.0,
+    "25%": 24.0,
+    "50%": 65.0,
+    "75%": 894.0,
+    "95%": 1804.0,
+    "max": 5414.0
+  },
+  "viajes_por_mes": {
+    "2025-06": 46,
+    "2025-07": 44,
+    "2025-08": 42,
+    "2025-09": 33,
+    "2025-10": 33,
+    "2025-11": 32,
+    "2025-12": 52,
+    "2026-01": 93,
+    "2026-02": 25,
+    "2026-03": 45,
+    "2026-04": 56,
+    "2026-05": 70,
+    "2026-06": 47,
+    "2026-07": 43,
+    "2026-08": 41,
+    "2026-09": 48,
+    "2026-10": 16
+  }
+}

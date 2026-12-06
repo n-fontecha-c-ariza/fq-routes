@@ -1,0 +1,150 @@
+# Configuración de la Fase 6 - Evaluación de resultados con criterios definidos
+# Las rutas son relativas a la carpeta de este archivo, dev/fase_6.
+# Las reglas y umbrales se fijan aquí ANTES de mirar los resultados de los métodos. La única
+# excepción son la ruta base y el desempate del par mayoritario, que se revisaron después.
+
+paths:
+  dataset: ../fase_3/outputs/dataset_preparado
+  # comun y parámetros de los tres métodos son los de la Fase 4, sin copiarlos, con
+  # fqroutes.correr. No se cambia ninguno.
+  parametros_de: ../fase_4/config.yaml
+  # Verdad terreno, referencia de la evaluación. No cambia ningún parámetro.
+  verdad_terreno: ../fase_2/outputs/muestra_sintetica
+  # Salidas de la Fase 4, con huellas de referencia y cifras que esta fase reemplaza.
+  salidas_fase4: ../fase_4/outputs
+  repeticiones_fase4: ../fase_4/data
+  data_dir: data          # ventanas, corridas medidas, distancias de Fréchet
+  outputs_dir: outputs    # PUBLICABLE, la muestra es sintética
+  figures_dir: outputs/figuras
+
+medicion:
+  # Mismo presupuesto que la Fase 4, 4 hilos que son los núcleos físicos del i5-1145G7.
+  hilos: 4
+  # El muestreo queda solo para el perfil de la corrida. La cifra de RAM es el pico del
+  # proceso que registra Windows.
+  intervalo_muestreo_s: 0.1
+
+control:
+  # Verificación de la medición en el notebook 01, con un método de control de 500 MB
+  # conocidos y picos cortos, 5 picos de 300 MB de pocas decenas de ms.
+  repeticiones: 3
+  # Tolerancia del incremento de RAM del control frente a los 500 MB conocidos
+  tolerancia_mb: 10
+
+escala:
+  # Escala es la cantidad de viajes con la flota fija. Ventanas de tiempo anidadas desde el
+  # inicio del año con los primeros 3, 6 y 9 meses y el año completo de 12. Mismos parámetros de
+  # la Fase 4. DTCD se reentrena en cada ventana. La precisión y la silueta solo con el año.
+  inicio: "2027-01-01"
+  meses: [3, 6, 9, 12]
+  # Extrapolación declarada, no medida, del costo con la pendiente ajustada
+  extrapolar_factores: [2, 5]
+
+protocolo:
+  # Repeticiones, 5 con el año completo para las cifras de la matriz y 3 por ventana para la curva.
+  repeticiones_anio: 5
+  repeticiones_ventana: 3
+  # Orden de los bloques aleatorizados
+  semilla_orden: 6
+  # Pausas de 60 s después de una corrida de menos de 300 s. Después de una larga, al menos
+  # 180 s y hasta que la temperatura vuelva al reposo + 1 K, con tope de 600 s.
+  umbral_corrida_larga_s: 300
+  pausa_corta_s: 60
+  pausa_larga_min_s: 180
+  pausa_larga_max_s: 600
+  delta_temperatura_k: 1.0
+  # Segundos de reposo para medir la temperatura y la CPU de los demás procesos de referencia,
+  # antes de la primera corrida
+  reposo_referencia_s: 60
+  # Chequeo previo, el plan no arranca si falla. Equipo conectado, RAM libre y ninguna de estas
+  # aplicaciones abierta. Navegadores, videollamadas y reproductores usan CPU de forma continua
+  # aunque no se usen.
+  ram_libre_min_gb: 4
+  procesos_prohibidos: [chrome.exe, firefox.exe, opera.exe, brave.exe, ms-teams.exe, teams.exe, zoom.exe, spotify.exe, vlc.exe]
+  # Otros procesos, donde 100 es un núcleo lógico. Antes de cada corrida, su CPU mediana durante
+  # chequeo_previo_s no debe superar la de reposo + otros_cpu_delta_pct. Si la supera, se
+  # espera hasta espera_otros_max_s. Se toma un cuarto de núcleo lógico porque con 4 hilos en 4
+  # núcleos físicos con 2 hilos cada uno, cualquier carga sostenida comparte núcleo con el método.
+  otros_cpu_delta_pct: 25
+  chequeo_previo_s: 10
+  espera_otros_max_s: 1800
+  # Reglas de descarte. Una repetición se marca y se repite una vez si
+  # - su rendimiento mediano, en % de la frecuencia nominal, queda más de este % por debajo de
+  #   la mediana de su grupo de método y ventana. Valor fijado con la prueba del notebook 01.
+  # - o la CPU mediana de los demás procesos durante la corrida supera la de reposo +
+  #   otros_cpu_delta_pct.
+  caida_rendimiento_max_pct: 5
+  # Semillas extra de DTCD, con el año completo, al final y fuera de las cifras
+  semillas_extra_dtcd: [7, 2027]
+  # Con true el notebook 02 lanza las corridas que falten. Con false solo lee y valida las que hay.
+  relanzar: false
+
+incremental:
+  # Costo incremental por viaje con una muestra estratificada por tamaño del ámbito, en cuartiles
+  # de viajes del ámbito, quitando cada viaje y midiendo cuánto cuesta agregarlo.
+  viajes_muestra: 300
+  semilla: 61
+  repeticiones_tiempo: 3
+
+frechet:
+  # Paso de remuestreo de la Fréchet discreta. La regla toma el paso más grueso cuya Fréchet
+  # difiere de la de referencia con paso de 10 m en no más de σ del ruido GPS, 4,36 m como en la
+  # Fase 4, en la mediana de una muestra de pares de medoide y ruta base.
+  pasos_candidatos_m: [100, 50, 25]
+  paso_referencia_m: 10
+  tolerancia_m: 4.36
+  pares_muestra: 300
+  semilla: 62
+  # Silueta con el mismo paso y un tope de puntos por viaje. La regla toma el menor tope cuya
+  # silueta por ámbito difiere de la de sin tope en no más de 0,01 en la mediana de una muestra
+  # de ámbitos.
+  topes_candidatos: [60, 100, 200, 400]
+  tolerancia_silueta: 0.01
+  ambitos_muestra_silueta: 100
+
+precision:
+  # Precisión de un par frecuente. Es la Fréchet entre el medoide de su ruta más grande y la
+  # ruta base, menos el piso del par, que es la mediana de la Fréchet de sus viajes de la ruta
+  # base a la ruta base. Puntaje = max(0, 1 - exceso / d_ref). d_ref es un cuantil de la
+  # separación entre la ruta base y su variante más cercana, en los pares con más de una
+  # variante. Los pares no recuperados tienen puntaje 0.
+  # Ruta base es la variante más usada del par y en empate la de menor número. La variante 0,
+  # la primera generada, no es la más usada en 89 de los 621 pares con los viajes del
+  # dataset preparado, y queda como sensibilidad,
+  # o la más usada si ningún viaje del par usa la 0.
+  # Par mayoritario es el par más frecuente entre los viajes de la ruta, con desempate explícito
+  # en evaluacion.par_por_ruta. Sensibilidad con mayoría estricta, >= 50 % de los viajes.
+  ruta_base: mas_usada
+  ruta_base_sensibilidad: variante_0
+  pureza_min_sensibilidad: 0.5
+  cuantil_d_ref: 0.5
+  cuantil_d_ref_sensibilidad: 0.75
+  # Visita repetida legítima es una ruta de atípicos con >= 3 viajes al mismo par de lugares de
+  # 500 m de la Fase 3, como en la Fase 4
+  min_viajes_visita: 3
+
+extrapolacion:
+  # La pendiente del costo se ajusta frente a los viajes procesados por DTW+DBSCAN y SPRV y
+  # frente al total de viajes. La fracción procesada crece con el volumen, de 63 % a 76 %, así
+  # que la extrapolación se reporta como el rango entre las dos pendientes.
+  factores: [2, 5]
+
+tramos:
+  # Cortes por distancia del par, la mediana de distancia_km de sus viajes. Son los cuartiles
+  # de los 621 pares frecuentes, los mismos de la Fase 4.
+  cortes_km: [0.85, 2.7, 6.0]
+
+indice:
+  # Índice = precisión / (tiempo × RAM), con tiempo y RAM normalizados al máximo de los tres y
+  # el índice también normalizado al máximo, el mejor vale 1. La base es la precisión sobre los
+  # 621 pares, el tiempo de reloj y el pico de RAM del proceso, medianas de las 5 repeticiones
+  # del año completo.
+  base: {precision: todos, tiempo: reloj_s, ram: ram_pico_proceso_mb}
+  sensibilidad:
+    - {nombre: tiempo de CPU, tiempo: cpu_s}
+    - {nombre: RAM sin la base (pico − nula), ram: ram_sobre_nula_mb}
+    - {nombre: precisión condicional, precision: recuperados}
+    - {nombre: d_ref en el p75, precision: todos_p75}
+    - {nombre: ruta base = variante 0, precision: variante_0}
+    - {nombre: par mayoritario con mayoría estricta, precision: mayoria}
+    - {nombre: forma con raíz, forma: raiz}

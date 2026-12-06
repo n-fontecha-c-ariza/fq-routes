@@ -1,0 +1,719 @@
+{
+  "anio": {
+    "resumen": [
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "reloj_s",
+        "mediana": 113.041,
+        "iqr": 1.576,
+        "min": 110.838,
+        "max": 114.776,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "cpu_s",
+        "mediana": 435.203,
+        "iqr": 4.656,
+        "min": 426.922,
+        "max": 442.031,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "cpu_pct",
+        "mediana": 385.127,
+        "iqr": 0.468,
+        "min": 384.188,
+        "max": 385.719,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "ram_pico_proceso_mb",
+        "mediana": 930.023,
+        "iqr": 7.223,
+        "min": 914.621,
+        "max": 937.152,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "ram_comprometida_pico_mb",
+        "mediana": 1136.73,
+        "iqr": 8.148,
+        "min": 1122.02,
+        "max": 1141.738,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "ram_pico_mb",
+        "mediana": 888.078,
+        "iqr": 9.418,
+        "min": 880.895,
+        "max": 911.93,
+        "n": 5.0
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "reloj_s",
+        "mediana": 237.98,
+        "iqr": 2.833,
+        "min": 231.471,
+        "max": 240.884,
+        "n": 5.0
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "cpu_s",
+        "mediana": 911.984,
+        "iqr": 11.469,
+        "min": 885.594,
+        "max": 922.453,
+        "n": 5.0
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "cpu_pct",
+        "mediana": 382.962,
+        "iqr": 0.119,
+        "min": 382.594,
+        "max": 383.376,
+        "n": 5.0
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "ram_pico_proceso_mb",
+        "mediana": 787.383,
+        "iqr": 27.883,
+        "min": 769.352,
+        "max": 816.125,
+        "n": 5.0
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "ram_comprometida_pico_mb",
+        "mediana": 1038.594,
+        "iqr": 55.168,
+        "min": 992.797,
+        "max": 1051.715,
+        "n": 5.0
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "ram_pico_mb",
+        "mediana": 760.855,
+        "iqr": 61.613,
+        "min": 728.406,
+        "max": 812.512,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "reloj_s",
+        "mediana": 870.926,
+        "iqr": 27.925,
+        "min": 855.928,
+        "max": 908.389,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "cpu_s",
+        "mediana": 3438.375,
+        "iqr": 116.594,
+        "min": 3381.203,
+        "max": 3587.969,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "cpu_pct",
+        "mediana": 394.981,
+        "iqr": 0.238,
+        "min": 394.409,
+        "max": 395.127,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "ram_pico_proceso_mb",
+        "mediana": 1243.188,
+        "iqr": 2.02,
+        "min": 1239.102,
+        "max": 1245.004,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "ram_comprometida_pico_mb",
+        "mediana": 1510.781,
+        "iqr": 0.934,
+        "min": 1500.871,
+        "max": 1519.773,
+        "n": 5.0
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "ram_pico_mb",
+        "mediana": 1226.387,
+        "iqr": 123.527,
+        "min": 1064.785,
+        "max": 1232.941,
+        "n": 5.0
+      }
+    ],
+    "mediana": {
+      "dtw_dbscan": {
+        "reloj_s": 113.041,
+        "cpu_s": 435.203,
+        "cpu_pct": 385.127,
+        "ram_pico_proceso_mb": 930.023,
+        "ram_comprometida_pico_mb": 1136.73,
+        "ram_pico_mb": 888.078,
+        "ram_nula_mb": 392.488,
+        "ram_sobre_nula_mb": 537.535,
+        "reloj_iqr_pct": 1.394,
+        "reloj_rango_pct": 3.483
+      },
+      "sprv": {
+        "reloj_s": 237.98,
+        "cpu_s": 911.984,
+        "cpu_pct": 382.962,
+        "ram_pico_proceso_mb": 787.383,
+        "ram_comprometida_pico_mb": 1038.594,
+        "ram_pico_mb": 760.855,
+        "ram_nula_mb": 283.629,
+        "ram_sobre_nula_mb": 503.754,
+        "reloj_iqr_pct": 1.19,
+        "reloj_rango_pct": 3.955
+      },
+      "dtcd": {
+        "reloj_s": 870.926,
+        "cpu_s": 3438.375,
+        "cpu_pct": 394.981,
+        "ram_pico_proceso_mb": 1243.188,
+        "ram_comprometida_pico_mb": 1510.781,
+        "ram_pico_mb": 1226.387,
+        "ram_nula_mb": 485.078,
+        "ram_sobre_nula_mb": 758.109,
+        "reloj_iqr_pct": 3.206,
+        "reloj_rango_pct": 6.024
+      }
+    }
+  },
+  "etapas_anio": {
+    "DTW+DBSCAN": {
+      "agrupamiento_y_medoides": 1.652935000020079,
+      "distancias": 111.3541234000586
+    },
+    "SPRV": {
+      "poligonos_y_coincidencias": 237.4285130000208,
+      "agrupamiento_y_medoides": 0.533111699973233
+    },
+    "DTCD": {
+      "secuencias": 1.4243059000000358,
+      "entrenamiento": 864.6276010000147,
+      "embeddings_agrupamiento_y_medoides": 4.991609400021844
+    }
+  },
+  "dtcd_epocas_anio": [
+    33.0
+  ],
+  "comparacion_fase4": {
+    "DTW+DBSCAN": {
+      "reloj_f4_s": 131.81,
+      "reloj_f6_s": 113.04,
+      "cpu_f4_s": 478.41,
+      "cpu_f6_s": 435.2,
+      "ram_muestreada_f4_mb": 878.89,
+      "ram_so_f4_mb": 883.77,
+      "ram_so_f6_mb": 930.02,
+      "rango_reloj_f4_pct": 7.49,
+      "rango_reloj_f6_pct": 3.48,
+      "cambio_reloj_pct": -14.24,
+      "cambio_ram_pct": 5.82
+    },
+    "SPRV": {
+      "reloj_f4_s": 327.78,
+      "reloj_f6_s": 237.98,
+      "cpu_f4_s": 1204.48,
+      "cpu_f6_s": 911.98,
+      "ram_muestreada_f4_mb": 735.37,
+      "ram_so_f4_mb": 786.11,
+      "ram_so_f6_mb": 787.38,
+      "rango_reloj_f4_pct": 1.56,
+      "rango_reloj_f6_pct": 3.96,
+      "cambio_reloj_pct": -27.4,
+      "cambio_ram_pct": 7.07
+    },
+    "DTCD": {
+      "reloj_f4_s": 1063.47,
+      "reloj_f6_s": 870.93,
+      "cpu_f4_s": 4102.09,
+      "cpu_f6_s": 3438.38,
+      "ram_muestreada_f4_mb": 1050.79,
+      "ram_so_f4_mb": 1236.74,
+      "ram_so_f6_mb": 1243.19,
+      "rango_reloj_f4_pct": 13.89,
+      "rango_reloj_f6_pct": 6.02,
+      "cambio_reloj_pct": -18.11,
+      "cambio_ram_pct": 18.31
+    }
+  },
+  "escala": {
+    "tabla": [
+      {
+        "metodo": "dtcd",
+        "ventana": "m03",
+        "viajes": 11011,
+        "viajes_procesados": 6921,
+        "pares": NaN,
+        "reloj_s": 78.644,
+        "cpu_s": 303.188,
+        "ram_mb": 734.793,
+        "epocas": 13.0,
+        "reloj_iqr": 1.776,
+        "ram_nula_mb": 366.949,
+        "ram_sobre_nula_mb": 367.844,
+        "reloj_por_epoca_s": 6.05
+      },
+      {
+        "metodo": "dtcd",
+        "ventana": "m06",
+        "viajes": 22554,
+        "viajes_procesados": 15682,
+        "pares": NaN,
+        "reloj_s": 263.292,
+        "cpu_s": 1036.453,
+        "ram_mb": 816.711,
+        "epocas": 20.0,
+        "reloj_iqr": 3.352,
+        "ram_nula_mb": 417.277,
+        "ram_sobre_nula_mb": 399.434,
+        "reloj_por_epoca_s": 13.165
+      },
+      {
+        "metodo": "dtcd",
+        "ventana": "m09",
+        "viajes": 33857,
+        "viajes_procesados": 24811,
+        "pares": NaN,
+        "reloj_s": 348.143,
+        "cpu_s": 1369.422,
+        "ram_mb": 988.109,
+        "epocas": 18.0,
+        "reloj_iqr": 10.699,
+        "ram_nula_mb": 452.766,
+        "ram_sobre_nula_mb": 535.344,
+        "reloj_por_epoca_s": 19.341
+      },
+      {
+        "metodo": "dtcd",
+        "ventana": "m12",
+        "viajes": 45357,
+        "viajes_procesados": 34633,
+        "pares": NaN,
+        "reloj_s": 870.926,
+        "cpu_s": 3438.375,
+        "ram_mb": 1243.188,
+        "epocas": 33.0,
+        "reloj_iqr": 27.925,
+        "ram_nula_mb": 485.078,
+        "ram_sobre_nula_mb": 758.109,
+        "reloj_por_epoca_s": 26.392
+      },
+      {
+        "metodo": "dtw_dbscan",
+        "ventana": "m03",
+        "viajes": 11011,
+        "viajes_procesados": 6921,
+        "pares": 205831.0,
+        "reloj_s": 5.901,
+        "cpu_s": 20.672,
+        "ram_mb": 347.273,
+        "epocas": NaN,
+        "reloj_iqr": 0.017,
+        "ram_nula_mb": 272.227,
+        "ram_sobre_nula_mb": 75.047,
+        "reloj_por_epoca_s": NaN
+      },
+      {
+        "metodo": "dtw_dbscan",
+        "ventana": "m06",
+        "viajes": 22554,
+        "viajes_procesados": 15682,
+        "pares": 903695.0,
+        "reloj_s": 25.545,
+        "cpu_s": 96.531,
+        "ram_mb": 508.816,
+        "epocas": NaN,
+        "reloj_iqr": 0.258,
+        "ram_nula_mb": 319.035,
+        "ram_sobre_nula_mb": 189.781,
+        "reloj_por_epoca_s": NaN
+      },
+      {
+        "metodo": "dtw_dbscan",
+        "ventana": "m09",
+        "viajes": 33857,
+        "viajes_procesados": 24811,
+        "pares": 2069602.0,
+        "reloj_s": 60.343,
+        "cpu_s": 226.969,
+        "ram_mb": 710.23,
+        "epocas": NaN,
+        "reloj_iqr": 1.214,
+        "ram_nula_mb": 357.125,
+        "ram_sobre_nula_mb": 353.105,
+        "reloj_por_epoca_s": NaN
+      },
+      {
+        "metodo": "dtw_dbscan",
+        "ventana": "m12",
+        "viajes": 45357,
+        "viajes_procesados": 34633,
+        "pares": 3686899.0,
+        "reloj_s": 113.041,
+        "cpu_s": 435.203,
+        "ram_mb": 930.023,
+        "epocas": NaN,
+        "reloj_iqr": 1.576,
+        "ram_nula_mb": 392.488,
+        "ram_sobre_nula_mb": 537.535,
+        "reloj_por_epoca_s": NaN
+      },
+      {
+        "metodo": "sprv",
+        "ventana": "m03",
+        "viajes": 11011,
+        "viajes_procesados": 6921,
+        "pares": 205831.0,
+        "reloj_s": 14.339,
+        "cpu_s": 42.891,
+        "ram_mb": 393.102,
+        "epocas": NaN,
+        "reloj_iqr": 0.348,
+        "ram_nula_mb": 165.398,
+        "ram_sobre_nula_mb": 227.703,
+        "reloj_por_epoca_s": NaN
+      },
+      {
+        "metodo": "sprv",
+        "ventana": "m06",
+        "viajes": 22554,
+        "viajes_procesados": 15682,
+        "pares": 903695.0,
+        "reloj_s": 55.544,
+        "cpu_s": 199.969,
+        "ram_mb": 500.449,
+        "epocas": NaN,
+        "reloj_iqr": 0.982,
+        "ram_nula_mb": 212.508,
+        "ram_sobre_nula_mb": 287.941,
+        "reloj_por_epoca_s": NaN
+      },
+      {
+        "metodo": "sprv",
+        "ventana": "m09",
+        "viajes": 33857,
+        "viajes_procesados": 24811,
+        "pares": 2069602.0,
+        "reloj_s": 131.427,
+        "cpu_s": 499.734,
+        "ram_mb": 650.305,
+        "epocas": NaN,
+        "reloj_iqr": 1.293,
+        "ram_nula_mb": 248.789,
+        "ram_sobre_nula_mb": 401.516,
+        "reloj_por_epoca_s": NaN
+      },
+      {
+        "metodo": "sprv",
+        "ventana": "m12",
+        "viajes": 45357,
+        "viajes_procesados": 34633,
+        "pares": 3686899.0,
+        "reloj_s": 237.98,
+        "cpu_s": 911.984,
+        "ram_mb": 787.383,
+        "epocas": NaN,
+        "reloj_iqr": 2.833,
+        "ram_nula_mb": 283.629,
+        "ram_sobre_nula_mb": 503.754,
+        "reloj_por_epoca_s": NaN
+      }
+    ],
+    "pendientes": {
+      "DTW+DBSCAN - reloj_s": {
+        "pendiente": 1.8323403416973345,
+        "x": "viajes procesados"
+      },
+      "DTW+DBSCAN - cpu_s": {
+        "pendiente": 1.8880047223535341,
+        "x": "viajes procesados"
+      },
+      "DTW+DBSCAN - ram_sobre_nula_mb": {
+        "pendiente": 1.2251037572448544,
+        "x": "viajes procesados"
+      },
+      "SPRV - reloj_s": {
+        "pendiente": 1.7471289572678483,
+        "x": "viajes procesados"
+      },
+      "SPRV - cpu_s": {
+        "pendiente": 1.907026586841326,
+        "x": "viajes procesados"
+      },
+      "SPRV - ram_sobre_nula_mb": {
+        "pendiente": 0.49065300321184857,
+        "x": "viajes procesados"
+      },
+      "DTCD - reloj_s": {
+        "pendiente": 1.5843498858799203,
+        "x": "viajes"
+      },
+      "DTCD - cpu_s": {
+        "pendiente": 1.6007259987960911,
+        "x": "viajes"
+      },
+      "DTCD - ram_sobre_nula_mb": {
+        "pendiente": 0.4808449469222188,
+        "x": "viajes"
+      },
+      "DTCD - reloj_por_epoca_s": {
+        "pendiente": 1.036057579208126,
+        "x": "viajes"
+      }
+    },
+    "extrapolacion": [
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "reloj_s",
+        "factor": 2,
+        "valor_estimado": 397.1,
+        "valor_anio": 113.0
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "reloj_s",
+        "factor": 5,
+        "valor_estimado": 2128.6,
+        "valor_anio": 113.0
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "ram_sobre_nula_mb",
+        "factor": 2,
+        "valor_estimado": 1232.3,
+        "valor_anio": 537.5
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "ram_sobre_nula_mb",
+        "factor": 5,
+        "valor_estimado": 3786.3,
+        "valor_anio": 537.5
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "reloj_s",
+        "factor": 2,
+        "valor_estimado": 783.5,
+        "valor_anio": 238.0
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "reloj_s",
+        "factor": 5,
+        "valor_estimado": 3884.1,
+        "valor_anio": 238.0
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "ram_sobre_nula_mb",
+        "factor": 2,
+        "valor_estimado": 667.0,
+        "valor_anio": 503.8
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "ram_sobre_nula_mb",
+        "factor": 5,
+        "valor_estimado": 1045.6,
+        "valor_anio": 503.8
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "reloj_s",
+        "factor": 2,
+        "valor_estimado": 2189.8,
+        "valor_anio": 870.9
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "reloj_s",
+        "factor": 5,
+        "valor_estimado": 9351.4,
+        "valor_anio": 870.9
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "ram_sobre_nula_mb",
+        "factor": 2,
+        "valor_estimado": 921.0,
+        "valor_anio": 758.1
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "ram_sobre_nula_mb",
+        "factor": 5,
+        "valor_estimado": 1430.9,
+        "valor_anio": 758.1
+      }
+    ]
+  },
+  "dtcd_modelo_fase4": {
+    "ari_con_salida_fase4": 1.0,
+    "identico": true
+  },
+  "incremental": {
+    "resumen": {
+      "DTW+DBSCAN": {
+        "asignacion_mediana_ms": 2.39,
+        "asignacion_p95_ms": 24.1,
+        "reagrupamiento_mediana_ms": 5.19,
+        "reagrupamiento_p95_ms": 65.75,
+        "coincidencia_pct": 97.33
+      },
+      "SPRV": {
+        "asignacion_mediana_ms": 23.94,
+        "asignacion_p95_ms": 168.69,
+        "reagrupamiento_mediana_ms": 25.97,
+        "reagrupamiento_p95_ms": 206.11,
+        "coincidencia_pct": 80.0
+      },
+      "DTCD": {
+        "asignacion_mediana_ms": 0.97,
+        "asignacion_p95_ms": 1.28,
+        "reagrupamiento_mediana_ms": 2.6,
+        "reagrupamiento_p95_ms": 229.35,
+        "coincidencia_pct": 97.33
+      }
+    },
+    "por_cuartil": [
+      {
+        "metodo": "dtcd",
+        "cuartil": 1,
+        "n_ambito": 5.0,
+        "asignacion_ms": 0.89,
+        "reagrupamiento_ms": 1.97
+      },
+      {
+        "metodo": "dtcd",
+        "cuartil": 2,
+        "n_ambito": 28.0,
+        "asignacion_ms": 0.91,
+        "reagrupamiento_ms": 2.22
+      },
+      {
+        "metodo": "dtcd",
+        "cuartil": 3,
+        "n_ambito": 103.0,
+        "asignacion_ms": 0.93,
+        "reagrupamiento_ms": 3.03
+      },
+      {
+        "metodo": "dtcd",
+        "cuartil": 4,
+        "n_ambito": 620.0,
+        "asignacion_ms": 1.14,
+        "reagrupamiento_ms": 53.59
+      },
+      {
+        "metodo": "dtw_dbscan",
+        "cuartil": 1,
+        "n_ambito": 5.0,
+        "asignacion_ms": 0.49,
+        "reagrupamiento_ms": 1.52
+      },
+      {
+        "metodo": "dtw_dbscan",
+        "cuartil": 2,
+        "n_ambito": 28.0,
+        "asignacion_ms": 1.51,
+        "reagrupamiento_ms": 2.96
+      },
+      {
+        "metodo": "dtw_dbscan",
+        "cuartil": 3,
+        "n_ambito": 103.0,
+        "asignacion_ms": 3.67,
+        "reagrupamiento_ms": 5.68
+      },
+      {
+        "metodo": "dtw_dbscan",
+        "cuartil": 4,
+        "n_ambito": 620.0,
+        "asignacion_ms": 3.95,
+        "reagrupamiento_ms": 26.66
+      },
+      {
+        "metodo": "sprv",
+        "cuartil": 1,
+        "n_ambito": 5.0,
+        "asignacion_ms": 3.04,
+        "reagrupamiento_ms": 3.88
+      },
+      {
+        "metodo": "sprv",
+        "cuartil": 2,
+        "n_ambito": 28.0,
+        "asignacion_ms": 13.69,
+        "reagrupamiento_ms": 15.17
+      },
+      {
+        "metodo": "sprv",
+        "cuartil": 3,
+        "n_ambito": 103.0,
+        "asignacion_ms": 44.06,
+        "reagrupamiento_ms": 45.72
+      },
+      {
+        "metodo": "sprv",
+        "cuartil": 4,
+        "n_ambito": 620.0,
+        "asignacion_ms": 93.97,
+        "reagrupamiento_ms": 102.57
+      }
+    ],
+    "pendiente_vs_n_ambito": {
+      "DTW+DBSCAN": {
+        "asignacion_ms": 0.34605959378921913,
+        "reagrupamiento_ms": 0.4695987484870679
+      },
+      "SPRV": {
+        "asignacion_ms": 0.6868312757220829,
+        "reagrupamiento_ms": 0.6574654454523933
+      },
+      "DTCD": {
+        "asignacion_ms": 0.04901687059813025,
+        "reagrupamiento_ms": 0.6851446329330715
+      }
+    }
+  },
+  "costo_ambito": {
+    "ambitos": 203,
+    "pendiente_n_mayor_10": {
+      "DTW+DBSCAN": 1.1813689963554563,
+      "SPRV": 1.4617674997263803,
+      "DTCD": 0.7903499849699113
+    },
+    "mediana_s": {
+      "DTW+DBSCAN": 0.019790799939073622,
+      "SPRV": 0.14899560005869716,
+      "DTCD": 0.004993299953639507
+    }
+  }
+}

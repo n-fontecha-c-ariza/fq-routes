@@ -1,0 +1,12 @@
+paso,unidad,antes,eliminados,quedan,nota,eliminados_%
+0. viajes traslapados,viajes,46346,0,46346,"por vehículo, se conserva el que empezó primero",0.0
+1a. duplicados exactos,puntos,3243427,0,3243427,,0.0
+1b. misma marca de tiempo,puntos,3243427,0,3243427,se conserva el registro más coherente con sus vecinos,0.0
+2. fuera de los viajes,puntos,3243427,651448,2591979,vehículo estacionado entre viajes,20.085175340773816
+3a. fuera de área,puntos,2591979,0,2591979,,0.0
+3b. picos de velocidad,puntos,2591979,0,2591979,velocidad > 160 km/h hacia y desde el punto,0.0
+3c. saltos de un lado,puntos,2591979,0,2591979,"salto > 160 km/h, se elimina el punto que deja la secuencia coherente",0.0
+3d. viajes sin puntos,viajes,46346,0,46346,tras la limpieza de puntos,0.0
+4. artefactos de nivel A,viajes,46346,83,46263,A1-A4 de la Fase 1,0.17908773141155657
+5. viaje mínimo de nivel C,viajes,46263,906,45357,distancia ≥ 300 m y ≥ 8 puntos,1.9583684585954217
+4-5. puntos de los viajes eliminados,puntos,2591979,8384,2583595,salen con su viaje,0.32345941074368273

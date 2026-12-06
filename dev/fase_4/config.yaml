@@ -1,0 +1,97 @@
+# Configuración de la Fase 4 - Desarrollo e implementación de los métodos
+# Las rutas son relativas a la carpeta de este archivo, dev/fase_4.
+
+paths:
+  # Dataset preparado de la Fase 3 con viajes, puntos y grupos. Es el único insumo de los métodos.
+  dataset: ../fase_3/outputs/dataset_preparado
+  # Verdad terreno de la Fase 2, SOLO para diagnóstico en el notebook 04 y al final de cada
+  # notebook. Ningún método la lee y no cambia ningún parámetro.
+  verdad_terreno: ../fase_2/outputs/muestra_sintetica
+  # PRIVADO, solo lectura. Viajes y puntos reales de la Fase 1, para contrastar los umbrales
+  # con viajes reales que se repiten, en pares de lugares con >= 3 viajes. Solo se publican
+  # distribuciones, nunca coordenadas.
+  fase1_data: ../fase_1/data
+  data_dir: data          # intermedios pesados, como matrices, embeddings y modelos
+  outputs_dir: outputs    # PUBLICABLE, la muestra es sintética
+  figures_dir: outputs/figuras
+
+comun:
+  # Ámbito de comparación, los grupos de la Fase 3 de par dirigido de zona a zona. Los
+  # circulares, grupo -1 de la Fase 3, se reparten por zona de origen. Solo se procesan los
+  # ámbitos con al menos min_viajes_ambito viajes, porque con min_pts = 3 los demás son ruido.
+  min_viajes_ambito: 3
+  # Par frecuente es el que tiene >= 3 viajes, como en la Fase 1. En DBSCAN todo agrupamiento
+  # tiene al menos min_pts viajes, porque el punto núcleo cuenta en su vecindad, así que se
+  # cumple por construcción. SPRV aplica el mismo mínimo a sus agrupamientos.
+  min_pts: 3
+  # Proyección local equirectangular con fqroutes.geo.to_local_xy y un origen fijo en la media
+  # de los puntos del dataset, redondeada. Error de escala < 0,3 % en toda la muestra.
+  proyeccion_lat0: 4.64
+  proyeccion_lon0: -74.13
+  semilla: 42
+
+medicion:
+  # Mismas condiciones para los tres métodos. Cada corrida medida es un proceso nuevo con
+  # fqroutes.correr, con el mismo presupuesto de hilos y sin procesos hijos.
+  # 4 son los núcleos físicos del i5-1145G7, que tiene 8 lógicos.
+  hilos: 4
+  repeticiones: 3
+  # Muestreo de RAM y CPU en un hilo aparte, en segundos
+  intervalo_muestreo_s: 0.1
+
+# Los parámetros de cada método se calibran en su notebook sin la verdad terreno y se fijan
+# aquí antes de la corrida medida.
+dtw_dbscan:
+  # Remuestreo espacial. Regla fijada antes del barrido, el mayor paso cuya
+  # k-distancia con k = 2 por viaje difiere de la de referencia con paso de 10 m en no más de
+  # σ del ruido GPS en la mediana, sobre una muestra de ámbitos.
+  pasos_candidatos_m: [10, 25, 50, 100]
+  ambitos_muestra_paso: 300
+  tolerancia_paso_m: 4.36
+  paso_m: 25
+  # eps en el valle de la densidad de log10 de la k-distancia con k = 2 de todos los viajes
+  # procesados, con fqroutes.calibration.antimodo_log y banda de Scott, redondeado a 5 m.
+  factor_banda_kde: 1.0
+  redondeo_eps_m: 5
+  eps_m: 70
+  eps_barrido_m: [30, 40, 50, 60, 70, 80, 100, 120, 150]
+sprv:
+  # Ancho del buffer, cuantil de la desviación de cada punto crudo a la cuerda entre sus
+  # vecinos, que es el corte de esquinas por el muestreo espaciado, redondeado a 5 m.
+  cuantil_desviacion: 0.75
+  redondeo_ancho_m: 5
+  ancho_m: 30
+  anchos_barrido_m: [10, 15, 20, 30, 40, 50]
+  ambitos_muestra: 300
+  # Coincidencia mínima igual a 1 - codo Kneedle de la k-distancia con k = 2 en
+  # 1 - coincidencia de todos los viajes procesados, redondeado a 0,05. Corte del enlace
+  # completo en 1 - coincidencia_min.
+  redondeo_coincidencia: 0.05
+  coincidencia_min: 0.40
+  coincidencia_barrido: [0.3, 0.35, 0.4, 0.45, 0.5, 0.6, 0.7]
+dtcd:
+  # Puntos por secuencia. La regla toma el menor N cuya desviación media de los puntos crudos a
+  # la polilínea remuestreada, en la mediana de los viajes procesados, no supere σ del GPS.
+  n_puntos_candidatos: [16, 32, 48, 64, 96, 128]
+  tolerancia_n_m: 4.36
+  n_puntos: 64
+  # Autoencoder LSTM, tamaño del estado oculto y del embedding. Se comparan las dos
+  # arquitecturas y se usa la de menor error de reconstrucción.
+  arquitecturas_comparadas: [[64, 16], [128, 32]]
+  oculto: 128
+  embedding: 32
+  tasa_aprendizaje: 0.001
+  lote: 256
+  # Parada temprana hasta epocas_max épocas. Se detiene tras paciencia épocas sin bajar la
+  # pérdida de validación al menos un mejora_min relativo, y conserva el mejor modelo.
+  epocas_max: 60
+  paciencia: 3
+  mejora_min: 0.01
+  fraccion_validacion: 0.1
+  # eps con el mismo criterio que DTW+DBSCAN, el valle de la densidad de log10 de la
+  # k-distancia con k = 2, sobre las distancias euclidianas entre embeddings de cada ámbito,
+  # redondeado a 2 cifras significativas.
+  factor_banda_kde: 1.0
+  cifras_eps: 2
+  eps: 0.16
+  eps_barrido_factor: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0]

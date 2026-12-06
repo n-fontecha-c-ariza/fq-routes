@@ -1,0 +1,98 @@
+# Configuración de la Fase 7 - Análisis comparativo y recomendaciones
+# Las rutas son relativas a la carpeta de este archivo, dev/fase_7.
+# Esta fase no vuelve a ejecutar los métodos sobre la muestra sintética ni vuelve a medir. Lee
+# las salidas de la Fase 6 y de las fases 1 a 5 donde se indica. Las reglas y umbrales se fijan
+# aquí ANTES de calcular la matriz y el árbol.
+
+paths:
+  fase6_outputs: ../fase_6/outputs
+  fase6_data: ../fase_6/data            # silueta por viaje, sintética
+  salidas_fase4: ../fase_4/outputs      # asignaciones sintéticas de los tres métodos
+  parametros_de: ../fase_4/config.yaml  # parámetros de los métodos, sin copiarlos
+  modelo_dtcd: ../fase_4/data/03_autoencoder.pt
+  dataset: ../fase_3/outputs/dataset_preparado
+  config_fase3: ../fase_3/config.yaml   # nivel C y diámetro de las zonas
+  verdad_terreno: ../fase_2/outputs/muestra_sintetica
+  validacion_fase2: ../fase_2/outputs/08_validacion.json
+  revision_fase5: ../fase_5/outputs/01_revision_rutas.csv
+  fase1_outputs: ../fase_1/outputs      # publicables, pares de lugares y variabilidad por par
+  # PRIVADO, solo lectura en el notebook 03, viajes y puntos reales. Solo se leen en memoria, no
+  # se guarda ningún intermedio y solo se publican conteos y cuantiles.
+  fase1_data: ../fase_1/data
+  data_dir: data
+  outputs_dir: outputs    # PUBLICABLE
+  figures_dir: outputs/figuras
+
+incertidumbre:
+  # Bootstrap pareado. Se remuestrean las unidades, que son pares frecuentes, ámbitos, rutas o
+  # viajes de la muestra incremental, y se recalcula la métrica de los tres métodos con la misma
+  # muestra. Dos métodos EMPATAN en una métrica si el IC de su diferencia contiene el 0.
+  # En tiempo, CPU y RAM empatan si los rangos de sus 5 repeticiones se solapan.
+  # DTCD además empata con otro método si el valor del otro cae en su rango entre semillas de la
+  # Fase 6, en precisión, pares recuperados, cobertura, silueta y silueta en los ámbitos
+  # comunes.
+  remuestras: 2000
+  nivel: 0.95
+  nivel_sensibilidad: [0.90, 0.99]
+  semilla: 71
+
+matriz:
+  # Orden por criterio = 1 + número de métodos que son mejores sin empate. El valor
+  # relativo es frente al mejor, que vale 1, y en las métricas "menor es mejor" es mejor / valor.
+  # Índice generalizado = precisión / (tiempo × RAM)^alfa, normalizado al máximo. alfa = 1 es el
+  # índice principal y alfa = 0,5 la raíz de la Fase 6.
+  alfas: [0.0, 0.25, 0.5, 0.75, 1.0]
+
+escala:
+  # Cruces entre métodos por volumen. En RAM, interpolación log-log entre las ventanas medidas
+  # de 3, 6, 9 y 12 meses. En tiempo, extrapolación con el rango de pendientes de la Fase 6,
+  # donde el cruce más temprano usa la pendiente mayor del método rápido y la menor del lento.
+  factor_max_extrapolacion: 50
+
+reales:
+  # Prueba con la muestra real sin verdad terreno. Los tres métodos con los parámetros de la
+  # Fase 4 sin cambios, sobre los viajes reales válidos con la preparación de la Fase 3, nivel C y
+  # zonas de 2 km, que se leen de su config. La pseudoetiqueta es el par de lugares de 500 m de la
+  # Fase 1, que mide si una ruta junta destinos distintos, no si su recorrido es correcto.
+  min_viajes_par: 3
+  # En DTCD el escenario principal es el reentrenado con los viajes reales, como se usaría en la
+  # práctica, con 3 semillas. La sensibilidad es el modelo de la Fase 4 entrenado con la sintética.
+  semillas_dtcd: [42, 7, 2027]
+  hilos: 4
+
+arbol:
+  # Cada pregunta binaria activa una métrica de la matriz. Si la respuesta es "sí", se
+  # descarta el método que no cumple el umbral cuando la pregunta tiene una referencia externa o,
+  # si no la tiene, el método de PEOR valor cuando no empata con el mejor. Las
+  # preguntas se aplican en este orden de prioridad. Un descarte que dejaría sin métodos no se
+  # aplica y queda como advertencia. Entre los métodos que quedan, recomienda el mejor según la
+  # prioridad final de la última pregunta.
+  latencia_max_s: 31          # intervalo mediano de transmisión de la muestra según la Fase 2
+  coincidencia_min_pct: 90    # asignación en línea = reproceso en al menos 9 de cada 10 viajes
+  coincidencia_sensibilidad: [85, 95]
+  # Margen de error, revisado antes de construir el árbol. La primera versión usaba un
+  # umbral sobre el exceso p90, que resultó inestable porque su IC de bootstrap va de 22 a 301 m
+  # en SPRV. Se usa el % de pares recuperados con un exceso mayor que una cuadra, con la regla
+  # del peor sin empate.
+  error_umbral_m: 100         # una cuadra, un error mayor puede llevar a la vía paralela
+  error_sensibilidad_m: [50, 150, 250]
+  corto_max_km: 2.7           # mitad inferior de los pares según los cortes de la Fase 6
+  largo_min_km: 6.0           # cuartil superior de los pares según la Fase 6
+  factor_volumen: 2           # "volumen grande" = más del doble del año estudiado
+  # "reproceso frecuente", con el tiempo al volumen del año, y "volumen grande", con tiempo y
+  # RAM extrapolados a ×2, son dos preguntas. Antes eran una, y un "sí" por reproceso
+  # frecuente hacía que la pregunta de memoria usara la RAM a ×2.
+  preguntas:
+    - {clave: tiempo_real, texto: "¿Hay que asignar los viajes nuevos a las rutas a medida que llegan, sin reprocesar el historial?"}
+    - {clave: memoria, texto: "¿La memoria disponible para el proceso es una restricción?"}
+    - {clave: error_minimo, texto: "¿El caso de uso exige un margen de error mínimo en la ruta identificada?"}
+    - {clave: cortos, texto: "¿Predominan los recorridos cortos (menos de 2,7 km)?"}
+    - {clave: largos, texto: "¿Predominan los recorridos largos (más de 6 km)?"}
+    - {clave: reproceso, texto: "¿Hay que reprocesar el historial completo con frecuencia?"}
+    - {clave: volumen, texto: "¿Se espera procesar más del doble de viajes que el año estudiado?"}
+    - {clave: compacidad, texto: "¿Importan más los grupos compactos y sin rutas espurias que encontrar todas las rutas frecuentes?"}
+  # Casos de uso de ejemplo con las respuestas a las preguntas en el mismo orden
+  casos:
+    - {nombre: "Reparto urbano de última milla", respuestas: [false, false, false, true, false, true, false, false]}
+    - {nombre: "Transporte intermunicipal de carga", respuestas: [false, false, true, false, true, false, false, true]}
+    - {nombre: "Monitoreo en línea con poca memoria", respuestas: [true, true, false, false, false, false, false, false]}

@@ -1,0 +1,49 @@
+{
+  "viajes_validos": 735,
+  "comparacion_dbscan_diametro_max_m": 2098.0,
+  "diametro_max_m": 500,
+  "lugares": 196,
+  "lugares_recurrentes": 186,
+  "visitas_al_lugar_principal_%": 19.65986394557823,
+  "pares_od": 484,
+  "pares_od_frecuentes": 44,
+  "viajes_en_pares_frecuentes_%": 33.333333333333336,
+  "pares_con_un_solo_viaje": 390,
+  "viajes_en_top_5%_pares": 24.761904761904763,
+  "viajes_en_top_10%_pares": 34.42176870748299,
+  "viajes_en_top_20%_pares": 47.21088435374149,
+  "matriz": {
+    "fraccion_pares_frecuentes": 0.09090909090909091,
+    "viajes_por_par_frecuente": {
+      "count": 44.0,
+      "mean": 5.6,
+      "std": 3.7,
+      "min": 3.0,
+      "50%": 4.0,
+      "90%": 10.4,
+      "max": 17.0
+    },
+    "viajes_por_par_atipico": {
+      "count": 440.0,
+      "mean": 1.11,
+      "std": 0.32,
+      "min": 1.0,
+      "50%": 1.0,
+      "90%": 2.0,
+      "max": 2.0
+    },
+    "pares_frecuentes_con_inverso_frecuente": 26,
+    "fraccion_viajes_circulares_reales": 0.012244897959183673
+  },
+  "nivel_B_separacion_od_km": {
+    "count": 726.0,
+    "mean": 8.373,
+    "std": 18.304,
+    "min": 0.25,
+    "1%": 0.277,
+    "5%": 0.355,
+    "10%": 0.41,
+    "50%": 2.818,
+    "max": 145.782
+  }
+}
