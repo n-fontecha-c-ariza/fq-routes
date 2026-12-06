@@ -1,0 +1,94 @@
+flowchart TD
+    N0{"¿Hay que asignar los viajes nuevos a las rutas a medida que llegan, sin reprocesar el historial?"}
+    N1{"¿La memoria disponible para el proceso es una restricción?"}
+    N2{"¿Se espera procesar más del doble de viajes que el año estudiado?"}
+    N3(["precisión → DTCD · compacidad → DTCD"])
+    N4(["precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN"])
+    N2 -- Sí --> N3
+    N2 -- No --> N4
+    N5{"¿El caso de uso exige un margen de error mínimo en la ruta identificada?"}
+    N6(["precisión → DTCD · compacidad → DTCD"])
+    N7{"¿Predominan los recorridos cortos (menos de 2,7 km)?"}
+    N8(["precisión → DTCD · compacidad → DTCD"])
+    N9{"¿Predominan los recorridos largos (más de 6 km)?"}
+    N10(["precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN"])
+    N11{"¿Hay que reprocesar el historial completo con frecuencia?"}
+    N12(["precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN"])
+    N13{"¿Se espera procesar más del doble de viajes que el año estudiado?"}
+    N14(["precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN"])
+    N15(["precisión → DTCD · compacidad → DTCD"])
+    N13 -- Sí --> N14
+    N13 -- No --> N15
+    N11 -- Sí --> N12
+    N11 -- No --> N13
+    N9 -- Sí --> N10
+    N9 -- No --> N11
+    N7 -- Sí --> N8
+    N7 -- No --> N9
+    N5 -- Sí --> N6
+    N5 -- No --> N7
+    N1 -- Sí --> N2
+    N1 -- No --> N5
+    N16{"¿La memoria disponible para el proceso es una restricción?"}
+    N17{"¿El caso de uso exige un margen de error mínimo en la ruta identificada?"}
+    N18(["precisión → SPRV · compacidad → SPRV"])
+    N19{"¿Predominan los recorridos cortos (menos de 2,7 km)?"}
+    N20(["precisión → SPRV · compacidad → SPRV"])
+    N21{"¿Se espera procesar más del doble de viajes que el año estudiado?"}
+    N22(["precisión → SPRV · compacidad → SPRV"])
+    N23(["precisión → SPRV · compacidad → DTW+DBSCAN"])
+    N21 -- Sí --> N22
+    N21 -- No --> N23
+    N19 -- Sí --> N20
+    N19 -- No --> N21
+    N17 -- Sí --> N18
+    N17 -- No --> N19
+    N24{"¿El caso de uso exige un margen de error mínimo en la ruta identificada?"}
+    N25{"¿Predominan los recorridos largos (más de 6 km)?"}
+    N26(["precisión → SPRV · compacidad → SPRV"])
+    N27{"¿Hay que reprocesar el historial completo con frecuencia?"}
+    N28(["precisión → SPRV · compacidad → SPRV"])
+    N29{"¿Se espera procesar más del doble de viajes que el año estudiado?"}
+    N30(["precisión → SPRV · compacidad → SPRV"])
+    N31(["precisión → SPRV · compacidad → DTCD"])
+    N29 -- Sí --> N30
+    N29 -- No --> N31
+    N27 -- Sí --> N28
+    N27 -- No --> N29
+    N25 -- Sí --> N26
+    N25 -- No --> N27
+    N32{"¿Predominan los recorridos cortos (menos de 2,7 km)?"}
+    N33{"¿Predominan los recorridos largos (más de 6 km)?"}
+    N34(["precisión → SPRV · compacidad → SPRV"])
+    N35{"¿Hay que reprocesar el historial completo con frecuencia?"}
+    N36(["precisión → SPRV · compacidad → SPRV"])
+    N37{"¿Se espera procesar más del doble de viajes que el año estudiado?"}
+    N38(["precisión → SPRV · compacidad → SPRV"])
+    N39(["precisión → SPRV · compacidad → DTCD"])
+    N37 -- Sí --> N38
+    N37 -- No --> N39
+    N35 -- Sí --> N36
+    N35 -- No --> N37
+    N33 -- Sí --> N34
+    N33 -- No --> N35
+    N40{"¿Predominan los recorridos largos (más de 6 km)?"}
+    N41(["precisión → SPRV · compacidad → DTW+DBSCAN"])
+    N42{"¿Hay que reprocesar el historial completo con frecuencia?"}
+    N43(["precisión → SPRV · compacidad → DTW+DBSCAN"])
+    N44{"¿Se espera procesar más del doble de viajes que el año estudiado?"}
+    N45(["precisión → SPRV · compacidad → DTW+DBSCAN"])
+    N46(["precisión → SPRV · compacidad → DTCD"])
+    N44 -- Sí --> N45
+    N44 -- No --> N46
+    N42 -- Sí --> N43
+    N42 -- No --> N44
+    N40 -- Sí --> N41
+    N40 -- No --> N42
+    N32 -- Sí --> N33
+    N32 -- No --> N40
+    N24 -- Sí --> N25
+    N24 -- No --> N32
+    N16 -- Sí --> N17
+    N16 -- No --> N24
+    N0 -- Sí --> N1
+    N0 -- No --> N16

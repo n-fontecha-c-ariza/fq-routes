@@ -1,0 +1,205 @@
+{
+  "entrada": {
+    "puntos": 3243427,
+    "viajes": 46346,
+    "vehiculos": 20
+  },
+  "asignacion": {
+    "puntos": 3243427,
+    "puntos_en_viajes": 2591979,
+    "puntos_fuera_de_viajes": 651448,
+    "puntos_en_borde_de_viajes_contiguos": 0,
+    "viajes_que_se_traslapan": 0
+  },
+  "viajes_con_saltos_no_resueltos": 0,
+  "distancia_duracion": {
+    "pendiente": 0.6298570748010324,
+    "intercepto": 5.89008760905345,
+    "mad_robusta": 0.3070253446568564,
+    "k_mad": 3.5
+  },
+  "artefactos": {
+    "A1_sin_desplazamiento": 1,
+    "A2_maniobra": 0,
+    "A3_distancias_incoherentes": 0,
+    "A4_rapido_imposible": 0,
+    "A4_lento_artefacto": 82,
+    "total": 83,
+    "atipicos_lentos_conservados": 89,
+    "atipicos_rapidos_conservados": 138
+  },
+  "artefactos_viajes": {
+    "distance": {
+      "min": 0.3,
+      "max": 1.0
+    },
+    "duration_s": {
+      "min": 216.0,
+      "max": 1473.0
+    },
+    "moving_speed_kmh": {
+      "min": 1.7034700315457414,
+      "max": 12.781065088757396
+    }
+  },
+  "nivel_C": {
+    "umbral": {
+      "distancia_min_m": 300,
+      "puntos_min": 8
+    },
+    "eliminados": 906,
+    "eliminados_%": 1.958368458595422,
+    "solo_por_distancia": 0,
+    "solo_por_puntos": 906,
+    "por_ambos": 0
+  },
+  "salida": {
+    "viajes": 45357,
+    "puntos": 2583595,
+    "vehiculos": 20,
+    "viajes_%_de_la_entrada": 97.8660510076382
+  },
+  "diagnostico_verdad_terreno": {
+    "viajes_eliminados": 989,
+    "de_ellos_frecuentes": 653,
+    "de_ellos_circulares": 3,
+    "viajes_frecuentes_eliminados_%": 4.313362837703943,
+    "pares_frecuentes": 621,
+    "pares_frecuentes_que_pierden_viajes": 185,
+    "pares_frecuentes_con_menos_de_3_viajes": 0,
+    "viajes_frecuentes_%_antes": 32.66517067276572,
+    "viajes_frecuentes_%_despues": 31.937738386577596
+  },
+  "cascada": [
+    {
+      "paso": "0. viajes traslapados",
+      "unidad": "viajes",
+      "antes": 46346,
+      "eliminados": 0,
+      "quedan": 46346,
+      "nota": "por vehículo, se conserva el que empezó primero",
+      "eliminados_%": 0.0
+    },
+    {
+      "paso": "1a. duplicados exactos",
+      "unidad": "puntos",
+      "antes": 3243427,
+      "eliminados": 0,
+      "quedan": 3243427,
+      "nota": "",
+      "eliminados_%": 0.0
+    },
+    {
+      "paso": "1b. misma marca de tiempo",
+      "unidad": "puntos",
+      "antes": 3243427,
+      "eliminados": 0,
+      "quedan": 3243427,
+      "nota": "se conserva el registro más coherente con sus vecinos",
+      "eliminados_%": 0.0
+    },
+    {
+      "paso": "2. fuera de los viajes",
+      "unidad": "puntos",
+      "antes": 3243427,
+      "eliminados": 651448,
+      "quedan": 2591979,
+      "nota": "vehículo estacionado entre viajes",
+      "eliminados_%": 20.085175340773816
+    },
+    {
+      "paso": "3a. fuera de área",
+      "unidad": "puntos",
+      "antes": 2591979,
+      "eliminados": 0,
+      "quedan": 2591979,
+      "nota": "",
+      "eliminados_%": 0.0
+    },
+    {
+      "paso": "3b. picos de velocidad",
+      "unidad": "puntos",
+      "antes": 2591979,
+      "eliminados": 0,
+      "quedan": 2591979,
+      "nota": "velocidad > 160 km/h hacia y desde el punto",
+      "eliminados_%": 0.0
+    },
+    {
+      "paso": "3c. saltos de un lado",
+      "unidad": "puntos",
+      "antes": 2591979,
+      "eliminados": 0,
+      "quedan": 2591979,
+      "nota": "salto > 160 km/h, se elimina el punto que deja la secuencia coherente",
+      "eliminados_%": 0.0
+    },
+    {
+      "paso": "3d. viajes sin puntos",
+      "unidad": "viajes",
+      "antes": 46346,
+      "eliminados": 0,
+      "quedan": 46346,
+      "nota": "tras la limpieza de puntos",
+      "eliminados_%": 0.0
+    },
+    {
+      "paso": "4. artefactos de nivel A",
+      "unidad": "viajes",
+      "antes": 46346,
+      "eliminados": 83,
+      "quedan": 46263,
+      "nota": "A1-A4 de la Fase 1",
+      "eliminados_%": 0.17908773141155657
+    },
+    {
+      "paso": "5. viaje mínimo de nivel C",
+      "unidad": "viajes",
+      "antes": 46263,
+      "eliminados": 906,
+      "quedan": 45357,
+      "nota": "distancia ≥ 300 m y ≥ 8 puntos",
+      "eliminados_%": 1.9583684585954217
+    },
+    {
+      "paso": "4-5. puntos de los viajes eliminados",
+      "unidad": "puntos",
+      "antes": 2591979,
+      "eliminados": 8384,
+      "quedan": 2583595,
+      "nota": "salen con su viaje",
+      "eliminados_%": 0.32345941074368273
+    }
+  ],
+  "dataset_limpio": {
+    "distancia_km": {
+      "p01": 0.4,
+      "p05": 0.6,
+      "p10": 0.8,
+      "p25": 2.0,
+      "p50": 4.5,
+      "p75": 10.1,
+      "p90": 30.1,
+      "p95": 53.7,
+      "p99": 141.7,
+      "media": 12.380558678924974,
+      "desv": 24.605002592662977,
+      "n": 45357
+    },
+    "puntos_por_viaje": {
+      "p01": 8.0,
+      "p05": 11.0,
+      "p10": 14.0,
+      "p25": 21.0,
+      "p50": 33.0,
+      "p75": 56.0,
+      "p90": 119.40000000000146,
+      "p95": 198.0,
+      "p99": 415.4400000000023,
+      "media": 56.96132901205988,
+      "desv": 77.2597148941842,
+      "n": 45357
+    },
+    "circulares": 530
+  }
+}

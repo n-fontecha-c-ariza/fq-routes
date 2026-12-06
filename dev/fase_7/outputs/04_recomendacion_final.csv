@@ -1,0 +1,8 @@
+quedan,precision,compacidad
+"DTW+DBSCAN, SPRV, DTCD",SPRV,DTCD (reentrenar; requiere un historial amplio)
+"DTW+DBSCAN, SPRV",SPRV,DTW+DBSCAN
+"DTW+DBSCAN, DTCD",DTCD (reentrenar; requiere un historial amplio),DTCD (reentrenar; requiere un historial amplio)
+"SPRV, DTCD",SPRV,DTCD (reentrenar; requiere un historial amplio)
+DTW+DBSCAN,DTW+DBSCAN,DTW+DBSCAN
+SPRV,SPRV,SPRV
+DTCD,DTCD (reentrenar; requiere un historial amplio),DTCD (reentrenar; requiere un historial amplio)

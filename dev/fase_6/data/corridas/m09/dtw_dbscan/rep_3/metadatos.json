@@ -1,0 +1,103 @@
+{
+  "metodo": "dtw_dbscan",
+  "nulo": false,
+  "dataset": "C:\\dev\\fq-routes\\dev\\fase_6\\data\\ventanas\\m09",
+  "viajes_dataset": 33857,
+  "params": {
+    "pasos_candidatos_m": [
+      10,
+      25,
+      50,
+      100
+    ],
+    "ambitos_muestra_paso": 300,
+    "tolerancia_paso_m": 4.36,
+    "paso_m": 25,
+    "factor_banda_kde": 1.0,
+    "redondeo_eps_m": 5,
+    "eps_m": 70,
+    "eps_barrido_m": [
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      100,
+      120,
+      150
+    ]
+  },
+  "comun": {
+    "min_viajes_ambito": 3,
+    "min_pts": 3,
+    "proyeccion_lat0": 4.64,
+    "proyeccion_lon0": -74.13,
+    "semilla": 42,
+    "hilos": 4
+  },
+  "hilos": 4,
+  "medicion": {
+    "reloj_s": 60.34260620002169,
+    "cpu_s": 226.96875,
+    "cpu_pct": 376.1334889110547,
+    "ram_pico_mb": 702.62890625,
+    "ram_base_mb": 350.49609375,
+    "ram_incremento_mb": 352.1328125,
+    "ram_pico_proceso_mb": 711.671875,
+    "ram_comprometida_pico_mb": 897.9453125,
+    "ram_disponible_fin_gb": 6.448722839355469,
+    "procesos_hijos_max": 0,
+    "intervalo_muestreo_s": 0.1,
+    "muestras": 566,
+    "etapas": {
+      "distancias": {
+        "reloj_s": 59.116389799979515,
+        "cpu_s": 225.703125,
+        "cpu_pct": 381.79450024547714,
+        "ram_pico_mb": 702.62890625
+      },
+      "agrupamiento_y_medoides": {
+        "reloj_s": 1.1973331000190228,
+        "cpu_s": 1.21875,
+        "cpu_pct": 101.78871693939112,
+        "ram_pico_mb": 564.5546875
+      }
+    }
+  },
+  "entorno": {
+    "fecha": "2026-11-26T20:08:34",
+    "procesador": "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+    "nucleos_fisicos": 4,
+    "nucleos_logicos": 8,
+    "frecuencia_max_mhz": 2611.0,
+    "ram_total_gb": 15.7,
+    "ram_disponible_gb_inicio": 6.5,
+    "carga_cpu_sistema_pct": 8.9,
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.14",
+    "conectado_a_corriente": true,
+    "hilos_entorno": {
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "NUMBA_NUM_THREADS": "4"
+    },
+    "versiones": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "shapely": "2.2.0",
+      "numba": "0.68.0",
+      "torch": "2.14.1+cpu"
+    }
+  },
+  "info": {
+    "pares": 2069602,
+    "puntos_remuestreados": 6809182
+  },
+  "rutas": 1050,
+  "viajes_procesados": 24811,
+  "viajes_en_rutas": 16010
+}

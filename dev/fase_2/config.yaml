@@ -1,0 +1,173 @@
+# Configuración de la Fase 2 - Generación de la muestra sintética
+# Las rutas son relativas a la carpeta de este archivo, dev/fase_2.
+
+paths:
+  # Insumos de la Fase 1, solo lectura
+  fase1_data: ../fase_1/data          # PRIVADO, contiene coordenadas reales
+  fase1_outputs: ../fase_1/outputs
+  # Muestra real original, solo lectura. Se usa para el intervalo de reporte en parqueo
+  raw_history: ../../org_samples/history_kc.csv
+  raw_trips: ../../org_samples/trips_kc.csv
+  data_dir: data          # PRIVADO
+  outputs_dir: outputs    # PUBLICABLE, sin coordenadas reales
+  figures_dir: outputs/figuras
+  osm_pbf: ../recursos/osm/colombia-latest.osm.pbf
+
+tipo_dia:
+  # Calendario de festivos de la librería holidays, calendario oficial de Colombia
+  pais_festivos: CO
+  # Definición que usa el generador, no laborable es sábado, domingo o festivo.
+  # La definición sábado-domingo de la Fase 1 se reporta como sensibilidad.
+  definicion_principal: laborable_vs_no_laborable
+  alpha: 0.05
+  # Rangos de distancia en km iguales a los de la Fase 1
+  rangos_km: [0, 1, 2, 5, 10, 20, 50, 300]
+  # La duración en ruta se acota por abajo igual que en el notebook 03 de la Fase 1
+  duracion_min_s: 30
+  bootstrap_n: 5000
+  semilla: 42
+
+network:
+  # Mismos rectángulos y clases de vía que en fase_1/config.yaml
+  bogota_bbox: [-74.25, 4.45, -73.98, 4.85]   # [oeste, sur, este, norte]
+  region_bbox: [-74.45, 4.40, -72.85, 7.20]
+  region_highways: [motorway, motorway_link, trunk, trunk_link, primary, primary_link, secondary, secondary_link]
+  # Clases que no son vías para carros particulares, como paradas de bus, escaleras y carril
+  # exclusivo de bus
+  excluded_highways: [bus_stop, ladder, busway]
+  noise_max_dist_m: 60
+
+grafo:
+  # Velocidad por clase de vía medida en los puntos reales en movimiento de la Fase 1
+  velocidad_min_movimiento_kmh: 10
+  emparejamiento_max_m: 30
+  # Mínimo de puntos para usar la velocidad de una clase en una red, Bogotá o región.
+  # Con menos se usa la de la clase en ambas redes, y si tampoco alcanza, la de vía residencial
+  min_puntos_clase: 100
+  # Un punto real está "sobre la ruta" A* si queda a menos de esta distancia. El ruido GPS
+  # tiene p95 = 10,5 m en la Fase 1 y el eje de OSM puede quedar a ~10 m del carril en avenidas
+  cobertura_m: 30
+  cobertura_sensibilidad_m: [20, 30, 50]
+  semilla: 42
+
+flota:
+  # Parámetros de diseño de la flota sintética. No hay una flota real de
+  # referencia, así que los valores se eligen para llegar a ~45.000 viajes en un año con ~10 % en
+  # días no laborables, y se verifican en el notebook 03.
+  anio_simulado: 2027
+  vehiculos: 20
+  bases: 2
+  semilla: 42
+  actividad:            # fracción de vehículos que operan y viajes medios por vehículo activo
+    laborable: {fraccion_vehiculos: 1.0, viajes_medios: 8.5}
+    sabado: {fraccion_vehiculos: 0.6, viajes_medios: 5}
+    domingo_festivo: {fraccion_vehiculos: 0.2, viajes_medios: 4}
+  viajes_min_dia: 2     # un recorrido mínimo es ir y volver
+  # Rutinas por vehículo, solo en días laborables. Se ajustan para que ~33 % de los viajes
+  # caiga en pares frecuentes, como en la muestra real.
+  rutinas_por_vehiculo: {semanal: 2, quincenal: 2, mensual: 4}
+  tramos_por_rutina: [3, 5]
+  objetivo_viajes_frecuentes: 0.333
+  # 1,2 % de viajes circulares reales de la Fase 1 entre el 67 % de viajes atípicos, que solo
+  # salen de lugares de visita, ~82 % de los tramos atípicos. El resto llega a la base
+  circulares_por_tramo_atipico: 0.022
+  # Nivel B, separación mínima en línea recta entre origen y destino. Se usa el p01 real de
+  # la Fase 1 y no el p05 de 0,36 km, porque con 0,36 km el 12 % de los viajes frecuentes reales
+  # quedaría fuera de lo que se puede generar, ver la sección 2 del notebook 03
+  separacion_min_km: 0.28
+  separacion_candidatas_km: [0.25, 0.28, 0.36]
+  # Privacidad, ningún lugar sintético a menos de esta distancia de un lugar real visitado
+  # al menos lugares_reales_min_visitas veces
+  exclusion_lugares_reales_m: 500
+  lugares_reales_min_visitas: 5
+  # Un lugar propuesto se ajusta al nodo de la red más cercano si está a menos de
+  # max(ajuste_red_min_m, ajuste_red_frac × distancia del tramo)
+  ajuste_red_min_m: 200
+  ajuste_red_frac: 0.05
+  candidatos_rutina_por_base: 800
+  candidatos_por_espacio: 40
+  calibracion: {iteraciones: 4, amortiguacion: 0.7}
+  # Rodeo de la red, razón entre la ruta A* y la línea recta medida en una muestra de tramos
+  # del plan, para calibrar los tramos con la distancia por la red, que es la que se valida.
+  # Usa las σ de perturbacion.sigma.
+  rodeo:
+    tramos_muestra: {frecuentes: 800, atipicos: 1500}
+    rangos_km: [0, 0.5, 1, 2, 5, 10, 20, 50, 300]
+    n_jobs: 7
+
+perturbacion:
+  # Objetivo real, qué fracción de cada viaje real sigue la ruta óptima de A* según el notebook 02.
+  # Solo con viajes bien cubiertos por la red, para no confundir la elección de ruta con
+  # vías que faltan en la red. Fuera de Bogotá solo hay vías principales.
+  extremo_max_m: 100              # origen y destino reales a ≤ 100 m de un nodo
+  fraccion_puntos_en_red_min: 0.9 # ≥ 90 % de los puntos en movimiento a ≤ en_red_m de una vía
+  en_red_m: 30
+  paso_cobertura_m: 25            # puntos a lo largo de la ruta sintética para medir cobertura
+  # σ que usan los notebooks 03 de rodeo y 05 de rutas, única fuente. El notebook 04 las
+  # calibra y se detiene con un error si no coinciden con su resultado.
+  sigma: {frecuentes: 0.6, atipicos: 0.8}
+  # Factor por vía exp(σ × Z), Z normal truncada a ±z_max
+  sigmas: [0.0, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.1]
+  z_max: 2.0
+  # Muestra estratificada, porque los pares frecuentes son solo el 2 % de los pares del plan
+  pares_muestra: {frecuentes: 300, atipicos: 400}
+  semilla: 42
+  n_jobs: 7
+  variantes:
+    separacion_m: 300        # dos rutas son variantes distintas si su Fréchet ≥ 300 m, como en la Fase 1
+    # Límite de perturbación acumulada, Fréchet a la variante principal
+    # ≤ min(rel × longitud, absoluto). rel es el p95, entre los pares reales, de la Fréchet
+    # mediana relativa a la longitud de cada par. absoluto es el p95 real de la Fréchet entre
+    # todas las parejas de viajes del mismo par en la Fase 1, que acota las rutas largas
+    frechet_rel_max: 0.59
+    frechet_max_m: 1448
+    intentos: 40
+    pares_prueba: 150
+    # El número de variantes de un par sintético se sortea entre los pares reales de su
+    # mismo rango de distancia en línea recta, porque las variantes crecen con la longitud
+    rangos_km: [0, 1, 2, 5, 300]
+
+tiempos:
+  # Inicio de la jornada de cada vehículo, media y desviación en horas. Parámetro de diseño de
+  # flota. El vehículo real, particular, empieza en mediana a las 12:42 en laborables,
+  # lo que con ~8 viajes encadenados llevaría la jornada más allá de la medianoche.
+  inicio_jornada_h:
+    laborable: [7.0, 0.75]
+    sabado: [8.0, 1.0]
+    domingo_festivo: [9.0, 1.5]
+  inicio_min_h: 5.0
+  # Paradas entre viajes, se sortean entre las paradas reales de hasta esta duración, que son
+  # visitas de servicio. Las más largas son estancias de un carro particular
+  parada_max_h: 2.0
+  # Si la jornada pasa de esta hora, las paradas entre viajes se comprimen en proporción
+  fin_jornada_max_h: 22.0
+  # Velocidad media en ruta plausible. El residuo de duración se vuelve a sortear si la
+  # velocidad supera por este margen el máximo real de su rango de distancia o de los rangos
+  # más cortos
+  margen_velocidad: 1.1
+  semilla: 42
+
+puntos:
+  # Ruido GPS gaussiano por eje, σ de la Fase 1, ruido_espacial_m en calibration_params.json
+  ruido_sigma_m: 4.36
+  # Velocidad reportada en movimiento igual a la del tramo × (1 + N(0, ruido_velocidad)), mínimo 3 km/h
+  ruido_velocidad: 0.10
+  # Tope de velocidad por tramo, límite en carreteras de Colombia. El tiempo que sobra se
+  # reparte en el resto de la ruta
+  velocidad_max_kmh: 120
+  # Variabilidad de la velocidad dentro del viaje. El tiempo de cada arista se
+  # multiplica por exp(σ × Z), Z normal truncada a ±2, antes de ajustar a la duración. σ por
+  # rango de distancia del viaje, calibrada para que la razón entre la velocidad máxima
+  # reportada y la media en ruta se parezca a la real, de 2,1 a 3,3 según el rango
+  variabilidad_velocidad:
+    rangos_km: [0, 0.5, 1, 2, 5, 10, 50, 5000]
+    sigma: [1.5, 1.0, 0.75, 0.6, 0.45, 0.2, 0.2]
+  velocidad_min_movimiento_kmh: 3
+  odometro_inicial_km: [5000, 80000]
+  inicio_simulacion: "2027-01-01"
+  # Identificadores de viaje sintéticos, base + viaje_id
+  trip_id_base: 9000000000
+  # Cada viaje sintético toma los intervalos de transmisión de un viaje real del mismo rango
+  # de distancia en km, porque el régimen de transmisión depende de la longitud del viaje
+  rangos_donante_km: [0, 1, 2, 5, 10, 20, 50, 5000]
+  semilla: 42

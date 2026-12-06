@@ -1,0 +1,222 @@
+{
+  "matrices": {
+    "viajes": 34633,
+    "ambitos": 2323,
+    "pares": 3686899,
+    "segundos_fase4": 9.200468500028364,
+    "segundos_nueva": 0.4456531999167055,
+    "identicas": true
+  },
+  "huellas": {
+    "dtw_dbscan": {
+      "fase_6": "104885cc4287237f",
+      "fase_4": "104885cc4287237f",
+      "identica": true,
+      "rutas": 1282,
+      "rutas_fase4": 1282,
+      "reloj_etapa_s": 117.66027609992307,
+      "reloj_etapa_fase4_s": 129.95617700001458,
+      "reloj_s": 119.25304760003928,
+      "reloj_fase4_s": 131.81331489997683
+    },
+    "sprv": {
+      "fase_6": "3bf071113012a662",
+      "fase_4": "3bf071113012a662",
+      "identica": true,
+      "rutas": 2153,
+      "rutas_fase4": 2153,
+      "reloj_etapa_s": 251.29939749999903,
+      "reloj_etapa_fase4_s": 326.6311083000037,
+      "reloj_s": 251.89831610000692,
+      "reloj_fase4_s": 327.77534260001266
+    }
+  },
+  "control_ram": [
+    {
+      "prueba": "control 500 MB",
+      "rep": 1,
+      "base_mb": 270.953125,
+      "incremento_muestreado_mb": 500.0703125,
+      "incremento_so_mb": 500.0703125,
+      "comprometida_pico_mb": 989.98046875,
+      "reloj_s": 4.814787899958901,
+      "cpu_pct": 351.78081261159144,
+      "rendimiento_mediana_pct": 106.99598112239855
+    },
+    {
+      "prueba": "control 500 MB",
+      "rep": 2,
+      "base_mb": 276.55859375,
+      "incremento_muestreado_mb": 500.08984375,
+      "incremento_so_mb": 500.08984375,
+      "comprometida_pico_mb": 1003.453125,
+      "reloj_s": 4.863144799950533,
+      "cpu_pct": 353.4235706939022,
+      "rendimiento_mediana_pct": 107.24782559262569
+    },
+    {
+      "prueba": "control 500 MB",
+      "rep": 3,
+      "base_mb": 271.359375,
+      "incremento_muestreado_mb": 500.07421875,
+      "incremento_so_mb": 500.078125,
+      "comprometida_pico_mb": 993.546875,
+      "reloj_s": 4.7019834000384435,
+      "cpu_pct": 351.5803564909404,
+      "rendimiento_mediana_pct": 106.55060067112868
+    },
+    {
+      "prueba": "picos cortos 300 MB",
+      "rep": 1,
+      "base_mb": 270.08984375,
+      "incremento_muestreado_mb": 145.14453125,
+      "incremento_so_mb": 300.0625,
+      "comprometida_pico_mb": 800.01953125,
+      "reloj_s": 1.7979898999910802,
+      "cpu_pct": 16.5114943082535,
+      "rendimiento_mediana_pct": 112.20833630973641
+    },
+    {
+      "prueba": "picos cortos 300 MB",
+      "rep": 2,
+      "base_mb": 272.66015625,
+      "incremento_muestreado_mb": 224.48828125,
+      "incremento_so_mb": 300.05078125,
+      "comprometida_pico_mb": 796.18359375,
+      "reloj_s": 1.8097772999899462,
+      "cpu_pct": 16.4039520222543,
+      "rendimiento_mediana_pct": 108.86626283248907
+    },
+    {
+      "prueba": "picos cortos 300 MB",
+      "rep": 3,
+      "base_mb": 275.1015625,
+      "incremento_muestreado_mb": 258.1875,
+      "incremento_so_mb": 300.0625,
+      "comprometida_pico_mb": 801.6171875,
+      "reloj_s": 1.805070300004445,
+      "cpu_pct": 18.177962376268226,
+      "rendimiento_mediana_pct": 111.73116868698084
+    }
+  ],
+  "control_ram_veredicto": {
+    "control_500_so_dentro_de_tolerancia": true,
+    "picos_300_so_dentro_de_tolerancia": true,
+    "picos_300_muestreado_mediana_mb": 224.48828125,
+    "picos_300_so_mediana_mb": 300.0625
+  },
+  "equipo": {
+    "plan_energia": "GUID de plan de energía: 381b4222-f694-41f0-9685-ff5bb260df2e  (Equilibrado)",
+    "reposo": {
+      "rendimiento_pct": {
+        "mediana": 51.28907591251773,
+        "min": 48.01799282601149,
+        "max": 115.84796796429609
+      },
+      "limite_rendimiento_pct": {
+        "mediana": 41.0,
+        "min": 41.0,
+        "max": 41.0
+      },
+      "utilidad_pct": {
+        "mediana": 4.3390141227593695,
+        "min": 3.7270876900818473,
+        "max": 24.244476814372675
+      },
+      "temperatura_k": {
+        "mediana": 333.0,
+        "min": 329.0,
+        "max": 353.0
+      },
+      "otros_cpu_pct": {
+        "mediana": 63.08630255338274,
+        "min": 42.152054337499806,
+        "max": 151.35446329190918
+      }
+    },
+    "rendimiento_control": [
+      {
+        "prueba": "control 500 MB",
+        "rep": 1,
+        "rendimiento_mediana_pct": 106.99598112239855
+      },
+      {
+        "prueba": "control 500 MB",
+        "rep": 2,
+        "rendimiento_mediana_pct": 107.24782559262569
+      },
+      {
+        "prueba": "control 500 MB",
+        "rep": 3,
+        "rendimiento_mediana_pct": 106.55060067112868
+      },
+      {
+        "prueba": "picos cortos 300 MB",
+        "rep": 1,
+        "rendimiento_mediana_pct": 112.20833630973641
+      },
+      {
+        "prueba": "picos cortos 300 MB",
+        "rep": 2,
+        "rendimiento_mediana_pct": 108.86626283248907
+      },
+      {
+        "prueba": "picos cortos 300 MB",
+        "rep": 3,
+        "rendimiento_mediana_pct": 111.73116868698084
+      }
+    ],
+    "desvio_rendimiento_max_pct": 0.41625904692660365,
+    "caida_rendimiento_max_pct_propuesta": 5.0
+  },
+  "ventanas": [
+    {
+      "ventana": "m03",
+      "meses": 3,
+      "viajes": 11011,
+      "viajes_procesados": 6921,
+      "ambitos_procesados": 639,
+      "pares": 205831,
+      "viajes_por_ambito_mediana": 5.0,
+      "viajes_por_ambito_max": 347,
+      "fraccion_viajes": 0.24276296933218688,
+      "fraccion_pares": 0.05582767523601813
+    },
+    {
+      "ventana": "m06",
+      "meses": 6,
+      "viajes": 22554,
+      "viajes_procesados": 15682,
+      "ambitos_procesados": 1182,
+      "pares": 903695,
+      "viajes_por_ambito_mediana": 5.0,
+      "viajes_por_ambito_max": 744,
+      "fraccion_viajes": 0.4972551094649117,
+      "fraccion_pares": 0.24510977924808897
+    },
+    {
+      "ventana": "m09",
+      "meses": 9,
+      "viajes": 33857,
+      "viajes_procesados": 24811,
+      "ambitos_procesados": 1718,
+      "pares": 2069602,
+      "viajes_por_ambito_mediana": 5.0,
+      "viajes_por_ambito_max": 1123,
+      "fraccion_viajes": 0.7464558943492735,
+      "fraccion_pares": 0.5613394888224494
+    },
+    {
+      "ventana": "m12",
+      "meses": 12,
+      "viajes": 45357,
+      "viajes_procesados": 34633,
+      "ambitos_procesados": 2323,
+      "pares": 3686899,
+      "viajes_por_ambito_mediana": 4.0,
+      "viajes_por_ambito_max": 1482,
+      "fraccion_viajes": 1.0,
+      "fraccion_pares": 1.0
+    }
+  ]
+}

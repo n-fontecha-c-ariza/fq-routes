@@ -1,0 +1,247 @@
+{
+  "viajes": 45357,
+  "viajes_procesados": 34633,
+  "ambitos_procesados": 2323,
+  "paso": {
+    "muestra_viajes": 6961,
+    "barrido": [
+      {
+        "paso_m": 10,
+        "puntos": 3772804,
+        "segundos": 141.9,
+        "kdist_mediana_m": 18.21146017308388,
+        "dif_mediana_m": 0.0,
+        "dif_p90_m": 0.0
+      },
+      {
+        "paso_m": 25,
+        "puntos": 1515395,
+        "segundos": 24.7,
+        "kdist_mediana_m": 20.06938865862082,
+        "dif_mediana_m": 1.832058148106448,
+        "dif_p90_m": 3.0616494951564164
+      },
+      {
+        "paso_m": 50,
+        "puntos": 762940,
+        "segundos": 8.0,
+        "kdist_mediana_m": 23.546770520741966,
+        "dif_mediana_m": 4.883469810947048,
+        "dif_p90_m": 8.013630231927522
+      },
+      {
+        "paso_m": 100,
+        "puntos": 386691,
+        "segundos": 3.9,
+        "kdist_mediana_m": 30.21411685750489,
+        "dif_mediana_m": 9.818369328028869,
+        "dif_p90_m": 17.89778443851543
+      },
+      {
+        "paso_m": "crudo",
+        "puntos": 256006,
+        "segundos": 3.1,
+        "kdist_mediana_m": 49.81977962229542,
+        "dif_mediana_m": 24.50773711333916,
+        "dif_p90_m": 81.27766400203464
+      }
+    ],
+    "elegido_m": 25
+  },
+  "eps": {
+    "kdist_m": {
+      "p01": 6.27019529836487,
+      "p05": 7.929924995600276,
+      "p10": 9.365933382287379,
+      "p25": 13.848681069642744,
+      "p50": 30.223871742439176,
+      "p75": 171.8663582684588,
+      "p90": 485.63050462010926,
+      "p95": 892.2219717820441,
+      "p99": 2440.827154494536,
+      "media": 212.70971142331885,
+      "desv": 694.0151942837598,
+      "n": 34633
+    },
+    "modo_m": 13.528854295529817,
+    "valle_m": 68.70761633159191,
+    "densidad_valle_sobre_modo": 0.3427853907664605,
+    "valle_segun_banda": {
+      "0.5": 57.6,
+      "0.75": 59.7,
+      "1.0": 68.7,
+      "1.5": 75.1,
+      "2.0": 83.4
+    },
+    "eps_m": 70,
+    "nucleo_pct": 62.63967891895014,
+    "reales_repetidos": {
+      "viajes": 241,
+      "pares_de_lugares": 43,
+      "kdist_m": {
+        "p01": 8.220194874614819,
+        "p05": 9.426798570565035,
+        "p10": 10.133532821360681,
+        "p25": 15.947043702154497,
+        "p50": 32.30481685974231,
+        "p75": 111.81992508829542,
+        "p90": 231.5312743015624,
+        "p95": 365.15128702083666,
+        "p99": 1536.5570516947691,
+        "media": 116.09556363994724,
+        "desv": 252.07333653094716,
+        "n": 241
+      },
+      "nucleo_con_eps_pct": 67.63485477178423
+    }
+  },
+  "sensibilidad_eps": [
+    {
+      "eps_m": 30,
+      "rutas": 1142,
+      "viajes_en_rutas_pct": 51.45670314439985,
+      "viajes_por_ruta_mediana": 7.0,
+      "ambitos_con_ruta": 381,
+      "ambitos_con_2+_rutas": 228
+    },
+    {
+      "eps_m": 40,
+      "rutas": 1224,
+      "viajes_en_rutas_pct": 56.71758149741576,
+      "viajes_por_ruta_mediana": 7.0,
+      "ambitos_con_ruta": 468,
+      "ambitos_con_2+_rutas": 253
+    },
+    {
+      "eps_m": 50,
+      "rutas": 1269,
+      "viajes_en_rutas_pct": 59.7926832789536,
+      "viajes_por_ruta_mediana": 7.0,
+      "ambitos_con_ruta": 525,
+      "ambitos_con_2+_rutas": 275
+    },
+    {
+      "eps_m": 60,
+      "rutas": 1266,
+      "viajes_en_rutas_pct": 62.25565212369705,
+      "viajes_por_ruta_mediana": 7.0,
+      "ambitos_con_ruta": 574,
+      "ambitos_con_2+_rutas": 275
+    },
+    {
+      "eps_m": 70,
+      "rutas": 1282,
+      "viajes_en_rutas_pct": 64.29417030000289,
+      "viajes_por_ruta_mediana": 6.0,
+      "ambitos_con_ruta": 623,
+      "ambitos_con_2+_rutas": 285
+    },
+    {
+      "eps_m": 80,
+      "rutas": 1273,
+      "viajes_en_rutas_pct": 66.02950942742471,
+      "viajes_por_ruta_mediana": 6.0,
+      "ambitos_con_ruta": 665,
+      "ambitos_con_2+_rutas": 286
+    },
+    {
+      "eps_m": 100,
+      "rutas": 1291,
+      "viajes_en_rutas_pct": 69.09306153090982,
+      "viajes_por_ruta_mediana": 6.0,
+      "ambitos_con_ruta": 744,
+      "ambitos_con_2+_rutas": 287
+    },
+    {
+      "eps_m": 120,
+      "rutas": 1317,
+      "viajes_en_rutas_pct": 71.74082522449686,
+      "viajes_por_ruta_mediana": 6.0,
+      "ambitos_con_ruta": 820,
+      "ambitos_con_2+_rutas": 289
+    },
+    {
+      "eps_m": 150,
+      "rutas": 1366,
+      "viajes_en_rutas_pct": 75.01804637195738,
+      "viajes_por_ruta_mediana": 6.0,
+      "ambitos_con_ruta": 936,
+      "ambitos_con_2+_rutas": 274
+    }
+  ],
+  "corrida": {
+    "rutas": 1282,
+    "viajes_en_rutas": 22267,
+    "medicion_mediana": {
+      "reloj_s": 131.81331489997683,
+      "cpu_s": 478.40625,
+      "cpu_pct": 362.9422796650144,
+      "ram_pico_mb": 878.89453125,
+      "ram_base_mb": 385.21484375,
+      "ram_incremento_mb": 493.6796875
+    },
+    "etapas_mediana": {
+      "distancias": {
+        "reloj_s": 129.95617700001458,
+        "cpu_s": 476.578125,
+        "ram_pico_mb": 878.89453125
+      },
+      "agrupamiento_y_medoides": {
+        "reloj_s": 1.5964454999775626,
+        "cpu_s": 1.609375,
+        "ram_pico_mb": 559.8046875
+      }
+    },
+    "condiciones_repeticiones": [
+      {
+        "fecha": "2026-11-20T17:20:27",
+        "carga_cpu_sistema_pct": 9.7,
+        "ram_disponible_gb_inicio": 4.2,
+        "conectado_a_corriente": true
+      },
+      {
+        "fecha": "2026-11-20T17:22:51",
+        "carga_cpu_sistema_pct": 10.8,
+        "ram_disponible_gb_inicio": 4.3,
+        "conectado_a_corriente": true
+      },
+      {
+        "fecha": "2026-11-20T17:25:04",
+        "carga_cpu_sistema_pct": 11.5,
+        "ram_disponible_gb_inicio": 4.3,
+        "conectado_a_corriente": true
+      }
+    ],
+    "resultado_identico_en_repeticiones": true,
+    "info": {
+      "pares": 3686899,
+      "puntos_remuestreados": 10093853
+    }
+  },
+  "verificaciones": {
+    "columnas": true,
+    "todos_los_viajes_una_vez": true,
+    "ambito_coincide": true,
+    "no_procesados_sin_ruta": true,
+    "ruta_en_un_solo_ambito": true,
+    "rutas_con_min_pts": true,
+    "una_geometria_por_ruta": true,
+    "geometrias_con_2_puntos": true,
+    "metadatos_completos": true,
+    "medoide_dentro_de_su_ruta": true,
+    "n_viajes_coincide": true
+  },
+  "diagnostico": {
+    "rutas": 1282,
+    "rutas_de_par_frecuente": 609,
+    "rutas_de_atipicos": 673,
+    "pureza_mediana": 1.0,
+    "pureza_media_ponderada": 0.7291507612161494,
+    "pares_frecuentes_en_dataset": 621,
+    "pares_recuperados": 395,
+    "pares_recuperados_pct": 63.60708534621578,
+    "rutas_por_par_recuperado_media": 1.5417721518987342,
+    "cobertura_viajes_frecuentes_pct": 63.24727322932487,
+    "atipicos_en_rutas_pct": 25.557967024067896
+  }
+}

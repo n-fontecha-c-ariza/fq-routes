@@ -1,0 +1,98 @@
+{
+  "metodo": "sprv",
+  "params": {
+    "cuantil_desviacion": 0.75,
+    "redondeo_ancho_m": 5,
+    "ancho_m": 30,
+    "anchos_barrido_m": [
+      10,
+      15,
+      20,
+      30,
+      40,
+      50
+    ],
+    "ambitos_muestra": 300,
+    "redondeo_coincidencia": 0.05,
+    "coincidencia_min": 0.4,
+    "coincidencia_barrido": [
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.6,
+      0.7
+    ]
+  },
+  "comun": {
+    "min_viajes_ambito": 3,
+    "min_pts": 3,
+    "proyeccion_lat0": 4.64,
+    "proyeccion_lon0": -74.13,
+    "semilla": 42,
+    "hilos": 4
+  },
+  "hilos": 4,
+  "medicion": {
+    "reloj_s": 327.77534260001266,
+    "cpu_s": 1204.484375,
+    "cpu_pct": 367.47253940631026,
+    "ram_pico_mb": 726.19140625,
+    "ram_base_mb": 271.76953125,
+    "ram_incremento_mb": 454.421875,
+    "ram_pico_proceso_mb": 794.37109375,
+    "procesos_hijos_max": 0,
+    "intervalo_muestreo_s": 0.1,
+    "muestras": 2962,
+    "etapas": {
+      "poligonos_y_coincidencias": {
+        "reloj_s": 326.6311083000037,
+        "cpu_s": 1203.34375,
+        "cpu_pct": 368.4106380016794,
+        "ram_pico_mb": 726.19140625
+      },
+      "agrupamiento_y_medoides": {
+        "reloj_s": 1.075411099998746,
+        "cpu_s": 1.09375,
+        "cpu_pct": 101.70529205075857,
+        "ram_pico_mb": 444.87890625
+      }
+    }
+  },
+  "entorno": {
+    "fecha": "2026-11-20T16:28:14",
+    "procesador": "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+    "nucleos_fisicos": 4,
+    "nucleos_logicos": 8,
+    "frecuencia_max_mhz": 2611.0,
+    "ram_total_gb": 15.7,
+    "ram_disponible_gb_inicio": 5.2,
+    "carga_cpu_sistema_pct": 6.6,
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.14",
+    "conectado_a_corriente": true,
+    "hilos_entorno": {
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "NUMBA_NUM_THREADS": "4"
+    },
+    "versiones": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "shapely": "2.2.0",
+      "numba": "0.68.0",
+      "torch": "2.14.1+cpu"
+    }
+  },
+  "info": {
+    "pares": 3686899,
+    "pares_sin_contacto": 448538
+  },
+  "rutas": 2153,
+  "viajes_procesados": 34633,
+  "viajes_en_rutas": 19755
+}

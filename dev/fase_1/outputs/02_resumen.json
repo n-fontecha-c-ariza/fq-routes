@@ -1,0 +1,94 @@
+{
+  "viajes_traslapados_descartados": 8,
+  "odometro_retrocesos_tras_resolver": 250,
+  "asignacion": {
+    "puntos": 88778,
+    "puntos_en_viajes": 39648,
+    "puntos_fuera_de_viajes": 49130,
+    "puntos_en_borde_de_viajes_contiguos": 5,
+    "viajes_que_se_traslapan": 0
+  },
+  "viajes_con_saltos_no_resueltos": 1,
+  "distancia_igual_a_odometro_fraccion": 0.9894459102902374,
+  "ratio_distancia_reconstruida": {
+    "count": 758.0,
+    "mean": 0.99,
+    "std": 0.145,
+    "min": 0.14,
+    "1%": 0.68,
+    "5%": 0.846,
+    "50%": 1.001,
+    "95%": 1.069,
+    "99%": 1.222,
+    "max": 3.706
+  },
+  "viajes_con_extremo_reportado_imposible": 9,
+  "extremos": {
+    "start_offset_m": {
+      "count": 758.0,
+      "mean": 12.2,
+      "std": 251.4,
+      "min": 0.0,
+      "50%": 0.1,
+      "95%": 0.4,
+      "99%": 8.1,
+      "max": 6477.5
+    },
+    "end_offset_m": {
+      "count": 758.0,
+      "mean": 2.6,
+      "std": 31.8,
+      "min": 0.0,
+      "50%": 0.1,
+      "95%": 0.4,
+      "99%": 7.0,
+      "max": 658.8
+    },
+    "first_point_lag_s": {
+      "count": 758.0,
+      "mean": 0.2,
+      "std": 3.0,
+      "min": 0.0,
+      "50%": 0.0,
+      "95%": 0.0,
+      "99%": 0.0,
+      "max": 59.0
+    },
+    "last_point_lead_s": {
+      "count": 758.0,
+      "mean": 0.8,
+      "std": 13.3,
+      "min": 0.0,
+      "50%": 0.0,
+      "95%": 0.0,
+      "99%": 2.0,
+      "max": 306.0
+    }
+  },
+  "idle_vs_detenido": {
+    "idle_cero_con_detencion_calculada_>60s": 384,
+    "viajes": 758,
+    "correlacion_spearman": 0.5198390878352643,
+    "diferencia_mediana_s": 95.985
+  },
+  "fuera_de_viajes": {
+    "km_totales_odometro": 8531.4,
+    "km_en_viajes": 8281.2,
+    "km_entre_viajes": 248.30000000000027,
+    "pares_de_viajes_con_>0.5km_entre_ellos": 15,
+    "pares_de_viajes": 757
+  },
+  "puntos_movimiento_fuera_de_viajes": 17505,
+  "velocidad_reportada_fuera_de_viajes": {
+    "count": 17505.0,
+    "mean": 14.9,
+    "std": 17.2,
+    "min": 2.1,
+    "50%": 8.0,
+    "90%": 35.1,
+    "max": 107.5
+  },
+  "puntos_limpios": 39423,
+  "viajes": 758,
+  "viajes_sin_puntos": 0
+}

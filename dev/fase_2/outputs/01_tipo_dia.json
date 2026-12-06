@@ -1,0 +1,83 @@
+{
+  "viajes": 735,
+  "fuente": "fase_1/data/viajes_od.parquet",
+  "festivos_en_el_periodo": 25,
+  "viajes_por_tipo": {
+    "laborable": 248,
+    "festivo entre semana": 72,
+    "sábado": 231,
+    "domingo": 184
+  },
+  "robustez": {
+    "rangos_laboral_mas_rapido": "6/7",
+    "p_signo": 0.125,
+    "pares_en_ambos_tipos": 46,
+    "viajes_en_esos_pares": 222,
+    "pares_no_laboral_mas_lento": 32,
+    "factor_mediano_dentro_del_par": 1.1390748314672985,
+    "p_wilcoxon": 0.01102146668495152
+  },
+  "definicion_principal": "laborable_vs_no_laborable",
+  "variables_sin_diferencia": [
+    "distancia_km",
+    "duracion_ruta_s",
+    "velocidad_ruta_kmh",
+    "detencion_inicio_s",
+    "detencion_final_s",
+    "puntos",
+    "intervalo_mediano_s"
+  ],
+  "variables_con_diferencia": [
+    "duracion_total_s",
+    "residuo_dur_dist"
+  ],
+  "modelos_duracion": {
+    "laborable_vs_no_laborable": {
+      "definicion": "laborable_vs_no_laborable",
+      "intercepto": 5.882068718205398,
+      "pendiente": 0.6300953640152229,
+      "coef_no_laboral": 0.09492674017258536,
+      "factor_no_laboral": 1.0995782972590251,
+      "factor_ic95": [
+        1.0421970041047743,
+        1.1608993114540127
+      ],
+      "pendiente_laboral": 0.6472632129942628,
+      "pendiente_no_laboral": 0.621324425735934,
+      "interaccion": -0.02593878725832881,
+      "interaccion_ic95": [
+        -0.06299843211630413,
+        0.01584381634805401
+      ],
+      "mad_residuo": 0.31253514557968043
+    },
+    "lun_vie_vs_sab_dom": {
+      "definicion": "lun_vie_vs_sab_dom",
+      "intercepto": 5.872152101434421,
+      "pendiente": 0.6321946798881245,
+      "coef_no_laboral": 0.12059820740948679,
+      "factor_no_laboral": 1.1281715303289575,
+      "factor_ic95": [
+        1.0714124237701514,
+        1.1884898815049902
+      ],
+      "pendiente_laboral": 0.6308616649346246,
+      "pendiente_no_laboral": 0.6332743469815617,
+      "interaccion": 0.002412682046937165,
+      "interaccion_ic95": [
+        -0.036211724283916204,
+        0.04137730026824594
+      ],
+      "mad_residuo": 0.31902024496198017
+    }
+  },
+  "conclusion": {
+    "aplicar_factor_duracion": true,
+    "pendiente_comun": true,
+    "factor_no_laboral": 1.0995782972590251,
+    "factor_ic95": [
+      1.0421970041047743,
+      1.1608993114540127
+    ]
+  }
+}

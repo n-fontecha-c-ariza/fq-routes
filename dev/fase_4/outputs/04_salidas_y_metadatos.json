@@ -1,0 +1,358 @@
+{
+  "control": {
+    "repeticiones": [
+      {
+        "ram_incremento_mb": 500.0859375,
+        "cpu_pct_blas": 359.2551283603166,
+        "procesos_hijos_max": 0,
+        "reloj_s": 6.045276799995918
+      },
+      {
+        "ram_incremento_mb": 500.0703125,
+        "cpu_pct_blas": 355.0655100893765,
+        "procesos_hijos_max": 0,
+        "reloj_s": 5.926907900022343
+      },
+      {
+        "ram_incremento_mb": 500.0703125,
+        "cpu_pct_blas": 356.0564310616574,
+        "procesos_hijos_max": 0,
+        "reloj_s": 5.793677400040906
+      }
+    ],
+    "chequeos": {
+      "ram_incremento_500mb_5pct": true,
+      "cpu_blas_entre_1_nucleo_y_presupuesto": true,
+      "sin_procesos_hijos": true,
+      "resultado_identico": true,
+      "formato": true
+    }
+  },
+  "verificaciones": {
+    "dtw_dbscan": {
+      "columnas": true,
+      "todos_los_viajes_una_vez": true,
+      "ambito_coincide": true,
+      "no_procesados_sin_ruta": true,
+      "ruta_en_un_solo_ambito": true,
+      "rutas_con_min_pts": true,
+      "una_geometria_por_ruta": true,
+      "geometrias_con_2_puntos": true,
+      "metadatos_completos": true,
+      "medoide_dentro_de_su_ruta": true,
+      "n_viajes_coincide": true
+    },
+    "sprv": {
+      "columnas": true,
+      "todos_los_viajes_una_vez": true,
+      "ambito_coincide": true,
+      "no_procesados_sin_ruta": true,
+      "ruta_en_un_solo_ambito": true,
+      "rutas_con_min_pts": true,
+      "una_geometria_por_ruta": true,
+      "geometrias_con_2_puntos": true,
+      "metadatos_completos": true,
+      "medoide_dentro_de_su_ruta": true,
+      "n_viajes_coincide": true
+    },
+    "dtcd": {
+      "columnas": true,
+      "todos_los_viajes_una_vez": true,
+      "ambito_coincide": true,
+      "no_procesados_sin_ruta": true,
+      "ruta_en_un_solo_ambito": true,
+      "rutas_con_min_pts": true,
+      "una_geometria_por_ruta": true,
+      "geometrias_con_2_puntos": true,
+      "metadatos_completos": true,
+      "medoide_dentro_de_su_ruta": true,
+      "n_viajes_coincide": true
+    }
+  },
+  "condiciones_homogeneas": true,
+  "metadatos": [
+    {
+      "metodo": "DTW+DBSCAN",
+      "rutas": 1282,
+      "viajes_en_rutas": 22267,
+      "reloj_s": 131.81331489997683,
+      "cpu_s": 478.40625,
+      "cpu_pct": 362.9422796650144,
+      "ram_pico_mb": 878.89453125,
+      "ram_base_mb": 385.21484375,
+      "ram_incremento_mb": 493.6796875,
+      "reloj_max_sobre_min": 1.0767083122055874,
+      "ram_max_sobre_min": 1.0031252786446723,
+      "resultado_identico": true
+    },
+    {
+      "metodo": "SPRV",
+      "rutas": 2153,
+      "viajes_en_rutas": 19755,
+      "reloj_s": 327.77534260001266,
+      "cpu_s": 1204.484375,
+      "cpu_pct": 367.47253940631026,
+      "ram_pico_mb": 735.37109375,
+      "ram_base_mb": 276.82421875,
+      "ram_incremento_mb": 457.765625,
+      "reloj_max_sobre_min": 1.0156919703156932,
+      "ram_max_sobre_min": 1.0810360130174013,
+      "resultado_identico": true
+    },
+    {
+      "metodo": "DTCD",
+      "rutas": 1335,
+      "viajes_en_rutas": 20259,
+      "reloj_s": 1063.4668795999605,
+      "cpu_s": 4102.09375,
+      "cpu_pct": 385.7283972532427,
+      "ram_pico_mb": 1050.79296875,
+      "ram_base_mb": 474.2421875,
+      "ram_incremento_mb": 577.3359375,
+      "reloj_max_sobre_min": 1.1517382518014496,
+      "ram_max_sobre_min": 1.1370057758723353,
+      "resultado_identico": true
+    }
+  ],
+  "etapas": [
+    {
+      "metodo": "DTW+DBSCAN",
+      "etapa": "distancias",
+      "reloj_s": 129.95617700001458,
+      "cpu_s": 476.578125,
+      "ram_pico_mb": 878.89453125
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "etapa": "agrupamiento_y_medoides",
+      "reloj_s": 1.5964454999775626,
+      "cpu_s": 1.609375,
+      "ram_pico_mb": 559.8046875
+    },
+    {
+      "metodo": "SPRV",
+      "etapa": "poligonos_y_coincidencias",
+      "reloj_s": 326.6311083000037,
+      "cpu_s": 1203.34375,
+      "ram_pico_mb": 735.37109375
+    },
+    {
+      "metodo": "SPRV",
+      "etapa": "agrupamiento_y_medoides",
+      "reloj_s": 1.0187496999860741,
+      "cpu_s": 1.03125,
+      "ram_pico_mb": 449.37890625
+    },
+    {
+      "metodo": "DTCD",
+      "etapa": "secuencias",
+      "reloj_s": 1.8040093999588862,
+      "cpu_s": 1.8125,
+      "ram_pico_mb": 631.265625
+    },
+    {
+      "metodo": "DTCD",
+      "etapa": "entrenamiento",
+      "reloj_s": 1055.7673016999615,
+      "cpu_s": 4085.84375,
+      "ram_pico_mb": 895.6875
+    },
+    {
+      "metodo": "DTCD",
+      "etapa": "embeddings_agrupamiento_y_medoides",
+      "reloj_s": 5.831816299993079,
+      "cpu_s": 14.34375,
+      "ram_pico_mb": 1050.79296875
+    }
+  ],
+  "condiciones": [
+    {
+      "metodo": "DTW+DBSCAN",
+      "repeticion": 1,
+      "fecha": "2026-11-20T17:20:27",
+      "carga_cpu_sistema_pct": 9.7,
+      "ram_disponible_gb_inicio": 4.2,
+      "conectado_a_corriente": true
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "repeticion": 2,
+      "fecha": "2026-11-20T17:22:51",
+      "carga_cpu_sistema_pct": 10.8,
+      "ram_disponible_gb_inicio": 4.3,
+      "conectado_a_corriente": true
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "repeticion": 3,
+      "fecha": "2026-11-20T17:25:04",
+      "carga_cpu_sistema_pct": 11.5,
+      "ram_disponible_gb_inicio": 4.3,
+      "conectado_a_corriente": true
+    },
+    {
+      "metodo": "SPRV",
+      "repeticion": 1,
+      "fecha": "2026-11-20T16:28:14",
+      "carga_cpu_sistema_pct": 6.6,
+      "ram_disponible_gb_inicio": 5.2,
+      "conectado_a_corriente": true
+    },
+    {
+      "metodo": "SPRV",
+      "repeticion": 2,
+      "fecha": "2026-11-20T16:33:46",
+      "carga_cpu_sistema_pct": 10.5,
+      "ram_disponible_gb_inicio": 5.4,
+      "conectado_a_corriente": true
+    },
+    {
+      "metodo": "SPRV",
+      "repeticion": 3,
+      "fecha": "2026-11-20T16:39:16",
+      "carga_cpu_sistema_pct": 3.9,
+      "ram_disponible_gb_inicio": 5.3,
+      "conectado_a_corriente": true
+    },
+    {
+      "metodo": "DTCD",
+      "repeticion": 1,
+      "fecha": "2026-11-20T17:52:50",
+      "carga_cpu_sistema_pct": 8.1,
+      "ram_disponible_gb_inicio": 3.4,
+      "conectado_a_corriente": true
+    },
+    {
+      "metodo": "DTCD",
+      "repeticion": 2,
+      "fecha": "2026-11-20T18:09:11",
+      "carga_cpu_sistema_pct": 7.3,
+      "ram_disponible_gb_inicio": 3.2,
+      "conectado_a_corriente": true
+    },
+    {
+      "metodo": "DTCD",
+      "repeticion": 3,
+      "fecha": "2026-11-20T18:27:02",
+      "carga_cpu_sistema_pct": 13.3,
+      "ram_disponible_gb_inicio": 4.0,
+      "conectado_a_corriente": true
+    }
+  ],
+  "entorno": {
+    "fecha": "2026-11-20T17:25:04",
+    "procesador": "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+    "nucleos_fisicos": 4,
+    "nucleos_logicos": 8,
+    "frecuencia_max_mhz": 2611.0,
+    "ram_total_gb": 15.7,
+    "ram_disponible_gb_inicio": 4.3,
+    "carga_cpu_sistema_pct": 11.5,
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.14",
+    "conectado_a_corriente": true,
+    "hilos_entorno": {
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "NUMBA_NUM_THREADS": "4"
+    },
+    "versiones": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "shapely": "2.2.0",
+      "numba": "0.68.0",
+      "torch": "2.14.1+cpu"
+    }
+  },
+  "hilos": 4,
+  "descriptivo": [
+    {
+      "metodo": "DTW+DBSCAN",
+      "rutas": 1282,
+      "viajes_en_rutas_pct": 64.29417030000289,
+      "viajes_por_ruta_mediana": 6.0,
+      "viajes_por_ruta_p90": 35.0,
+      "ambitos_con_ruta": 623,
+      "rutas_por_ambito_media": 2.057784911717496
+    },
+    {
+      "metodo": "SPRV",
+      "rutas": 2153,
+      "viajes_en_rutas_pct": 57.04097248289204,
+      "viajes_por_ruta_mediana": 5.0,
+      "viajes_por_ruta_p90": 19.0,
+      "ambitos_con_ruta": 663,
+      "rutas_por_ambito_media": 3.2473604826546003
+    },
+    {
+      "metodo": "DTCD",
+      "rutas": 1335,
+      "viajes_en_rutas_pct": 58.496231917535304,
+      "viajes_por_ruta_mediana": 7.0,
+      "viajes_por_ruta_p90": 36.600000000000136,
+      "ambitos_con_ruta": 618,
+      "rutas_por_ambito_media": 2.1601941747572817
+    }
+  ],
+  "ari": {
+    "DTW+DBSCAN": {
+      "DTW+DBSCAN": 1.0,
+      "SPRV": 0.31,
+      "DTCD": 0.707
+    },
+    "SPRV": {
+      "DTW+DBSCAN": 0.31,
+      "SPRV": 1.0,
+      "DTCD": 0.4643
+    },
+    "DTCD": {
+      "DTW+DBSCAN": 0.707,
+      "SPRV": 0.4643,
+      "DTCD": 1.0
+    }
+  },
+  "diagnostico": {
+    "DTW+DBSCAN": {
+      "rutas": 1282.0,
+      "rutas_de_par_frecuente": 609.0,
+      "rutas_de_atipicos": 673.0,
+      "pureza_mediana": 1.0,
+      "pureza_media_ponderada": 0.7291507612161494,
+      "pares_frecuentes_en_dataset": 621.0,
+      "pares_recuperados": 395.0,
+      "pares_recuperados_pct": 63.60708534621578,
+      "rutas_por_par_recuperado_media": 1.5417721518987342,
+      "cobertura_viajes_frecuentes_pct": 63.24727322932487,
+      "atipicos_en_rutas_pct": 25.557967024067896
+    },
+    "SPRV": {
+      "rutas": 2153.0,
+      "rutas_de_par_frecuente": 1081.0,
+      "rutas_de_atipicos": 1072.0,
+      "pureza_mediana": 1.0,
+      "pureza_media_ponderada": 0.8607441154138192,
+      "pares_frecuentes_en_dataset": 621.0,
+      "pares_recuperados": 542.0,
+      "pares_recuperados_pct": 87.27858293075684,
+      "rutas_por_par_recuperado_media": 1.9944649446494465,
+      "cobertura_viajes_frecuentes_pct": 78.02706061024438,
+      "atipicos_en_rutas_pct": 20.91930938421172
+    },
+    "DTCD": {
+      "rutas": 1335.0,
+      "rutas_de_par_frecuente": 674.0,
+      "rutas_de_atipicos": 661.0,
+      "pureza_mediana": 1.0,
+      "pureza_media_ponderada": 0.823930105138457,
+      "pares_frecuentes_en_dataset": 621.0,
+      "pares_recuperados": 485.0,
+      "pares_recuperados_pct": 78.09983896940419,
+      "rutas_por_par_recuperado_media": 1.3896907216494845,
+      "cobertura_viajes_frecuentes_pct": 77.55764186110727,
+      "atipicos_en_rutas_pct": 19.45515208448058
+    }
+  }
+}

@@ -1,0 +1,108 @@
+# Configuración de la Fase 5 - Exploración de resultados
+# Las rutas son relativas a la carpeta de este archivo, dev/fase_5.
+# Las reglas para marcar casos se fijaron aquí ANTES de calcular los resultados.
+
+paths:
+  # Dataset preparado de la Fase 3 con viajes, puntos y grupos. Los lugares de 500 m de cada
+  # viaje, lugar_o y lugar_d, son de la Fase 3. Se observan en los datos, no son la
+  # verdad terreno.
+  dataset: ../fase_3/outputs/dataset_preparado
+  # Salidas de los tres métodos en el formato común de la Fase 4 y sus repeticiones.
+  salidas_fase4: ../fase_4/outputs
+  repeticiones_fase4: ../fase_4/data
+  # Verdad terreno de la Fase 2, SOLO para diagnóstico en la capa apagada de los mapas y la
+  # sección 6 del notebook 01. No define ninguna regla ni umbral.
+  verdad_terreno: ../fase_2/outputs/muestra_sintetica
+  # Extracto OSM local. La caché de aristas está junto a él, en dev/recursos/osm/.
+  osm_pbf: ../recursos/osm/colombia-latest.osm.pbf
+  data_dir: data          # intermedios, Fréchet por viaje y distancias a la red
+  outputs_dir: outputs    # PUBLICABLE, la muestra es sintética
+  figures_dir: outputs/figuras
+  mapas_dir: outputs/mapas
+
+comun:
+  # Misma proyección local que la Fase 4, fqroutes.geo.to_local_xy con origen fijo.
+  proyeccion_lat0: 4.64
+  proyeccion_lon0: -74.13
+  semilla: 42
+  # σ del ruido GPS calibrada en la Fase 1
+  sigma_gps_m: 4.36
+
+# Red vial con la misma configuración de la Fase 1 en fqroutes.network.get_edges. Bogotá con
+# todas las vías vehiculares y la región solo con las principales.
+network:
+  bogota_bbox: [-74.25, 4.45, -73.98, 4.85]
+  region_bbox: [-74.45, 4.40, -72.85, 7.20]
+  region_highways: [motorway, motorway_link, trunk, trunk_link, primary, primary_link, secondary, secondary_link]
+
+revision:
+  # 1. Plausibilidad vial. Misma medida de la Fase 1, distancia de cada punto a
+  # la arista OSM más cercana, sin contar los que están a más de 60 m. Un medoide se marca si
+  # más del 5 % de sus puntos queda a más de 60 m de la red. En Bogotá, con datos reales, es
+  # el 0,2 % de los puntos según la Fase 1, y 60 m son ~14σ del ruido GPS.
+  red_dist_max_m: 60
+  red_fraccion_max: 0.05
+  # 2. Longitud, razón entre la longitud del medoide y la mediana de las longitudes de
+  # los viajes de su ruta. Se marca fuera de [1/1,5, 1,5], porque el medoide minimiza la suma
+  # de distancias y debería ser un viaje típico de su ruta.
+  longitud_razon_max: 1.5
+  # 3. Extremos. El ámbito ya fija las zonas de 2 km, así que el medoide siempre
+  # empieza y termina en ellas. Lo que puede fallar es que la ruta junte viajes a destinos
+  # distintos dentro de esas zonas. Se marca la ruta si ningún par de lugares de 500 m de la
+  # Fase 3, lugar_o y lugar_d, reúne la mayoría de sus viajes, con la misma regla de mayoría
+  # que el diagnóstico de la Fase 4.
+  extremos_cuota_min: 0.5
+  # 4. Variabilidad esperada frente a artefacto. Fréchet discreta de cada viaje a su
+  # medoide, con las polilíneas remuestreadas a 60 puntos, la convención de la Fase 1 y del
+  # límite de variantes. Límite de diseño entre una variante y la principal min(0,59 × L, 1.448 m),
+  # con L la longitud del medoide. Entre dos variantes del mismo par puede llegar al doble
+  # por la desigualdad triangular, y los dos viajes cortan esquinas por el muestreo, así que se
+  # suma el ancho de SPRV de cada uno, el p75 del corte de esquinas de la Fase 4, 30 m.
+  # Tolerancia por viaje = 2 × min(0,59 × L, 1.448 m) + 2 × 30 m. La ruta se marca si más del
+  # 10 % de sus viajes la supera.
+  frechet_n_puntos: 60
+  frechet_rel_max: 0.59
+  frechet_max_m: 1448
+  frechet_factor_variantes: 2
+  frechet_margen_m: 60
+  frechet_fraccion_max: 0.10
+
+muestra:
+  # Muestra de 30 ámbitos para los mapas. El universo son los ámbitos procesados en los que al
+  # menos un método encontró una ruta. Se sortea en este orden, sin reemplazo y con semilla.
+  #  - n_marcados ámbitos con alguna ruta marcada, repartidos por tipo de marca.
+  #  - n_circulares ámbitos de viajes circulares.
+  #  - el resto, por partes iguales en las 8 celdas de cuartil de distancia, con la mediana de
+  #    distancia_km de los viajes del ámbito, × acuerdo entre métodos alto o bajo según la
+  #    mediana del ARI medio por ámbito.
+  # ARI por ámbito es la media de los 3 ARI entre pares de métodos, con cada viaje de ruido como
+  # un grupo propio, como en el notebook 04 de la Fase 4. Solo en ámbitos con >= 1 ruta.
+  n_ambitos: 30
+  n_marcados: 11
+  n_circulares: 3
+  # Mapas con como mucho este número de viajes por ruta en trazo fino, sorteados con la
+  # semilla. El medoide siempre se dibuja. Coordenadas redondeadas a 5 decimales, ~1 m.
+  max_viajes_por_ruta_mapa: 40
+  # Figura estática con ámbitos de la muestra en la cuadrícula, uno por fila y un método por
+  # columna
+  n_figura: 6
+
+metadatos:
+  # Reglas para marcar comportamientos atípicos, fijadas antes de mirar los perfiles.
+  # - repetición atípica si el tiempo de reloj, el tiempo de CPU o la RAM pico están a más de
+  #   un 10 % de la mediana de las 3 repeticiones.
+  desvio_repeticion_max: 0.10
+  # - caída sostenida de CPU si en la etapa dominante de cada método la media móvil de 1 s
+  #   del uso de CPU queda por debajo del 75 % del presupuesto, 300 % con 4 hilos, durante
+  #   más de 10 s seguidos.
+  hilos: 4
+  cpu_fraccion_min: 0.75
+  cpu_ventana_s: 1.0
+  cpu_caida_min_s: 10
+  # - exceso de CPU si la media móvil queda por encima del presupuesto con un 5 % de margen
+  #   por el muestreo, el mismo criterio que el método de control de la Fase 4.
+  cpu_margen_max: 0.05
+  # - pico transitorio de RAM si el pico supera en más de un 20 % al p95 de la serie.
+  ram_pico_sobre_p95_max: 0.20
+  # - riesgo de paginación si el pico supera la RAM disponible al inicio de la repetición.
+  # - etapa dominante es la de mayor tiempo de reloj de cada método.

@@ -1,0 +1,701 @@
+{
+  "indice": {
+    "base": {
+      "DTW+DBSCAN": {
+        "precision": 0.5727,
+        "tiempo_norm": 0.1298,
+        "ram_norm": 0.7481,
+        "indice": 1.0,
+        "orden": 1
+      },
+      "SPRV": {
+        "precision": 0.8069,
+        "tiempo_norm": 0.2732,
+        "ram_norm": 0.6334,
+        "indice": 0.7904,
+        "orden": 2
+      },
+      "DTCD": {
+        "precision": 0.7279,
+        "tiempo_norm": 1.0,
+        "ram_norm": 1.0,
+        "indice": 0.1234,
+        "orden": 3
+      }
+    },
+    "sensibilidad": [
+      {
+        "metodo": "DTW+DBSCAN",
+        "precision": 0.5727,
+        "tiempo_norm": 0.1298,
+        "ram_norm": 0.7481,
+        "indice": 1.0,
+        "orden": 1,
+        "variante": "base"
+      },
+      {
+        "metodo": "SPRV",
+        "precision": 0.8069,
+        "tiempo_norm": 0.2732,
+        "ram_norm": 0.6334,
+        "indice": 0.7904,
+        "orden": 2,
+        "variante": "base"
+      },
+      {
+        "metodo": "DTCD",
+        "precision": 0.7279,
+        "tiempo_norm": 1.0,
+        "ram_norm": 1.0,
+        "indice": 0.1234,
+        "orden": 3,
+        "variante": "base"
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "precision": 0.5727,
+        "tiempo_norm": 0.1266,
+        "ram_norm": 0.7481,
+        "indice": 1.0,
+        "orden": 1,
+        "variante": "tiempo de CPU"
+      },
+      {
+        "metodo": "SPRV",
+        "precision": 0.8069,
+        "tiempo_norm": 0.2652,
+        "ram_norm": 0.6334,
+        "indice": 0.7941,
+        "orden": 2,
+        "variante": "tiempo de CPU"
+      },
+      {
+        "metodo": "DTCD",
+        "precision": 0.7279,
+        "tiempo_norm": 1.0,
+        "ram_norm": 1.0,
+        "indice": 0.1203,
+        "orden": 3,
+        "variante": "tiempo de CPU"
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "precision": 0.5727,
+        "tiempo_norm": 0.1298,
+        "ram_norm": 0.709,
+        "indice": 1.0,
+        "orden": 1,
+        "variante": "RAM sin la base (pico − nula)"
+      },
+      {
+        "metodo": "SPRV",
+        "precision": 0.8069,
+        "tiempo_norm": 0.2732,
+        "ram_norm": 0.6645,
+        "indice": 0.7141,
+        "orden": 2,
+        "variante": "RAM sin la base (pico − nula)"
+      },
+      {
+        "metodo": "DTCD",
+        "precision": 0.7279,
+        "tiempo_norm": 1.0,
+        "ram_norm": 1.0,
+        "indice": 0.117,
+        "orden": 3,
+        "variante": "RAM sin la base (pico − nula)"
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "precision": 0.8959,
+        "tiempo_norm": 0.1298,
+        "ram_norm": 0.7481,
+        "indice": 1.0,
+        "orden": 1,
+        "variante": "precisión condicional"
+      },
+      {
+        "metodo": "SPRV",
+        "precision": 0.9211,
+        "tiempo_norm": 0.2732,
+        "ram_norm": 0.6334,
+        "indice": 0.5769,
+        "orden": 2,
+        "variante": "precisión condicional"
+      },
+      {
+        "metodo": "DTCD",
+        "precision": 0.9282,
+        "tiempo_norm": 1.0,
+        "ram_norm": 1.0,
+        "indice": 0.1006,
+        "orden": 3,
+        "variante": "precisión condicional"
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "precision": 0.5801,
+        "tiempo_norm": 0.1298,
+        "ram_norm": 0.7481,
+        "indice": 1.0,
+        "orden": 1,
+        "variante": "d_ref en el p75"
+      },
+      {
+        "metodo": "SPRV",
+        "precision": 0.8152,
+        "tiempo_norm": 0.2732,
+        "ram_norm": 0.6334,
+        "indice": 0.7884,
+        "orden": 2,
+        "variante": "d_ref en el p75"
+      },
+      {
+        "metodo": "DTCD",
+        "precision": 0.7341,
+        "tiempo_norm": 1.0,
+        "ram_norm": 1.0,
+        "indice": 0.1229,
+        "orden": 3,
+        "variante": "d_ref en el p75"
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "precision": 0.523,
+        "tiempo_norm": 0.1298,
+        "ram_norm": 0.7481,
+        "indice": 1.0,
+        "orden": 1,
+        "variante": "ruta base = variante 0"
+      },
+      {
+        "metodo": "SPRV",
+        "precision": 0.74,
+        "tiempo_norm": 0.2732,
+        "ram_norm": 0.6334,
+        "indice": 0.7939,
+        "orden": 2,
+        "variante": "ruta base = variante 0"
+      },
+      {
+        "metodo": "DTCD",
+        "precision": 0.6638,
+        "tiempo_norm": 1.0,
+        "ram_norm": 1.0,
+        "indice": 0.1232,
+        "orden": 3,
+        "variante": "ruta base = variante 0"
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "precision": 0.5442,
+        "tiempo_norm": 0.1298,
+        "ram_norm": 0.7481,
+        "indice": 1.0,
+        "orden": 1,
+        "variante": "par mayoritario con mayoría estricta"
+      },
+      {
+        "metodo": "SPRV",
+        "precision": 0.7802,
+        "tiempo_norm": 0.2732,
+        "ram_norm": 0.6334,
+        "indice": 0.8044,
+        "orden": 2,
+        "variante": "par mayoritario con mayoría estricta"
+      },
+      {
+        "metodo": "DTCD",
+        "precision": 0.7106,
+        "tiempo_norm": 1.0,
+        "ram_norm": 1.0,
+        "indice": 0.1268,
+        "orden": 3,
+        "variante": "par mayoritario con mayoría estricta"
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "precision": 0.5727,
+        "tiempo_norm": 0.1298,
+        "ram_norm": 0.7481,
+        "indice": 0.9476,
+        "orden": 2,
+        "variante": "forma con raíz"
+      },
+      {
+        "metodo": "SPRV",
+        "precision": 0.8069,
+        "tiempo_norm": 0.2732,
+        "ram_norm": 0.6334,
+        "indice": 1.0,
+        "orden": 1,
+        "variante": "forma con raíz"
+      },
+      {
+        "metodo": "DTCD",
+        "precision": 0.7279,
+        "tiempo_norm": 1.0,
+        "ram_norm": 1.0,
+        "indice": 0.3753,
+        "orden": 3,
+        "variante": "forma con raíz"
+      }
+    ],
+    "variantes_que_cambian_el_orden": [
+      "forma con raíz"
+    ]
+  },
+  "tramos": [
+    {
+      "metodo": "DTW+DBSCAN",
+      "tramo": "< 0.85",
+      "pares": 155,
+      "recuperados_pct": 45.806,
+      "precision": 0.449,
+      "precision_recuperados": 0.98,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 47.827,
+      "silueta": 0.601,
+      "costo_ambito_mediana_s": 0.008
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "tramo": "0.85–2.7",
+      "pares": 157,
+      "recuperados_pct": 56.051,
+      "precision": 0.523,
+      "precision_recuperados": 0.933,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 56.894,
+      "silueta": 0.368,
+      "costo_ambito_mediana_s": 0.005
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "tramo": "2.7–6.0",
+      "pares": 157,
+      "recuperados_pct": 64.968,
+      "precision": 0.552,
+      "precision_recuperados": 0.85,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 59.27,
+      "silueta": 0.457,
+      "costo_ambito_mediana_s": 0.014
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "tramo": "> 6.0",
+      "pares": 152,
+      "recuperados_pct": 89.474,
+      "precision": 0.771,
+      "precision_recuperados": 0.862,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 87.744,
+      "silueta": 0.502,
+      "costo_ambito_mediana_s": 0.064
+    },
+    {
+      "metodo": "SPRV",
+      "tramo": "< 0.85",
+      "pares": 155,
+      "recuperados_pct": 79.355,
+      "precision": 0.766,
+      "precision_recuperados": 0.965,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 78.243,
+      "silueta": 0.401,
+      "costo_ambito_mediana_s": 0.278
+    },
+    {
+      "metodo": "SPRV",
+      "tramo": "0.85–2.7",
+      "pares": 157,
+      "recuperados_pct": 86.624,
+      "precision": 0.83,
+      "precision_recuperados": 0.958,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 85.342,
+      "silueta": 0.265,
+      "costo_ambito_mediana_s": 0.061
+    },
+    {
+      "metodo": "SPRV",
+      "tramo": "2.7–6.0",
+      "pares": 157,
+      "recuperados_pct": 88.535,
+      "precision": 0.795,
+      "precision_recuperados": 0.898,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 74.044,
+      "silueta": 0.386,
+      "costo_ambito_mediana_s": 0.155
+    },
+    {
+      "metodo": "SPRV",
+      "tramo": "> 6.0",
+      "pares": 152,
+      "recuperados_pct": 96.053,
+      "precision": 0.838,
+      "precision_recuperados": 0.872,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 75.569,
+      "silueta": 0.306,
+      "costo_ambito_mediana_s": 0.14
+    },
+    {
+      "metodo": "DTCD",
+      "tramo": "< 0.85",
+      "pares": 155,
+      "recuperados_pct": 68.387,
+      "precision": 0.68,
+      "precision_recuperados": 0.995,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 68.814,
+      "silueta": 0.702,
+      "costo_ambito_mediana_s": 0.008
+    },
+    {
+      "metodo": "DTCD",
+      "tramo": "0.85–2.7",
+      "pares": 157,
+      "recuperados_pct": 77.707,
+      "precision": 0.75,
+      "precision_recuperados": 0.965,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 76.87,
+      "silueta": 0.479,
+      "costo_ambito_mediana_s": 0.006
+    },
+    {
+      "metodo": "DTCD",
+      "tramo": "2.7–6.0",
+      "pares": 157,
+      "recuperados_pct": 77.07,
+      "precision": 0.708,
+      "precision_recuperados": 0.919,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 73.153,
+      "silueta": 0.582,
+      "costo_ambito_mediana_s": 0.005
+    },
+    {
+      "metodo": "DTCD",
+      "tramo": "> 6.0",
+      "pares": 152,
+      "recuperados_pct": 90.789,
+      "precision": 0.774,
+      "precision_recuperados": 0.852,
+      "exceso_mediana_m": 0.0,
+      "cobertura_pct": 90.554,
+      "silueta": 0.579,
+      "costo_ambito_mediana_s": 0.004
+    }
+  ],
+  "extrapolacion": {
+    "detalle": [
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "reloj_s",
+        "frente_a": "viajes procesados",
+        "pendiente": 1.832,
+        "valor_anio": 113.041,
+        "x2": 402.554,
+        "x5": 2157.672
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "reloj_s",
+        "frente_a": "viajes",
+        "pendiente": 2.083,
+        "valor_anio": 113.041,
+        "x2": 479.07,
+        "x5": 3231.948
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "ram_sobre_nula_mb",
+        "frente_a": "viajes procesados",
+        "pendiente": 1.225,
+        "valor_anio": 537.535,
+        "x2": 1256.608,
+        "x5": 3861.159
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "ram_sobre_nula_mb",
+        "frente_a": "viajes",
+        "pendiente": 1.393,
+        "valor_anio": 537.535,
+        "x2": 1411.729,
+        "x5": 5059.352
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "reloj_s",
+        "frente_a": "viajes procesados",
+        "pendiente": 1.747,
+        "valor_anio": 237.98,
+        "x2": 798.876,
+        "x5": 3960.333
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "reloj_s",
+        "frente_a": "viajes",
+        "pendiente": 1.987,
+        "valor_anio": 237.98,
+        "x2": 943.102,
+        "x5": 5822.307
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "ram_sobre_nula_mb",
+        "frente_a": "viajes procesados",
+        "pendiente": 0.491,
+        "valor_anio": 503.754,
+        "x2": 707.815,
+        "x5": 1109.609
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "ram_sobre_nula_mb",
+        "frente_a": "viajes",
+        "pendiente": 0.558,
+        "valor_anio": 503.754,
+        "x2": 741.677,
+        "x5": 1236.784
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "reloj_s",
+        "frente_a": "viajes procesados",
+        "pendiente": 1.394,
+        "valor_anio": 870.926,
+        "x2": 2288.479,
+        "x5": 8206.967
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "reloj_s",
+        "frente_a": "viajes",
+        "pendiente": 1.584,
+        "valor_anio": 870.926,
+        "x2": 2611.669,
+        "x5": 11153.066
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "ram_sobre_nula_mb",
+        "frente_a": "viajes procesados",
+        "pendiente": 0.423,
+        "valor_anio": 758.109,
+        "x2": 1016.181,
+        "x5": 1496.829
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "ram_sobre_nula_mb",
+        "frente_a": "viajes",
+        "pendiente": 0.481,
+        "valor_anio": 758.109,
+        "x2": 1057.988,
+        "x5": 1643.721
+      }
+    ],
+    "rango": [
+      {
+        "metodo": "DTCD",
+        "medida": "ram_sobre_nula_mb",
+        "pendiente_min": 0.423,
+        "pendiente_max": 0.481,
+        "x2_min": 1016.181,
+        "x2_max": 1057.988,
+        "x5_min": 1496.829,
+        "x5_max": 1643.721
+      },
+      {
+        "metodo": "DTCD",
+        "medida": "reloj_s",
+        "pendiente_min": 1.394,
+        "pendiente_max": 1.584,
+        "x2_min": 2288.479,
+        "x2_max": 2611.669,
+        "x5_min": 8206.967,
+        "x5_max": 11153.066
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "ram_sobre_nula_mb",
+        "pendiente_min": 1.225,
+        "pendiente_max": 1.393,
+        "x2_min": 1256.608,
+        "x2_max": 1411.729,
+        "x5_min": 3861.159,
+        "x5_max": 5059.352
+      },
+      {
+        "metodo": "DTW+DBSCAN",
+        "medida": "reloj_s",
+        "pendiente_min": 1.832,
+        "pendiente_max": 2.083,
+        "x2_min": 402.554,
+        "x2_max": 479.07,
+        "x5_min": 2157.672,
+        "x5_max": 3231.948
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "ram_sobre_nula_mb",
+        "pendiente_min": 0.491,
+        "pendiente_max": 0.558,
+        "x2_min": 707.815,
+        "x2_max": 741.677,
+        "x5_min": 1109.609,
+        "x5_max": 1236.784
+      },
+      {
+        "metodo": "SPRV",
+        "medida": "reloj_s",
+        "pendiente_min": 1.747,
+        "pendiente_max": 1.987,
+        "x2_min": 798.876,
+        "x2_max": 943.102,
+        "x5_min": 3960.333,
+        "x5_max": 5822.307
+      }
+    ]
+  },
+  "matriz": {
+    "DTW+DBSCAN": {
+      "1 precision puntaje 621 pares": 0.5727,
+      "1 precision condicional recuperados": 0.8959,
+      "1 Frechet mediana a la ruta base en m": 68.8761,
+      "1 exceso p90 sobre el piso en m": 300.5661,
+      "1 precision con ruta base = variante 0": 0.523,
+      "1 precision con par mayoritario por mayoria estricta": 0.5442,
+      "1 precision, min de 3 semillas": NaN,
+      "1 precision, max de 3 semillas": NaN,
+      "pares recuperados en %": 63.9291,
+      "rutas por par recuperado": 1.5441,
+      "cobertura viajes frecuentes en %": 63.3922,
+      "rutas validas en %": 73.0889,
+      "falsos positivos en %": 0.0,
+      "2 silueta": 0.4528,
+      "2 silueta ambitos comunes": 0.4299,
+      "2 cobertura silueta en % de procesados": 53.065,
+      "2 silueta, min de 3 semillas": NaN,
+      "2 silueta, max de 3 semillas": NaN,
+      "3 tiempo reloj en min": 1.884,
+      "3 tiempo reloj IQR en %": 1.3943,
+      "4 RAM pico proceso en MB": 930.0234,
+      "4 RAM sobre nula en MB": 537.5352,
+      "5 tiempo CPU en min": 7.2534,
+      "5 uso CPU en %": 385.1267,
+      "6 indice, mejor = 1": 1.0,
+      "pendiente escala reloj, min": 1.8323,
+      "pendiente escala reloj, max": 2.0834,
+      "reloj x5 viajes, estimado en min, desde": 35.9612,
+      "reloj x5 viajes, estimado en min, hasta": 53.8658,
+      "asignacion incremental, mediana en ms": 2.39,
+      "reagrupamiento incremental, mediana en ms": 5.19,
+      "coincidencia incremental en %": 97.33,
+      "coincidencia incremental, ambitos mas grandes en %": 98.6667
+    },
+    "SPRV": {
+      "1 precision puntaje 621 pares": 0.8069,
+      "1 precision condicional recuperados": 0.9211,
+      "1 Frechet mediana a la ruta base en m": 56.9437,
+      "1 exceso p90 sobre el piso en m": 62.315,
+      "1 precision con ruta base = variante 0": 0.74,
+      "1 precision con par mayoritario por mayoria estricta": 0.7802,
+      "1 precision, min de 3 semillas": NaN,
+      "1 precision, max de 3 semillas": NaN,
+      "pares recuperados en %": 87.6006,
+      "rutas por par recuperado": 2.0202,
+      "cobertura viajes frecuentes en %": 78.5172,
+      "rutas validas en %": 71.0636,
+      "falsos positivos en %": 0.2322,
+      "2 silueta": 0.3204,
+      "2 silueta ambitos comunes": 0.3206,
+      "2 cobertura silueta en % de procesados": 51.1477,
+      "2 silueta, min de 3 semillas": NaN,
+      "2 silueta, max de 3 semillas": NaN,
+      "3 tiempo reloj en min": 3.9663,
+      "3 tiempo reloj IQR en %": 1.1904,
+      "4 RAM pico proceso en MB": 787.3828,
+      "4 RAM sobre nula en MB": 503.7539,
+      "5 tiempo CPU en min": 15.1997,
+      "5 uso CPU en %": 382.9619,
+      "6 indice, mejor = 1": 0.7904,
+      "pendiente escala reloj, min": 1.7471,
+      "pendiente escala reloj, max": 1.9866,
+      "reloj x5 viajes, estimado en min, desde": 66.0055,
+      "reloj x5 viajes, estimado en min, hasta": 97.0385,
+      "asignacion incremental, mediana en ms": 23.94,
+      "reagrupamiento incremental, mediana en ms": 25.97,
+      "coincidencia incremental en %": 80.0,
+      "coincidencia incremental, ambitos mas grandes en %": 68.0
+    },
+    "DTCD": {
+      "1 precision puntaje 621 pares": 0.7279,
+      "1 precision condicional recuperados": 0.9282,
+      "1 Frechet mediana a la ruta base en m": 62.9229,
+      "1 exceso p90 sobre el piso en m": 69.2918,
+      "1 precision con ruta base = variante 0": 0.6638,
+      "1 precision con par mayoritario por mayoria estricta": 0.7106,
+      "1 precision, min de 3 semillas": 0.6938,
+      "1 precision, max de 3 semillas": 0.7279,
+      "pares recuperados en %": 78.4219,
+      "rutas por par recuperado": 1.3901,
+      "cobertura viajes frecuentes en %": 77.7026,
+      "rutas validas en %": 79.7753,
+      "falsos positivos en %": 2.9213,
+      "2 silueta": 0.5539,
+      "2 silueta ambitos comunes": 0.5744,
+      "2 cobertura silueta en % de procesados": 46.4037,
+      "2 silueta, min de 3 semillas": 0.5318,
+      "2 silueta, max de 3 semillas": 0.5539,
+      "3 tiempo reloj en min": 14.5154,
+      "3 tiempo reloj IQR en %": 3.2064,
+      "4 RAM pico proceso en MB": 1243.1875,
+      "4 RAM sobre nula en MB": 758.1094,
+      "5 tiempo CPU en min": 57.3062,
+      "5 uso CPU en %": 394.9815,
+      "6 indice, mejor = 1": 0.1234,
+      "pendiente escala reloj, min": 1.3938,
+      "pendiente escala reloj, max": 1.5843,
+      "reloj x5 viajes, estimado en min, desde": 136.7828,
+      "reloj x5 viajes, estimado en min, hasta": 185.8844,
+      "asignacion incremental, mediana en ms": 0.97,
+      "reagrupamiento incremental, mediana en ms": 2.6,
+      "coincidencia incremental en %": 97.33,
+      "coincidencia incremental, ambitos mas grandes en %": 97.3333
+    }
+  },
+  "dtcd_rango_semillas": {
+    "rutas": [
+      1335.0,
+      1376.0
+    ],
+    "pares_recuperados": [
+      464.0,
+      487.0
+    ],
+    "cobertura_pct": [
+      75.3417092365042,
+      77.70260941598785
+    ],
+    "precision_todos": [
+      0.6938471617002244,
+      0.7279373127166214
+    ],
+    "silueta": [
+      0.5317588874320166,
+      0.5538952994564719
+    ],
+    "epocas": [
+      20.0,
+      33.0
+    ]
+  }
+}

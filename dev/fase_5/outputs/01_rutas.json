@@ -1,0 +1,679 @@
+{
+  "datos": {
+    "viajes": 45357,
+    "procesados": 34633,
+    "rutas": {
+      "DTW+DBSCAN": {
+        "rutas": 1282,
+        "viajes_en_rutas": 22267,
+        "ambitos_con_ruta": 623
+      },
+      "SPRV": {
+        "rutas": 2153,
+        "viajes_en_rutas": 19755,
+        "ambitos_con_ruta": 663
+      },
+      "DTCD": {
+        "rutas": 1335,
+        "viajes_en_rutas": 20259,
+        "ambitos_con_ruta": 618
+      }
+    },
+    "medoides_distintos": 3948
+  },
+  "red": {
+    "puntos_medoides": 216850,
+    "fuera_red_pct_puntos": 0.0,
+    "medoides_con_fuera_red": 0,
+    "fuera_red_p99_por_medoide": 0.0,
+    "fuera_red_max": 0.0,
+    "sigma_puntos_en_movimiento_m": 4.173712154298907,
+    "dist_red_p95_m": 8.219825802095786
+  },
+  "marcas": {
+    "DTW+DBSCAN": {
+      "rutas": 1282,
+      "red": 0,
+      "longitud": 4,
+      "extremos": 282,
+      "frechet": 2,
+      "alguna": 285,
+      "alguna_pct": 22.23,
+      "viajes_en_marcadas_pct": 36.38
+    },
+    "SPRV": {
+      "rutas": 2153,
+      "red": 0,
+      "longitud": 3,
+      "extremos": 368,
+      "frechet": 7,
+      "alguna": 371,
+      "alguna_pct": 17.23,
+      "viajes_en_marcadas_pct": 10.0
+    },
+    "DTCD": {
+      "rutas": 1335,
+      "red": 0,
+      "longitud": 2,
+      "extremos": 143,
+      "frechet": 54,
+      "alguna": 185,
+      "alguna_pct": 13.86,
+      "viajes_en_marcadas_pct": 16.05
+    }
+  },
+  "distribuciones": {
+    "dtw_dbscan": {
+      "razon_largo": {
+        "0.05": 0.936,
+        "0.5": 1.004,
+        "0.95": 1.108
+      },
+      "cuota_lugares": {
+        "0.05": 0.263,
+        "0.5": 0.786,
+        "0.95": 1.0
+      },
+      "frac_excede": {
+        "0.05": 0.0,
+        "0.5": 0.0,
+        "0.95": 0.0
+      },
+      "frechet_mediana_m": {
+        "0.05": 32.367,
+        "0.5": 215.104,
+        "0.95": 581.163
+      }
+    },
+    "sprv": {
+      "razon_largo": {
+        "0.05": 0.914,
+        "0.5": 1.002,
+        "0.95": 1.11
+      },
+      "cuota_lugares": {
+        "0.05": 0.333,
+        "0.5": 0.857,
+        "0.95": 1.0
+      },
+      "frac_excede": {
+        "0.05": 0.0,
+        "0.5": 0.0,
+        "0.95": 0.0
+      },
+      "frechet_mediana_m": {
+        "0.05": 30.789,
+        "0.5": 155.548,
+        "0.95": 783.295
+      }
+    },
+    "dtcd": {
+      "razon_largo": {
+        "0.05": 0.941,
+        "0.5": 1.0,
+        "0.95": 1.071
+      },
+      "cuota_lugares": {
+        "0.05": 0.333,
+        "0.5": 1.0,
+        "0.95": 1.0
+      },
+      "frac_excede": {
+        "0.05": 0.0,
+        "0.5": 0.0,
+        "0.95": 0.0
+      },
+      "frechet_mediana_m": {
+        "0.05": 27.409,
+        "0.5": 129.618,
+        "0.95": 2223.597
+      }
+    }
+  },
+  "frechet_viajes": {
+    "DTW+DBSCAN": {
+      "pares": 20985,
+      "excede_pct": 0.5051227066952585,
+      "frechet_mediana_m": 214.29027276067794,
+      "rel_p95": 0.3822168288759692
+    },
+    "SPRV": {
+      "pares": 17602,
+      "excede_pct": 0.07385524372230429,
+      "frechet_mediana_m": 80.30365915376612,
+      "rel_p95": 0.33463450948086554
+    },
+    "DTCD": {
+      "pares": 18924,
+      "excede_pct": 0.54428239272881,
+      "frechet_mediana_m": 106.35827432091199,
+      "rel_p95": 0.3325140678509858
+    }
+  },
+  "frechet_por_largo": {
+    "0-2": {
+      "frechet|count|dtcd": 327.0,
+      "frechet|count|dtw_dbscan": 287.0,
+      "frechet|count|sprv": 630.0,
+      "frechet|sum|dtcd": 2.0,
+      "frechet|sum|dtw_dbscan": 2.0,
+      "frechet|sum|sprv": 1.0,
+      "frechet_mediana_m|median|dtcd": 46.6,
+      "frechet_mediana_m|median|dtw_dbscan": 77.0,
+      "frechet_mediana_m|median|sprv": 67.7
+    },
+    "2-6": {
+      "frechet|count|dtcd": 468.0,
+      "frechet|count|dtw_dbscan": 476.0,
+      "frechet|count|sprv": 844.0,
+      "frechet|sum|dtcd": 0.0,
+      "frechet|sum|dtw_dbscan": 0.0,
+      "frechet|sum|sprv": 0.0,
+      "frechet_mediana_m|median|dtcd": 98.9,
+      "frechet_mediana_m|median|dtw_dbscan": 220.2,
+      "frechet_mediana_m|median|sprv": 151.0
+    },
+    "6-20": {
+      "frechet|count|dtcd": 353.0,
+      "frechet|count|dtw_dbscan": 430.0,
+      "frechet|count|sprv": 570.0,
+      "frechet|sum|dtcd": 0.0,
+      "frechet|sum|dtw_dbscan": 0.0,
+      "frechet|sum|sprv": 0.0,
+      "frechet_mediana_m|median|dtcd": 336.0,
+      "frechet_mediana_m|median|dtw_dbscan": 303.2,
+      "frechet_mediana_m|median|sprv": 256.0
+    },
+    "20-40": {
+      "frechet|count|dtcd": 68.0,
+      "frechet|count|dtw_dbscan": 70.0,
+      "frechet|count|sprv": 72.0,
+      "frechet|sum|dtcd": 0.0,
+      "frechet|sum|dtw_dbscan": 0.0,
+      "frechet|sum|sprv": 0.0,
+      "frechet_mediana_m|median|dtcd": 618.6,
+      "frechet_mediana_m|median|dtw_dbscan": 273.0,
+      "frechet_mediana_m|median|sprv": 230.8
+    },
+    "> 40": {
+      "frechet|count|dtcd": 119.0,
+      "frechet|count|dtw_dbscan": 19.0,
+      "frechet|count|sprv": 37.0,
+      "frechet|sum|dtcd": 52.0,
+      "frechet|sum|dtw_dbscan": 0.0,
+      "frechet|sum|sprv": 6.0,
+      "frechet_mediana_m|median|dtcd": 2352.1,
+      "frechet_mediana_m|median|dtw_dbscan": 417.7,
+      "frechet_mediana_m|median|sprv": 385.0
+    }
+  },
+  "sensibilidad": [
+    {
+      "marca": "red",
+      "umbral": 0.0,
+      "DTW+DBSCAN": 0,
+      "SPRV": 0,
+      "DTCD": 0
+    },
+    {
+      "marca": "red",
+      "umbral": 0.01,
+      "DTW+DBSCAN": 0,
+      "SPRV": 0,
+      "DTCD": 0
+    },
+    {
+      "marca": "red",
+      "umbral": 0.02,
+      "DTW+DBSCAN": 0,
+      "SPRV": 0,
+      "DTCD": 0
+    },
+    {
+      "marca": "red",
+      "umbral": 0.05,
+      "DTW+DBSCAN": 0,
+      "SPRV": 0,
+      "DTCD": 0
+    },
+    {
+      "marca": "red",
+      "umbral": 0.1,
+      "DTW+DBSCAN": 0,
+      "SPRV": 0,
+      "DTCD": 0
+    },
+    {
+      "marca": "red",
+      "umbral": 0.2,
+      "DTW+DBSCAN": 0,
+      "SPRV": 0,
+      "DTCD": 0
+    },
+    {
+      "marca": "longitud",
+      "umbral": 1.1,
+      "DTW+DBSCAN": 106,
+      "SPRV": 220,
+      "DTCD": 60
+    },
+    {
+      "marca": "longitud",
+      "umbral": 1.25,
+      "DTW+DBSCAN": 24,
+      "SPRV": 25,
+      "DTCD": 4
+    },
+    {
+      "marca": "longitud",
+      "umbral": 1.5,
+      "DTW+DBSCAN": 4,
+      "SPRV": 3,
+      "DTCD": 2
+    },
+    {
+      "marca": "longitud",
+      "umbral": 2.0,
+      "DTW+DBSCAN": 0,
+      "SPRV": 0,
+      "DTCD": 2
+    },
+    {
+      "marca": "longitud",
+      "umbral": 3.0,
+      "DTW+DBSCAN": 0,
+      "SPRV": 0,
+      "DTCD": 1
+    },
+    {
+      "marca": "extremos",
+      "umbral": 0.34,
+      "DTW+DBSCAN": 199,
+      "SPRV": 286,
+      "DTCD": 99
+    },
+    {
+      "marca": "extremos",
+      "umbral": 0.5,
+      "DTW+DBSCAN": 282,
+      "SPRV": 368,
+      "DTCD": 143
+    },
+    {
+      "marca": "extremos",
+      "umbral": 0.67,
+      "DTW+DBSCAN": 580,
+      "SPRV": 900,
+      "DTCD": 417
+    },
+    {
+      "marca": "extremos",
+      "umbral": 0.8,
+      "DTW+DBSCAN": 643,
+      "SPRV": 1006,
+      "DTCD": 472
+    },
+    {
+      "marca": "extremos",
+      "umbral": 1.0,
+      "DTW+DBSCAN": 736,
+      "SPRV": 1168,
+      "DTCD": 571
+    },
+    {
+      "marca": "frechet",
+      "umbral": 0.0,
+      "DTW+DBSCAN": 3,
+      "SPRV": 11,
+      "DTCD": 56
+    },
+    {
+      "marca": "frechet",
+      "umbral": 0.05,
+      "DTW+DBSCAN": 3,
+      "SPRV": 10,
+      "DTCD": 55
+    },
+    {
+      "marca": "frechet",
+      "umbral": 0.1,
+      "DTW+DBSCAN": 2,
+      "SPRV": 7,
+      "DTCD": 54
+    },
+    {
+      "marca": "frechet",
+      "umbral": 0.2,
+      "DTW+DBSCAN": 0,
+      "SPRV": 7,
+      "DTCD": 53
+    },
+    {
+      "marca": "frechet",
+      "umbral": 0.33,
+      "DTW+DBSCAN": 0,
+      "SPRV": 7,
+      "DTCD": 52
+    },
+    {
+      "marca": "frechet",
+      "umbral": 0.5,
+      "DTW+DBSCAN": 0,
+      "SPRV": 2,
+      "DTCD": 25
+    },
+    {
+      "marca": "frechet_factor",
+      "umbral": 1.0,
+      "DTW+DBSCAN": 10,
+      "SPRV": 121,
+      "DTCD": 130
+    },
+    {
+      "marca": "frechet_factor",
+      "umbral": 1.5,
+      "DTW+DBSCAN": 3,
+      "SPRV": 39,
+      "DTCD": 92
+    },
+    {
+      "marca": "frechet_factor",
+      "umbral": 2.0,
+      "DTW+DBSCAN": 2,
+      "SPRV": 7,
+      "DTCD": 54
+    },
+    {
+      "marca": "frechet_factor",
+      "umbral": 3.0,
+      "DTW+DBSCAN": 0,
+      "SPRV": 3,
+      "DTCD": 31
+    }
+  ],
+  "muestra": {
+    "ambitos_elegibles": 870,
+    "con_marca": 411,
+    "circulares_elegibles": 10,
+    "cortes_cuartil_km": [
+      3.2,
+      7.2,
+      18.65
+    ],
+    "ari_mediana": 0.3333333333333333,
+    "estratos": {
+      "marcado: extremos": 4,
+      "marcado: frechet": 4,
+      "circular": 3,
+      "marcado: longitud": 3,
+      "Q1 · acuerdo alto": 2,
+      "Q1 · acuerdo bajo": 2,
+      "Q2 · acuerdo alto": 2,
+      "Q2 · acuerdo bajo": 2,
+      "Q3 · acuerdo alto": 2,
+      "Q3 · acuerdo bajo": 2,
+      "Q4 · acuerdo alto": 2,
+      "Q4 · acuerdo bajo": 2
+    }
+  },
+  "figura_ambitos": [
+    3428,
+    4719,
+    11173,
+    7162,
+    5913,
+    6855
+  ],
+  "diagnostico": [
+    {
+      "metodo": "DTW+DBSCAN",
+      "marca": "red",
+      "rutas_marcadas": 0,
+      "mezcladas_pct": NaN,
+      "impuras_pct": NaN,
+      "pureza_media": NaN,
+      "cobertura_de_mezcladas_pct": 0.0
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "marca": "longitud",
+      "rutas_marcadas": 4,
+      "mezcladas_pct": 50.0,
+      "impuras_pct": 75.0,
+      "pureza_media": 0.63,
+      "cobertura_de_mezcladas_pct": 0.29
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "marca": "extremos",
+      "rutas_marcadas": 282,
+      "mezcladas_pct": 100.0,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.21,
+      "cobertura_de_mezcladas_pct": 40.69
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "marca": "frechet",
+      "rutas_marcadas": 2,
+      "mezcladas_pct": 100.0,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.26,
+      "cobertura_de_mezcladas_pct": 0.29
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "marca": "alguna",
+      "rutas_marcadas": 285,
+      "mezcladas_pct": 99.3,
+      "impuras_pct": 99.65,
+      "pureza_media": 0.21,
+      "cobertura_de_mezcladas_pct": 40.84
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "marca": "ninguna",
+      "rutas_marcadas": 997,
+      "mezcladas_pct": 41.12,
+      "impuras_pct": 56.87,
+      "pureza_media": 0.66,
+      "cobertura_de_mezcladas_pct": 59.16
+    },
+    {
+      "metodo": "SPRV",
+      "marca": "red",
+      "rutas_marcadas": 0,
+      "mezcladas_pct": NaN,
+      "impuras_pct": NaN,
+      "pureza_media": NaN,
+      "cobertura_de_mezcladas_pct": 0.0
+    },
+    {
+      "metodo": "SPRV",
+      "marca": "longitud",
+      "rutas_marcadas": 3,
+      "mezcladas_pct": 100.0,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.33,
+      "cobertura_de_mezcladas_pct": 0.27
+    },
+    {
+      "metodo": "SPRV",
+      "marca": "extremos",
+      "rutas_marcadas": 368,
+      "mezcladas_pct": 100.0,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.27,
+      "cobertura_de_mezcladas_pct": 33.09
+    },
+    {
+      "metodo": "SPRV",
+      "marca": "frechet",
+      "rutas_marcadas": 7,
+      "mezcladas_pct": 100.0,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.31,
+      "cobertura_de_mezcladas_pct": 0.63
+    },
+    {
+      "metodo": "SPRV",
+      "marca": "alguna",
+      "rutas_marcadas": 371,
+      "mezcladas_pct": 100.0,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.27,
+      "cobertura_de_mezcladas_pct": 33.36
+    },
+    {
+      "metodo": "SPRV",
+      "marca": "ninguna",
+      "rutas_marcadas": 1782,
+      "mezcladas_pct": 41.58,
+      "impuras_pct": 58.08,
+      "pureza_media": 0.66,
+      "cobertura_de_mezcladas_pct": 66.64
+    },
+    {
+      "metodo": "DTCD",
+      "marca": "red",
+      "rutas_marcadas": 0,
+      "mezcladas_pct": NaN,
+      "impuras_pct": NaN,
+      "pureza_media": NaN,
+      "cobertura_de_mezcladas_pct": 0.0
+    },
+    {
+      "metodo": "DTCD",
+      "marca": "longitud",
+      "rutas_marcadas": 2,
+      "mezcladas_pct": 100.0,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.14,
+      "cobertura_de_mezcladas_pct": 0.3
+    },
+    {
+      "metodo": "DTCD",
+      "marca": "extremos",
+      "rutas_marcadas": 143,
+      "mezcladas_pct": 100.0,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.2,
+      "cobertura_de_mezcladas_pct": 21.22
+    },
+    {
+      "metodo": "DTCD",
+      "marca": "frechet",
+      "rutas_marcadas": 54,
+      "mezcladas_pct": 98.15,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.29,
+      "cobertura_de_mezcladas_pct": 7.86
+    },
+    {
+      "metodo": "DTCD",
+      "marca": "alguna",
+      "rutas_marcadas": 185,
+      "mezcladas_pct": 99.46,
+      "impuras_pct": 100.0,
+      "pureza_media": 0.23,
+      "cobertura_de_mezcladas_pct": 27.3
+    },
+    {
+      "metodo": "DTCD",
+      "marca": "ninguna",
+      "rutas_marcadas": 1150,
+      "mezcladas_pct": 42.61,
+      "impuras_pct": 56.17,
+      "pureza_media": 0.66,
+      "cobertura_de_mezcladas_pct": 72.7
+    }
+  ],
+  "diagnostico_totales": {
+    "DTW+DBSCAN": {
+      "rutas": 1282,
+      "mezcladas": 693,
+      "impuras": 851
+    },
+    "SPRV": {
+      "rutas": 2153,
+      "mezcladas": 1112,
+      "impuras": 1406
+    },
+    "DTCD": {
+      "rutas": 1335,
+      "mezcladas": 674,
+      "impuras": 831
+    }
+  },
+  "tipo_mezcla": {
+    "DTCD": {
+      "frecuente + atípicos": 8,
+      "no mezclada": 661,
+      "solo atípicos": 626,
+      "≥ 2 pares frecuentes": 40
+    },
+    "DTW+DBSCAN": {
+      "frecuente + atípicos": 16,
+      "no mezclada": 589,
+      "solo atípicos": 616,
+      "≥ 2 pares frecuentes": 61
+    },
+    "SPRV": {
+      "frecuente + atípicos": 53,
+      "no mezclada": 1041,
+      "solo atípicos": 951,
+      "≥ 2 pares frecuentes": 108
+    }
+  },
+  "frechet_intrusos": {
+    "DTCD|no_excede": {
+      "viajes": 18821,
+      "otro_par_pct": 38.31889910206684
+    },
+    "DTCD|excede": {
+      "viajes": 103,
+      "otro_par_pct": 76.69902912621359
+    },
+    "DTW+DBSCAN|no_excede": {
+      "viajes": 20879,
+      "otro_par_pct": 51.29077063077734
+    },
+    "DTW+DBSCAN|excede": {
+      "viajes": 106,
+      "otro_par_pct": 100.0
+    },
+    "SPRV|no_excede": {
+      "viajes": 17589,
+      "otro_par_pct": 35.43123543123543
+    },
+    "SPRV|excede": {
+      "viajes": 13,
+      "otro_par_pct": 84.61538461538461
+    }
+  },
+  "frechet_composicion": {
+    "DTCD": {
+      "rutas": 54,
+      "sin_viajes_frecuentes": 53,
+      "viajes_mediana": 3.0,
+      "pares_gt_mediana": 3.0
+    },
+    "DTW+DBSCAN": {
+      "rutas": 2,
+      "sin_viajes_frecuentes": 0,
+      "viajes_mediana": 238.5,
+      "pares_gt_mediana": 97.5
+    },
+    "SPRV": {
+      "rutas": 7,
+      "sin_viajes_frecuentes": 7,
+      "viajes_mediana": 3.0,
+      "pares_gt_mediana": 3.0
+    }
+  },
+  "muestra_mezcladas": {
+    "DTCD": 22,
+    "DTW+DBSCAN": 26,
+    "SPRV": 43
+  }
+}

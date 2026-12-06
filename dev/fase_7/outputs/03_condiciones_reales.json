@@ -1,0 +1,391 @@
+{
+  "contraste_flotas": [
+    {
+      "medida": "CV de la distancia dentro del par, mediana",
+      "sintetica": 0.011,
+      "real": 0.16,
+      "real_sobre_sintetica": 15.089
+    },
+    {
+      "medida": "CV de la distancia dentro del par, p75",
+      "sintetica": 0.051,
+      "real": 0.305,
+      "real_sobre_sintetica": 5.978
+    },
+    {
+      "medida": "Distancia de un extremo al extremo mediano del par en m, mediana",
+      "sintetica": 4.946,
+      "real": 19.803,
+      "real_sobre_sintetica": 4.004
+    },
+    {
+      "medida": "Distancia de un extremo al extremo mediano del par en m, p90",
+      "sintetica": 6.062,
+      "real": 69.095,
+      "real_sobre_sintetica": 11.398
+    },
+    {
+      "medida": "Pares con una sola variante en %",
+      "sintetica": 54.0,
+      "real": 13.953,
+      "real_sobre_sintetica": 0.258
+    },
+    {
+      "medida": "Fréchet entre viajes del par en m, mediana",
+      "sintetica": 89.499,
+      "real": 297.494,
+      "real_sobre_sintetica": 3.324
+    },
+    {
+      "medida": "Fréchet entre viajes del par en m, p25",
+      "sintetica": 49.378,
+      "real": 131.01,
+      "real_sobre_sintetica": 2.653
+    },
+    {
+      "medida": "Fréchet mediana entre viajes del par en m, (0, 1] km",
+      "sintetica": 47.46,
+      "real": 136.17,
+      "real_sobre_sintetica": 2.869
+    },
+    {
+      "medida": "Fréchet mediana entre viajes del par en m, (1, 2] km",
+      "sintetica": 86.92,
+      "real": 320.24,
+      "real_sobre_sintetica": 3.684
+    },
+    {
+      "medida": "Fréchet mediana entre viajes del par en m, (2, 5] km",
+      "sintetica": 400.54,
+      "real": 533.46,
+      "real_sobre_sintetica": 1.332
+    },
+    {
+      "medida": "Fréchet mediana entre viajes del par en m, (5, 300] km",
+      "sintetica": 557.49,
+      "real": 424.76,
+      "real_sobre_sintetica": 0.762
+    },
+    {
+      "medida": "Variantes por par, (0, 1] km",
+      "sintetica": 1.03,
+      "real": 1.93,
+      "real_sobre_sintetica": 1.874
+    },
+    {
+      "medida": "Variantes por par, (1, 2] km",
+      "sintetica": 1.44,
+      "real": 2.45,
+      "real_sobre_sintetica": 1.701
+    },
+    {
+      "medida": "Variantes por par, (2, 5] km",
+      "sintetica": 2.1,
+      "real": 3.29,
+      "real_sobre_sintetica": 1.567
+    },
+    {
+      "medida": "Variantes por par, (5, 300] km",
+      "sintetica": 2.58,
+      "real": 3.4,
+      "real_sobre_sintetica": 1.318
+    }
+  ],
+  "escala_de_los_metodos": {
+    "DTW+DBSCAN eps en m, distancia media alineada": 70,
+    "SPRV ancho del buffer en m": 30,
+    "SPRV coincidencia mínima": 0.4,
+    "DTCD eps en coordenadas normalizadas por ámbito": 0.16,
+    "d_ref de la precisión en m, separación típica entre variantes": 500
+  },
+  "umbrales_fase4": [
+    {
+      "metodo": "DTW+DBSCAN",
+      "condicion": "2.º vecino a ≤ eps, núcleo",
+      "sintetica_procesados_pct": 62.6,
+      "reales_repetidos_pct": 67.6
+    },
+    {
+      "metodo": "SPRV",
+      "condicion": "2.º vecino con coincidencia ≥ 0,40",
+      "sintetica_procesados_pct": 66.0,
+      "reales_repetidos_pct": 71.8
+    },
+    {
+      "metodo": "DTCD",
+      "condicion": "2.º vecino a ≤ eps, núcleo, modelo sintético",
+      "sintetica_procesados_pct": 56.8,
+      "reales_repetidos_pct": 39.4
+    }
+  ],
+  "tramos_reales": {
+    "pares_frecuentes_reales": 43,
+    "reparto_real_pct": {
+      "< 0.85": 25.6,
+      "0.85–2.7": 27.9,
+      "2.7–6.0": 23.3,
+      "> 6.0": 23.3
+    },
+    "reparto_sintetico_pct": {
+      "< 0.85": 25.0,
+      "0.85–2.7": 25.3,
+      "2.7–6.0": 25.3,
+      "> 6.0": 24.5
+    },
+    "recuperados_pct_con_mezcla_real": {
+      "DTW+DBSCAN": 63.3,
+      "SPRV": 87.4,
+      "DTCD": 78.2
+    }
+  },
+  "reales_preparacion": {
+    "viajes_validos": 735,
+    "viajes_tras_nivel_C": 726,
+    "zonas": 95,
+    "ambitos": 279,
+    "ambitos_procesados": 53,
+    "viajes_procesados": 469,
+    "viajes_procesados_pct": 64.60055096418733,
+    "pares_lugares_frecuentes": 43,
+    "viajes_en_pares_frecuentes": 241
+  },
+  "reales_dtcd_epocas": {
+    "42": 22,
+    "7": 41,
+    "2027": 13
+  },
+  "densidad_ambitos": {
+    "real": {
+      "ambitos_procesados": 53,
+      "viajes_por_ambito_mediana": 4.0,
+      "viajes_por_ambito_p90": 15.600000000000009,
+      "pares_de_lugares_por_ambito_mediana": 3.0,
+      "pares_de_lugares_por_ambito_p90": 7.0
+    },
+    "sintetica": {
+      "ambitos_procesados": 2323,
+      "viajes_por_ambito_mediana": 4.0,
+      "viajes_por_ambito_p90": 25.0,
+      "pares_de_lugares_por_ambito_mediana": 4.0,
+      "pares_de_lugares_por_ambito_p90": 10.0
+    }
+  },
+  "orden_real_sintetica": [
+    {
+      "metrica": "en_ruta_pct",
+      "metodo": "DTCD",
+      "orden_real": 1.0,
+      "orden_sintetica": 2.0,
+      "valor_real": 72.921,
+      "valor_sintetica": 58.496,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": 61.62,
+      "real_dtcd_max": 78.465,
+      "real_dtcd_modelo_sintetico": 30.277
+    },
+    {
+      "metrica": "en_ruta_pct",
+      "metodo": "DTW+DBSCAN",
+      "orden_real": 2.0,
+      "orden_sintetica": 1.0,
+      "valor_real": 47.122,
+      "valor_sintetica": 64.294,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": NaN,
+      "real_dtcd_max": NaN,
+      "real_dtcd_modelo_sintetico": NaN
+    },
+    {
+      "metrica": "en_ruta_pct",
+      "metodo": "SPRV",
+      "orden_real": 2.0,
+      "orden_sintetica": 3.0,
+      "valor_real": 53.305,
+      "valor_sintetica": 57.041,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": NaN,
+      "real_dtcd_max": NaN,
+      "real_dtcd_modelo_sintetico": NaN
+    },
+    {
+      "metrica": "pares_lugares_recuperados_pct",
+      "metodo": "DTCD",
+      "orden_real": 1.0,
+      "orden_sintetica": 2.0,
+      "valor_real": 65.116,
+      "valor_sintetica": 55.608,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": 60.465,
+      "real_dtcd_max": 67.442,
+      "real_dtcd_modelo_sintetico": 53.488
+    },
+    {
+      "metrica": "pares_lugares_recuperados_pct",
+      "metodo": "DTW+DBSCAN",
+      "orden_real": 1.0,
+      "orden_sintetica": 3.0,
+      "valor_real": 65.116,
+      "valor_sintetica": 48.47,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": NaN,
+      "real_dtcd_max": NaN,
+      "real_dtcd_modelo_sintetico": NaN
+    },
+    {
+      "metrica": "pares_lugares_recuperados_pct",
+      "metodo": "SPRV",
+      "orden_real": 1.0,
+      "orden_sintetica": 1.0,
+      "valor_real": 72.093,
+      "valor_sintetica": 58.872,
+      "orden_se_mantiene": true,
+      "real_dtcd_min": NaN,
+      "real_dtcd_max": NaN,
+      "real_dtcd_modelo_sintetico": NaN
+    },
+    {
+      "metrica": "pureza_lugares",
+      "metodo": "DTCD",
+      "orden_real": 2.0,
+      "orden_sintetica": 1.0,
+      "valor_real": 0.599,
+      "valor_sintetica": 0.818,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": 0.576,
+      "real_dtcd_max": 0.633,
+      "real_dtcd_modelo_sintetico": 0.901
+    },
+    {
+      "metrica": "pureza_lugares",
+      "metodo": "DTW+DBSCAN",
+      "orden_real": 1.0,
+      "orden_sintetica": 3.0,
+      "valor_real": 0.783,
+      "valor_sintetica": 0.664,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": NaN,
+      "real_dtcd_max": NaN,
+      "real_dtcd_modelo_sintetico": NaN
+    },
+    {
+      "metrica": "pureza_lugares",
+      "metodo": "SPRV",
+      "orden_real": 2.0,
+      "orden_sintetica": 1.0,
+      "valor_real": 0.684,
+      "valor_sintetica": 0.833,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": NaN,
+      "real_dtcd_max": NaN,
+      "real_dtcd_modelo_sintetico": NaN
+    },
+    {
+      "metrica": "silueta",
+      "metodo": "DTCD",
+      "orden_real": 2.0,
+      "orden_sintetica": 1.0,
+      "valor_real": 0.335,
+      "valor_sintetica": 0.554,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": 0.274,
+      "real_dtcd_max": 0.339,
+      "real_dtcd_modelo_sintetico": 0.814
+    },
+    {
+      "metrica": "silueta",
+      "metodo": "DTW+DBSCAN",
+      "orden_real": 1.0,
+      "orden_sintetica": 2.0,
+      "valor_real": 0.635,
+      "valor_sintetica": 0.453,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": NaN,
+      "real_dtcd_max": NaN,
+      "real_dtcd_modelo_sintetico": NaN
+    },
+    {
+      "metrica": "silueta",
+      "metodo": "SPRV",
+      "orden_real": 2.0,
+      "orden_sintetica": 3.0,
+      "valor_real": 0.337,
+      "valor_sintetica": 0.32,
+      "orden_se_mantiene": false,
+      "real_dtcd_min": NaN,
+      "real_dtcd_max": NaN,
+      "real_dtcd_modelo_sintetico": NaN
+    }
+  ],
+  "desempeno_esperado": [
+    {
+      "metodo": "DTW+DBSCAN",
+      "aspecto": "Viajes que quedan en una ruta, cobertura",
+      "direccion": "peor",
+      "confianza": "media",
+      "evidencia": "prueba real con 47 % de los procesados en ruta frente a 64 % en la sintética, el menor de los tres. La Fréchet entre viajes del mismo par real es entre 2,9 y 3,7 veces la sintética en recorridos de menos de 2 km, frente a un eps absoluto de 70 m"
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "aspecto": "Pureza y compacidad de las rutas",
+      "direccion": "mejor",
+      "confianza": "media",
+      "evidencia": "prueba real con pureza 0,78 y silueta 0,63, las más altas, cuando en la sintética eran las más bajas o intermedias. Con más variabilidad, su eps absoluto deja fuera los viajes que se apartan y las rutas que forma son más limpias"
+    },
+    {
+      "metodo": "DTW+DBSCAN",
+      "aspecto": "Pares cortos",
+      "direccion": "=",
+      "confianza": "baja",
+      "evidencia": "el sesgo de su eps absoluto en los recorridos cortos, visto en la Fase 4, no depende de la flota. Los pares frecuentes reales se reparten por tramo como los sintéticos"
+    },
+    {
+      "metodo": "SPRV",
+      "aspecto": "Recuperación de rutas frecuentes",
+      "direccion": "=",
+      "confianza": "media",
+      "evidencia": "prueba real con 72 % de los pares de lugares frecuentes con ruta, el valor más alto, empatado. El 72 % de los viajes reales repetidos queda bajo su umbral de la Fase 4"
+    },
+    {
+      "metodo": "SPRV",
+      "aspecto": "Compacidad por silueta",
+      "direccion": "=",
+      "confianza": "media",
+      "evidencia": "prueba real con silueta 0,34 frente a 0,32 en la sintética, sigue partiendo un corredor en rutas superpuestas"
+    },
+    {
+      "metodo": "SPRV",
+      "aspecto": "Costo",
+      "direccion": "=",
+      "confianza": "baja",
+      "evidencia": "su costo depende de los vértices de cada polígono. Los viajes reales tienen los mismos puntos por viaje que los sintéticos, 32 en la mediana según la validación de la Fase 2"
+    },
+    {
+      "metodo": "DTCD",
+      "aspecto": "Pureza y compacidad de las rutas",
+      "direccion": "peor",
+      "confianza": "alta",
+      "evidencia": "prueba real con el modelo reentrenado, pureza 0,60 y silueta 0,34 frente a 0,82 y 0,55 en la sintética, con 73 % de los viajes en rutas, junta destinos distintos. Con el modelo sintético, solo el 39 % de los viajes reales repetidos sería núcleo según la Fase 4"
+    },
+    {
+      "metodo": "DTCD",
+      "aspecto": "Dependencia del entrenamiento",
+      "direccion": "peor",
+      "confianza": "alta",
+      "evidencia": "con 726 viajes reales, entre 3 semillas hay de 62 a 78 % de los viajes en rutas y de 13 a 41 épocas. Con el modelo entrenado en la sintética, 30 %, y en la sintética el ARI entre semillas va de 0,94 a 0,98"
+    },
+    {
+      "metodo": "DTCD",
+      "aspecto": "Rutas de atípicos en los recorridos largos",
+      "direccion": "peor",
+      "confianza": "baja",
+      "evidencia": "su eps es relativo a la extensión del ámbito, como se vio en la Fase 5. Con más variabilidad real dentro de un ámbito largo, es de esperar que junte más recorridos distintos"
+    },
+    {
+      "metodo": "Los tres",
+      "aspecto": "Precisión sobre los pares recuperados",
+      "direccion": "peor",
+      "confianza": "baja",
+      "evidencia": "los viajes reales del mismo par se apartan más entre sí, con una Fréchet mediana de 297 m frente a 89 m, y tienen más variantes. Una ruta representativa queda más lejos de cualquier recorrido de referencia"
+    }
+  ]
+}

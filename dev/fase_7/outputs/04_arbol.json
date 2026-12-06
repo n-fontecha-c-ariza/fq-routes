@@ -1,0 +1,269 @@
+{
+  "insumos": {
+    "latencia_p95_ms": {
+      "DTW+DBSCAN": 24.1,
+      "SPRV": 168.69,
+      "DTCD": 1.28
+    },
+    "coincidencia_pct": {
+      "DTW+DBSCAN": 97.33333333333334,
+      "SPRV": 80.0,
+      "DTCD": 97.33333333333334
+    },
+    "ram_anio_mb": {
+      "DTW+DBSCAN": [
+        914.62109375,
+        937.15234375
+      ],
+      "SPRV": [
+        769.3515625,
+        816.125
+      ],
+      "DTCD": [
+        1239.1015625,
+        1245.00390625
+      ]
+    },
+    "ram_x2_mb": {
+      "DTW+DBSCAN": [
+        1649.096373903757,
+        1804.217705790613
+      ],
+      "SPRV": [
+        991.4438023914465,
+        1025.3059055973772
+      ],
+      "DTCD": [
+        1501.2592114943673,
+        1543.0658271499028
+      ]
+    },
+    "reloj_x2_min": {
+      "DTW+DBSCAN": [
+        6.709229429625286,
+        7.98449231242947
+      ],
+      "SPRV": [
+        13.314594194847038,
+        15.71836760785108
+      ],
+      "DTCD": [
+        38.141319289542565,
+        43.52781031311319
+      ]
+    }
+  },
+  "validacion": {
+    "escenarios": 256,
+    "dominados": 0,
+    "dominados_con_conflicto": 0,
+    "principal_por_metodo": {
+      "SPRV": 113,
+      "DTCD": 86,
+      "DTW+DBSCAN": 57
+    },
+    "todos_los_metodos_recomendados": true
+  },
+  "sensibilidad": [
+    {
+      "variante": "coincidencia ≥ 85 %",
+      "escenarios_que_cambian": 0,
+      "pct": 0.0,
+      "cambios": ""
+    },
+    {
+      "variante": "coincidencia ≥ 95 %",
+      "escenarios_que_cambian": 0,
+      "pct": 0.0,
+      "cambios": ""
+    },
+    {
+      "variante": "error > 50 m",
+      "escenarios_que_cambian": 25,
+      "pct": 9.765625,
+      "cambios": "DTCD a DTW+DBSCAN, SPRV a DTW+DBSCAN"
+    },
+    {
+      "variante": "error > 150 m",
+      "escenarios_que_cambian": 0,
+      "pct": 0.0,
+      "cambios": ""
+    },
+    {
+      "variante": "error > 250 m",
+      "escenarios_que_cambian": 0,
+      "pct": 0.0,
+      "cambios": ""
+    },
+    {
+      "variante": "IC al 90 %",
+      "escenarios_que_cambian": 0,
+      "pct": 0.0,
+      "cambios": ""
+    },
+    {
+      "variante": "IC al 99 %",
+      "escenarios_que_cambian": 0,
+      "pct": 0.0,
+      "cambios": ""
+    },
+    {
+      "variante": "DTCD con su peor semilla",
+      "escenarios_que_cambian": 0,
+      "pct": 0.0,
+      "cambios": ""
+    }
+  ],
+  "casos": [
+    {
+      "caso": "Reparto urbano de última milla",
+      "respuestas": "tiempo_real no, memoria no, error_minimo no, cortos sí, largos no, reproceso sí, volumen no, compacidad no",
+      "principal": "SPRV",
+      "alternativa": null,
+      "descartados": "DTW+DBSCAN por cortos, recupera menos pares de ≤ 2,7 km. DTCD por reproceso, mayor tiempo de reproceso con el volumen del año",
+      "advertencias": "SPRV, reprocesar el año tarda ~4 min, el doble que DTW+DBSCAN"
+    },
+    {
+      "caso": "Transporte intermunicipal de carga",
+      "respuestas": "tiempo_real no, memoria no, error_minimo sí, cortos no, largos sí, reproceso no, volumen no, compacidad sí",
+      "principal": "SPRV",
+      "alternativa": null,
+      "descartados": "DTW+DBSCAN por error_minimo, más pares con error > 100 m. DTCD por largos, más falsos positivos en las rutas de > 6 km",
+      "advertencias": ""
+    },
+    {
+      "caso": "Monitoreo en línea con poca memoria",
+      "respuestas": "tiempo_real sí, memoria sí, error_minimo no, cortos no, largos no, reproceso no, volumen no, compacidad no",
+      "principal": "DTW+DBSCAN",
+      "alternativa": null,
+      "descartados": "SPRV por tiempo_real, latencia p95 > 31 s o coincidencia con el reproceso < 90 %. DTCD por memoria, mayor RAM al volumen del caso",
+      "advertencias": "DTW+DBSCAN, reagrupar el ámbito cuesta milisegundos; conviene reprocesar el historial cada cierto tiempo. DTW+DBSCAN, su RAM crece más rápido que la de los otros con el volumen (pendiente 1,23)"
+    }
+  ],
+  "arbol": {
+    "hojas": 24,
+    "profundidad": 7,
+    "hojas_detalle": [
+      {
+        "principal": "precisión → DTCD · compacidad → DTCD",
+        "escenarios": 16,
+        "etiqueta": "precisión → DTCD · compacidad → DTCD"
+      },
+      {
+        "principal": "precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN",
+        "escenarios": 16,
+        "etiqueta": "precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN"
+      },
+      {
+        "principal": "precisión → DTCD · compacidad → DTCD",
+        "escenarios": 16,
+        "etiqueta": "precisión → DTCD · compacidad → DTCD"
+      },
+      {
+        "principal": "precisión → DTCD · compacidad → DTCD",
+        "escenarios": 8,
+        "etiqueta": "precisión → DTCD · compacidad → DTCD"
+      },
+      {
+        "principal": "precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN",
+        "escenarios": 4,
+        "etiqueta": "precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN"
+      },
+      {
+        "principal": "precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN",
+        "escenarios": 2,
+        "etiqueta": "precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN"
+      },
+      {
+        "principal": "precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN",
+        "escenarios": 1,
+        "etiqueta": "precisión → DTW+DBSCAN · compacidad → DTW+DBSCAN"
+      },
+      {
+        "principal": "precisión → DTCD · compacidad → DTCD",
+        "escenarios": 1,
+        "etiqueta": "precisión → DTCD · compacidad → DTCD"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → SPRV",
+        "escenarios": 16,
+        "etiqueta": "precisión → SPRV · compacidad → SPRV"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → SPRV",
+        "escenarios": 8,
+        "etiqueta": "precisión → SPRV · compacidad → SPRV"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → SPRV",
+        "escenarios": 4,
+        "etiqueta": "precisión → SPRV · compacidad → SPRV"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → DTW+DBSCAN",
+        "escenarios": 4,
+        "etiqueta": "precisión → SPRV · compacidad → DTW+DBSCAN"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → SPRV",
+        "escenarios": 8,
+        "etiqueta": "precisión → SPRV · compacidad → SPRV"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → SPRV",
+        "escenarios": 4,
+        "etiqueta": "precisión → SPRV · compacidad → SPRV"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → SPRV",
+        "escenarios": 2,
+        "etiqueta": "precisión → SPRV · compacidad → SPRV"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → DTCD",
+        "escenarios": 2,
+        "etiqueta": "precisión → SPRV · compacidad → DTCD"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → SPRV",
+        "escenarios": 4,
+        "etiqueta": "precisión → SPRV · compacidad → SPRV"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → SPRV",
+        "escenarios": 2,
+        "etiqueta": "precisión → SPRV · compacidad → SPRV"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → SPRV",
+        "escenarios": 1,
+        "etiqueta": "precisión → SPRV · compacidad → SPRV"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → DTCD",
+        "escenarios": 1,
+        "etiqueta": "precisión → SPRV · compacidad → DTCD"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → DTW+DBSCAN",
+        "escenarios": 4,
+        "etiqueta": "precisión → SPRV · compacidad → DTW+DBSCAN"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → DTW+DBSCAN",
+        "escenarios": 2,
+        "etiqueta": "precisión → SPRV · compacidad → DTW+DBSCAN"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → DTW+DBSCAN",
+        "escenarios": 1,
+        "etiqueta": "precisión → SPRV · compacidad → DTW+DBSCAN"
+      },
+      {
+        "principal": "precisión → SPRV · compacidad → DTCD",
+        "escenarios": 1,
+        "etiqueta": "precisión → SPRV · compacidad → DTCD"
+      }
+    ]
+  }
+}

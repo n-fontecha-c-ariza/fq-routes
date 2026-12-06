@@ -1,0 +1,8 @@
+regla,unidad,antes,despues,eliminados,nota
+viajes_traslapados,viajes,766,758,8,se conserva el que empezó primero
+duplicados_exactos,puntos,93053,91252,1801,
+misma_marca_de_tiempo,puntos,91252,88778,2474,se conserva el registro más coherente con sus vecinos
+fuera_de_viajes,puntos,88778,39648,49130,puntos que no caen en ningún viaje conservado
+fuera_de_area,puntos,39648,39648,0,
+picos_de_velocidad,puntos,39648,39623,25,velocidad > 160 km/h hacia y desde el punto
+saltos_de_un_lado,puntos,39623,39423,200,"salto > 160 km/h, se elimina el punto que deja la secuencia coherente"

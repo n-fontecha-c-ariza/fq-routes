@@ -1,0 +1,207 @@
+{
+  "velocidad_max_kmh": {
+    "valor": 160,
+    "velocidad_reportada_max": 127.0,
+    "velocidad_calculada_p999_dt30": 157.78571953100513,
+    "sensibilidad": [
+      {
+        "vmax_kmh": 80,
+        "picos": 438,
+        "saltos": 897,
+        "total_eliminados": 1335,
+        "viajes_con_salto_no_resuelto": 47
+      },
+      {
+        "vmax_kmh": 100,
+        "picos": 66,
+        "saltos": 556,
+        "total_eliminados": 622,
+        "viajes_con_salto_no_resuelto": 20
+      },
+      {
+        "vmax_kmh": 120,
+        "picos": 45,
+        "saltos": 342,
+        "total_eliminados": 387,
+        "viajes_con_salto_no_resuelto": 6
+      },
+      {
+        "vmax_kmh": 140,
+        "picos": 35,
+        "saltos": 250,
+        "total_eliminados": 285,
+        "viajes_con_salto_no_resuelto": 2
+      },
+      {
+        "vmax_kmh": 160,
+        "picos": 25,
+        "saltos": 200,
+        "total_eliminados": 225,
+        "viajes_con_salto_no_resuelto": 1
+      },
+      {
+        "vmax_kmh": 180,
+        "picos": 18,
+        "saltos": 147,
+        "total_eliminados": 165,
+        "viajes_con_salto_no_resuelto": 0
+      },
+      {
+        "vmax_kmh": 200,
+        "picos": 15,
+        "saltos": 118,
+        "total_eliminados": 133,
+        "viajes_con_salto_no_resuelto": 0
+      },
+      {
+        "vmax_kmh": 250,
+        "picos": 10,
+        "saltos": 72,
+        "total_eliminados": 82,
+        "viajes_con_salto_no_resuelto": 0
+      },
+      {
+        "vmax_kmh": 300,
+        "picos": 6,
+        "saltos": 48,
+        "total_eliminados": 54,
+        "viajes_con_salto_no_resuelto": 0
+      }
+    ]
+  },
+  "linea_recta_sobre_distancia": {
+    "count": 758.0,
+    "mean": 0.715,
+    "std": 0.299,
+    "min": 0.001,
+    "50%": 0.729,
+    "95%": 0.952,
+    "99%": 1.134,
+    "max": 6.754
+  },
+  "distancia_duracion": {
+    "pendiente": 0.6324180693480427,
+    "intercepto": 5.94122859095411,
+    "mad_robusta": 0.3323816587181412,
+    "k_mad": 3.5
+  },
+  "artefactos": {
+    "A1_sin_desplazamiento": 1,
+    "A2_maniobra": 21,
+    "A3_distancias_incoherentes": 2,
+    "A4_rapido_imposible": 0,
+    "A4_lento_artefacto": 1,
+    "total": 23,
+    "atipicos_lentos_conservados": 3,
+    "atipicos_rapidos_conservados": 5
+  },
+  "viajes_circulares": {
+    "total": 25,
+    "artefactos": 16,
+    "reales": 9,
+    "reales_distancia_km": {
+      "count": 9.0,
+      "mean": 3.08,
+      "std": 2.48,
+      "min": 0.7,
+      "50%": 1.9,
+      "90%": 5.64,
+      "max": 8.2
+    },
+    "reales_alejamiento_max_m": 773.4121948322827
+  },
+  "puntos_minimos_codo": 8,
+  "reconstruccion": [
+    {
+      "k": 3,
+      "hausdorff_m": 3219.4814,
+      "rel": 0.2298
+    },
+    {
+      "k": 4,
+      "hausdorff_m": 2593.6752,
+      "rel": 0.1862
+    },
+    {
+      "k": 5,
+      "hausdorff_m": 2296.4072,
+      "rel": 0.1591
+    },
+    {
+      "k": 6,
+      "hausdorff_m": 1924.2799,
+      "rel": 0.1361
+    },
+    {
+      "k": 8,
+      "hausdorff_m": 1494.1023,
+      "rel": 0.1077
+    },
+    {
+      "k": 10,
+      "hausdorff_m": 1263.0694,
+      "rel": 0.0871
+    },
+    {
+      "k": 12,
+      "hausdorff_m": 963.5275,
+      "rel": 0.0749
+    },
+    {
+      "k": 15,
+      "hausdorff_m": 842.7549,
+      "rel": 0.0645
+    },
+    {
+      "k": 20,
+      "hausdorff_m": 739.558,
+      "rel": 0.0519
+    }
+  ],
+  "pares_frecuentes_base": 44,
+  "redundancia": {
+    "10pts_vs_5min": {
+      "solo_por_puntos": 13,
+      "solo_por_duracion": 16,
+      "por_ambos": 17
+    },
+    "10pts_vs_3min": {
+      "solo_por_puntos": 28,
+      "solo_por_duracion": 0,
+      "por_ambos": 2
+    },
+    "8pts_vs_5min": {
+      "solo_por_puntos": 1,
+      "solo_por_duracion": 25,
+      "por_ambos": 8
+    },
+    "5pts_vs_2min": {
+      "solo_por_puntos": 0,
+      "solo_por_duracion": 0,
+      "por_ambos": 0
+    }
+  },
+  "detencion_inicio_s": {
+    "count": 735.0,
+    "mean": 75.4,
+    "std": 112.1,
+    "min": 0.0,
+    "50%": 15.0,
+    "90%": 241.6,
+    "95%": 303.3,
+    "99%": 465.3,
+    "max": 873.0
+  },
+  "detencion_final_s": {
+    "count": 735.0,
+    "mean": 45.0,
+    "std": 84.6,
+    "min": 0.0,
+    "50%": 6.0,
+    "90%": 132.6,
+    "95%": 184.6,
+    "99%": 438.3,
+    "max": 940.0
+  },
+  "fraccion_duracion_detenida_en_extremos": 0.07409862630280263
+}

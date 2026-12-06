@@ -1,0 +1,121 @@
+{
+  "metodo": "dtcd",
+  "params": {
+    "n_puntos_candidatos": [
+      16,
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "tolerancia_n_m": 4.36,
+    "n_puntos": 64,
+    "arquitecturas_comparadas": [
+      [
+        64,
+        16
+      ],
+      [
+        128,
+        32
+      ]
+    ],
+    "oculto": 128,
+    "embedding": 32,
+    "tasa_aprendizaje": 0.001,
+    "lote": 256,
+    "epocas_max": 60,
+    "paciencia": 3,
+    "mejora_min": 0.01,
+    "fraccion_validacion": 0.1,
+    "factor_banda_kde": 1.0,
+    "cifras_eps": 2,
+    "eps": 0.16,
+    "eps_barrido_factor": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      2.0
+    ]
+  },
+  "comun": {
+    "min_viajes_ambito": 3,
+    "min_pts": 3,
+    "proyeccion_lat0": 4.64,
+    "proyeccion_lon0": -74.13,
+    "semilla": 42,
+    "hilos": 4
+  },
+  "hilos": 4,
+  "medicion": {
+    "reloj_s": 1063.4668795999605,
+    "cpu_s": 4102.09375,
+    "cpu_pct": 385.7283972532427,
+    "ram_pico_mb": 1049.625,
+    "ram_base_mb": 476.796875,
+    "ram_incremento_mb": 572.828125,
+    "ram_pico_proceso_mb": 1236.73828125,
+    "procesos_hijos_max": 0,
+    "intervalo_muestreo_s": 0.1,
+    "muestras": 9633,
+    "etapas": {
+      "secuencias": {
+        "reloj_s": 1.8040093999588862,
+        "cpu_s": 1.8125,
+        "cpu_pct": 100.47065165188758,
+        "ram_pico_mb": 631.265625
+      },
+      "entrenamiento": {
+        "reloj_s": 1055.7673016999615,
+        "cpu_s": 4085.84375,
+        "cpu_pct": 387.00230092569734,
+        "ram_pico_mb": 900.4375
+      },
+      "embeddings_agrupamiento_y_medoides": {
+        "reloj_s": 5.831816299993079,
+        "cpu_s": 14.34375,
+        "cpu_pct": 245.95682137685,
+        "ram_pico_mb": 1049.625
+      }
+    }
+  },
+  "entorno": {
+    "fecha": "2026-11-20T18:09:11",
+    "procesador": "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+    "nucleos_fisicos": 4,
+    "nucleos_logicos": 8,
+    "frecuencia_max_mhz": 2611.0,
+    "ram_total_gb": 15.7,
+    "ram_disponible_gb_inicio": 3.2,
+    "carga_cpu_sistema_pct": 7.3,
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.14",
+    "conectado_a_corriente": true,
+    "hilos_entorno": {
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "NUMBA_NUM_THREADS": "4"
+    },
+    "versiones": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "shapely": "2.2.0",
+      "numba": "0.68.0",
+      "torch": "2.14.1+cpu"
+    }
+  },
+  "info": {
+    "epocas": 33,
+    "perdida_validacion_final": 0.0137552743156751,
+    "viajes_entrenamiento": 45357
+  },
+  "rutas": 1335,
+  "viajes_procesados": 34633,
+  "viajes_en_rutas": 20259
+}

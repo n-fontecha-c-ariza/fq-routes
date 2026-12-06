@@ -1,0 +1,40 @@
+# .gitignore del proyecto fq-routes - trabajo de grado de la Maestría en Ciencia de Datos y Analítica UNAD
+
+# 1. PRIVACIDAD: Datos reales del vehículo personal que nunca se publican
+# GPS crudo con el historial y los viajes de la plataforma. Solo se sube el README con el esquema
+org_samples/*
+!org_samples/README.md
+# Intermedios de la Fase 1 con datos reales
+dev/fase_1/data/
+
+# 2. TAMAÑO: GitHub rechaza archivos de más de 100 MB
+# Extracto OSM de Colombia de 317 MB, público, se descarga de Geofabrik
+# https://download.geofabrik.de/south-america/colombia.html
+# Las cachés de la red vial aristas_*.parquet sí se versionan.
+dev/recursos/osm/*.osm.pbf
+
+# Puntos GPS sintéticos de 163 MB. Ningún notebook los lee después del notebook 7 de la Fase 2.
+# La misma muestra se versiona comprimida en dev/fase_2/outputs/muestra_sintetica/historial_sintetico.csv.gz
+dev/fase_2/data/puntos_sinteticos.parquet
+
+# 3. PYTHON Y CACHÉS que dependen del equipo y se regeneran solas
+__pycache__/
+*.py[cod]
+# Caché de compilación de numba para DTW y Fréchet
+*.nbi
+*.nbc
+*.egg-info/
+.ipynb_checkpoints/
+
+# Entornos virtuales, se recrean con requirements.txt
+.venv/
+venv/
+env/
+
+# 4. EDITOR, SISTEMA OPERATIVO Y HERRAMIENTAS LOCALES
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
